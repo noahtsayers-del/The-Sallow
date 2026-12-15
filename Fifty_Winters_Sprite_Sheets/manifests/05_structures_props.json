@@ -1,0 +1,551 @@
+{
+ "sheet": "05_structures_props",
+ "width": 1536,
+ "height": 859,
+ "note": "Structures and props. hires:2 means the PNG is drawn at 2 pixels per game pixel; drawScale is the extra multiplier the game applies when it places the sprite. Fences are recovered with alpha-matting from the draw routine.",
+ "sprites": [
+  {
+   "group": "big structures",
+   "name": "silo",
+   "x": 0,
+   "y": 0,
+   "w": 116,
+   "h": 264,
+   "hires": 2,
+   "drawScale": 1.7
+  },
+  {
+   "group": "big structures",
+   "name": "hay",
+   "x": 118,
+   "y": 0,
+   "w": 72,
+   "h": 56,
+   "hires": 2,
+   "drawScale": 1.6
+  },
+  {
+   "group": "big structures",
+   "name": "tank",
+   "x": 192,
+   "y": 0,
+   "w": 120,
+   "h": 44,
+   "hires": 2,
+   "drawScale": 1.5
+  },
+  {
+   "group": "big structures",
+   "name": "outhouse",
+   "x": 314,
+   "y": 0,
+   "w": 56,
+   "h": 100,
+   "hires": 2,
+   "drawScale": 1.7
+  },
+  {
+   "group": "big structures",
+   "name": "tower",
+   "x": 372,
+   "y": 0,
+   "w": 200,
+   "h": 392,
+   "hires": 2,
+   "drawScale": 1.6
+  },
+  {
+   "group": "big structures",
+   "name": "elevator",
+   "x": 574,
+   "y": 0,
+   "w": 264,
+   "h": 472,
+   "hires": 2,
+   "drawScale": 1.8
+  },
+  {
+   "group": "big structures",
+   "name": "watch",
+   "x": 840,
+   "y": 0,
+   "w": 80,
+   "h": 224,
+   "hires": 2,
+   "drawScale": 1.7
+  },
+  {
+   "group": "big structures",
+   "name": "watchG",
+   "x": 922,
+   "y": 0,
+   "w": 80,
+   "h": 224,
+   "hires": 2,
+   "drawScale": 1.7
+  },
+  {
+   "group": "big structures",
+   "name": "watchB",
+   "x": 1004,
+   "y": 0,
+   "w": 80,
+   "h": 224,
+   "hires": 2,
+   "drawScale": 1.7
+  },
+  {
+   "group": "big structures",
+   "name": "statue",
+   "x": 1086,
+   "y": 0,
+   "w": 60,
+   "h": 132,
+   "hires": 2,
+   "drawScale": 2.1
+  },
+  {
+   "group": "big structures",
+   "name": "crane",
+   "x": 1148,
+   "y": 0,
+   "w": 128,
+   "h": 232,
+   "hires": 2,
+   "drawScale": 1.8
+  },
+  {
+   "group": "big structures",
+   "name": "crates",
+   "x": 1278,
+   "y": 0,
+   "w": 68,
+   "h": 60,
+   "hires": 2,
+   "drawScale": 1.5
+  },
+  {
+   "group": "big structures",
+   "name": "graveS",
+   "x": 1348,
+   "y": 0,
+   "w": 28,
+   "h": 40,
+   "hires": 2,
+   "drawScale": 1
+  },
+  {
+   "group": "big structures",
+   "name": "graveC",
+   "x": 1378,
+   "y": 0,
+   "w": 28,
+   "h": 40,
+   "hires": 2,
+   "drawScale": 1
+  },
+  {
+   "group": "poles, pumps, windmill frames",
+   "name": "telephone_pole",
+   "x": 0,
+   "y": 482,
+   "w": 40,
+   "h": 156,
+   "hires": 2
+  },
+  {
+   "group": "poles, pumps, windmill frames",
+   "name": "water_pump",
+   "x": 42,
+   "y": 482,
+   "w": 28,
+   "h": 88,
+   "hires": 2
+  },
+  {
+   "group": "poles, pumps, windmill frames",
+   "name": "windmill_frame_0",
+   "x": 72,
+   "y": 482,
+   "w": 96,
+   "h": 240,
+   "hires": 2
+  },
+  {
+   "group": "poles, pumps, windmill frames",
+   "name": "windmill_frame_1",
+   "x": 170,
+   "y": 482,
+   "w": 96,
+   "h": 240,
+   "hires": 2
+  },
+  {
+   "group": "poles, pumps, windmill frames",
+   "name": "windmill_frame_2",
+   "x": 268,
+   "y": 482,
+   "w": 96,
+   "h": 240,
+   "hires": 2
+  },
+  {
+   "group": "poles, pumps, windmill frames",
+   "name": "windmill_frame_3",
+   "x": 366,
+   "y": 482,
+   "w": 96,
+   "h": 240,
+   "hires": 2
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_general_store",
+   "x": 0,
+   "y": 732,
+   "w": 150,
+   "h": 24,
+   "hires": 2,
+   "text": "GENERAL STORE"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_feed_seed",
+   "x": 152,
+   "y": 732,
+   "w": 130,
+   "h": 24,
+   "hires": 2,
+   "text": "FEED & SEED"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_drugs",
+   "x": 284,
+   "y": 732,
+   "w": 80,
+   "h": 24,
+   "hires": 2,
+   "text": "DRUGS"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_hardware",
+   "x": 366,
+   "y": 732,
+   "w": 100,
+   "h": 24,
+   "hires": 2,
+   "text": "HARDWARE"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_mercantile",
+   "x": 468,
+   "y": 732,
+   "w": 120,
+   "h": 24,
+   "hires": 2,
+   "text": "MERCANTILE"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_cafe",
+   "x": 590,
+   "y": 732,
+   "w": 80,
+   "h": 24,
+   "hires": 2,
+   "text": "CAFE"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_barber",
+   "x": 672,
+   "y": 732,
+   "w": 80,
+   "h": 24,
+   "hires": 2,
+   "text": "BARBER"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_bank",
+   "x": 754,
+   "y": 732,
+   "w": 80,
+   "h": 24,
+   "hires": 2,
+   "text": "BANK"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_hotel",
+   "x": 836,
+   "y": 732,
+   "w": 80,
+   "h": 24,
+   "hires": 2,
+   "text": "HOTEL"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_post_office",
+   "x": 918,
+   "y": 732,
+   "w": 130,
+   "h": 24,
+   "hires": 2,
+   "text": "POST OFFICE"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_garage",
+   "x": 1050,
+   "y": 732,
+   "w": 80,
+   "h": 24,
+   "hires": 2,
+   "text": "GARAGE"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_picture_show",
+   "x": 1132,
+   "y": 732,
+   "w": 140,
+   "h": 24,
+   "hires": 2,
+   "text": "PICTURE SHOW"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_dry_goods",
+   "x": 1274,
+   "y": 732,
+   "w": 110,
+   "h": 24,
+   "hires": 2,
+   "text": "DRY GOODS"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_bakery",
+   "x": 1386,
+   "y": 732,
+   "w": 80,
+   "h": 24,
+   "hires": 2,
+   "text": "BAKERY"
+  },
+  {
+   "group": "shop signs",
+   "name": "sign_saloon",
+   "x": 0,
+   "y": 758,
+   "w": 80,
+   "h": 24,
+   "hires": 2,
+   "text": "SALOON"
+  },
+  {
+   "group": "shop signs",
+   "name": "warwick_gate_sign",
+   "x": 82,
+   "y": 758,
+   "w": 160,
+   "h": 36,
+   "hires": 2
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_0101",
+   "x": 0,
+   "y": 804,
+   "w": 20,
+   "h": 44,
+   "anchor": [
+    -12,
+    14
+   ],
+   "layout": "LRUD=0101"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_1100",
+   "x": 22,
+   "y": 804,
+   "w": 32,
+   "h": 42,
+   "anchor": [
+    0,
+    14
+   ],
+   "layout": "LRUD=1100"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_1000",
+   "x": 56,
+   "y": 804,
+   "w": 19,
+   "h": 42,
+   "anchor": [
+    0,
+    14
+   ],
+   "layout": "LRUD=1000"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_0100",
+   "x": 77,
+   "y": 804,
+   "w": 19,
+   "h": 42,
+   "anchor": [
+    -13,
+    14
+   ],
+   "layout": "LRUD=0100"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_1001",
+   "x": 98,
+   "y": 804,
+   "w": 21,
+   "h": 44,
+   "anchor": [
+    0,
+    14
+   ],
+   "layout": "LRUD=1001"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_0010",
+   "x": 121,
+   "y": 804,
+   "w": 9,
+   "h": 42,
+   "anchor": [
+    -12,
+    14
+   ],
+   "layout": "LRUD=0010"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_0011",
+   "x": 132,
+   "y": 804,
+   "w": 9,
+   "h": 44,
+   "anchor": [
+    -12,
+    14
+   ],
+   "layout": "LRUD=0011"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_0001",
+   "x": 143,
+   "y": 804,
+   "w": 9,
+   "h": 44,
+   "anchor": [
+    -12,
+    14
+   ],
+   "layout": "LRUD=0001"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_0110",
+   "x": 154,
+   "y": 804,
+   "w": 20,
+   "h": 42,
+   "anchor": [
+    -12,
+    14
+   ],
+   "layout": "LRUD=0110"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_1010",
+   "x": 176,
+   "y": 804,
+   "w": 21,
+   "h": 42,
+   "anchor": [
+    0,
+    14
+   ],
+   "layout": "LRUD=1010"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_1101",
+   "x": 199,
+   "y": 804,
+   "w": 32,
+   "h": 44,
+   "anchor": [
+    0,
+    14
+   ],
+   "layout": "LRUD=1101"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_1011",
+   "x": 233,
+   "y": 804,
+   "w": 21,
+   "h": 44,
+   "anchor": [
+    0,
+    14
+   ],
+   "layout": "LRUD=1011"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_0111",
+   "x": 256,
+   "y": 804,
+   "w": 20,
+   "h": 44,
+   "anchor": [
+    -12,
+    14
+   ],
+   "layout": "LRUD=0111"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "fence_1110",
+   "x": 278,
+   "y": 804,
+   "w": 32,
+   "h": 42,
+   "anchor": [
+    0,
+    14
+   ],
+   "layout": "LRUD=1110"
+  },
+  {
+   "group": "fences (by connection layout: L R U D)",
+   "name": "warwick_gate_arch",
+   "x": 312,
+   "y": 804,
+   "w": 124,
+   "h": 55
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "sheet": "17_faces_wounds",
+ "width": 1656,
+ "height": 1634,
+ "note": "How the portrait changes as the survivor is hurt, bandaged, dirty, or dead.",
+ "sprites": [
+  {
+   "group": "injury ramp (health 100% to dead), no bandage",
+   "name": "wound_0",
+   "x": 0,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "injury ramp (health 100% to dead), no bandage",
+   "name": "wound_15",
+   "x": 276,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "injury ramp (health 100% to dead), no bandage",
+   "name": "wound_30",
+   "x": 552,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "injury ramp (health 100% to dead), no bandage",
+   "name": "wound_50",
+   "x": 828,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "injury ramp (health 100% to dead), no bandage",
+   "name": "wound_70",
+   "x": 1104,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "injury ramp (health 100% to dead), no bandage",
+   "name": "wound_85",
+   "x": 1380,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "injury ramp (health 100% to dead), no bandage",
+   "name": "wound_100",
+   "x": 0,
+   "y": 324,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "injury + bandage",
+   "name": "bandaged_50",
+   "x": 0,
+   "y": 654,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "injury + bandage",
+   "name": "bandaged_70",
+   "x": 276,
+   "y": 654,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "injury + bandage",
+   "name": "bandaged_85",
+   "x": 552,
+   "y": 654,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "injury + bandage",
+   "name": "bandaged_100",
+   "x": 828,
+   "y": 654,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "grime levels",
+   "name": "grime_0",
+   "x": 0,
+   "y": 984,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "grime levels",
+   "name": "grime_30",
+   "x": 276,
+   "y": 984,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "grime levels",
+   "name": "grime_60",
+   "x": 552,
+   "y": 984,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "grime levels",
+   "name": "grime_100",
+   "x": 828,
+   "y": 984,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "dead",
+   "name": "dead",
+   "x": 0,
+   "y": 1314,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "dead",
+   "name": "dead_female",
+   "x": 276,
+   "y": 1314,
+   "w": 272,
+   "h": 320
+  }
+ ]
+}

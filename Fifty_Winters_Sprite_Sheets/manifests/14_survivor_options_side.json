@@ -1,0 +1,1668 @@
+{
+ "sheet": "14_survivor_options_side",
+ "width": 1128,
+ "height": 2868,
+ "note": "Character-creator options, one at a time, applied to the default survivor. Use it to touch up hats, hair, coats etc. individually.",
+ "sprites": [
+  {
+   "group": "body type",
+   "name": "male_left",
+   "x": 0,
+   "y": 0,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "body type",
+   "name": "male_right",
+   "x": 94,
+   "y": 0,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "body type",
+   "name": "female_left",
+   "x": 188,
+   "y": 0,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "body type",
+   "name": "female_right",
+   "x": 282,
+   "y": 0,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "body type",
+   "name": "build_gaunt_left",
+   "x": 376,
+   "y": 0,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "body type",
+   "name": "build_gaunt_right",
+   "x": 470,
+   "y": 0,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "body type",
+   "name": "build_sturdy_left",
+   "x": 564,
+   "y": 0,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "body type",
+   "name": "build_sturdy_right",
+   "x": 658,
+   "y": 0,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_0_left",
+   "x": 0,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_0_right",
+   "x": 94,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_1_left",
+   "x": 188,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_1_right",
+   "x": 282,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_2_left",
+   "x": 376,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_2_right",
+   "x": 470,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_3_left",
+   "x": 564,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_3_right",
+   "x": 658,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_4_left",
+   "x": 752,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_4_right",
+   "x": 846,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_5_left",
+   "x": 940,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_5_right",
+   "x": 1034,
+   "y": 154,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "age",
+   "name": "age_young_left",
+   "x": 0,
+   "y": 308,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "age",
+   "name": "age_young_right",
+   "x": 94,
+   "y": 308,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "age",
+   "name": "age_adult_left",
+   "x": 188,
+   "y": 308,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "age",
+   "name": "age_adult_right",
+   "x": 282,
+   "y": 308,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "age",
+   "name": "age_old_left",
+   "x": 376,
+   "y": 308,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "age",
+   "name": "age_old_right",
+   "x": 470,
+   "y": 308,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_short_left",
+   "x": 0,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_short_right",
+   "x": 94,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_messy_left",
+   "x": 188,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_messy_right",
+   "x": 282,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_buzz_left",
+   "x": 376,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_buzz_right",
+   "x": 470,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_bald_left",
+   "x": 564,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_bald_right",
+   "x": 658,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_long_left",
+   "x": 752,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_long_right",
+   "x": 846,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_ponytail_left",
+   "x": 940,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_ponytail_right",
+   "x": 1034,
+   "y": 462,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_bun_left",
+   "x": 0,
+   "y": 608,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_bun_right",
+   "x": 94,
+   "y": 608,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_braid_left",
+   "x": 188,
+   "y": 608,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair styles",
+   "name": "hair_braid_right",
+   "x": 282,
+   "y": 608,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_0_left",
+   "x": 0,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_0_right",
+   "x": 94,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_1_left",
+   "x": 188,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_1_right",
+   "x": 282,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_2_left",
+   "x": 376,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_2_right",
+   "x": 470,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_3_left",
+   "x": 564,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_3_right",
+   "x": 658,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_4_left",
+   "x": 752,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_4_right",
+   "x": 846,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_5_left",
+   "x": 940,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_5_right",
+   "x": 1034,
+   "y": 762,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_6_left",
+   "x": 0,
+   "y": 908,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_6_right",
+   "x": 94,
+   "y": 908,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_7_left",
+   "x": 188,
+   "y": 908,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "hair colours",
+   "name": "haircol_7_right",
+   "x": 282,
+   "y": 908,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_none_left",
+   "x": 0,
+   "y": 1062,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_none_right",
+   "x": 94,
+   "y": 1062,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_stubble_left",
+   "x": 188,
+   "y": 1062,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_stubble_right",
+   "x": 282,
+   "y": 1062,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_beard_left",
+   "x": 376,
+   "y": 1062,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_beard_right",
+   "x": 470,
+   "y": 1062,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_mustache_left",
+   "x": 564,
+   "y": 1062,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_mustache_right",
+   "x": 658,
+   "y": 1062,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "headwear",
+   "name": "head_none_left",
+   "x": 0,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "headwear",
+   "name": "head_none_right",
+   "x": 94,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "headwear",
+   "name": "head_fedora_left",
+   "x": 188,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "headwear",
+   "name": "head_fedora_right",
+   "x": 282,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "headwear",
+   "name": "head_widebrim_left",
+   "x": 376,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "headwear",
+   "name": "head_widebrim_right",
+   "x": 470,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "headwear",
+   "name": "head_bowler_left",
+   "x": 564,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "headwear",
+   "name": "head_bowler_right",
+   "x": 658,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "headwear",
+   "name": "head_flatcap_left",
+   "x": 752,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "headwear",
+   "name": "head_flatcap_right",
+   "x": 846,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "headwear",
+   "name": "head_beanie_left",
+   "x": 940,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "headwear",
+   "name": "head_beanie_right",
+   "x": 1034,
+   "y": 1216,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "headwear",
+   "name": "head_hood_left",
+   "x": 0,
+   "y": 1362,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "headwear",
+   "name": "head_hood_right",
+   "x": 94,
+   "y": 1362,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "headwear",
+   "name": "head_bandana_left",
+   "x": 188,
+   "y": 1362,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "headwear",
+   "name": "head_bandana_right",
+   "x": 282,
+   "y": 1362,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "headwear",
+   "name": "head_goggles_left",
+   "x": 376,
+   "y": 1362,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "headwear",
+   "name": "head_goggles_right",
+   "x": 470,
+   "y": 1362,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "headwear",
+   "name": "head_facewrap_left",
+   "x": 564,
+   "y": 1362,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "headwear",
+   "name": "head_facewrap_right",
+   "x": 658,
+   "y": 1362,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "eyewear",
+   "name": "eyewear_none_left",
+   "x": 0,
+   "y": 1516,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "eyewear",
+   "name": "eyewear_none_right",
+   "x": 94,
+   "y": 1516,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "eyewear",
+   "name": "eyewear_glasses_left",
+   "x": 188,
+   "y": 1516,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "eyewear",
+   "name": "eyewear_glasses_right",
+   "x": 282,
+   "y": 1516,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "eyewear",
+   "name": "eyewear_patch_left",
+   "x": 376,
+   "y": 1516,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "eyewear",
+   "name": "eyewear_patch_right",
+   "x": 470,
+   "y": 1516,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_duster_left",
+   "x": 0,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_duster_right",
+   "x": 94,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_greatcoat_left",
+   "x": 188,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_greatcoat_right",
+   "x": 282,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_cloak_left",
+   "x": 376,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_cloak_right",
+   "x": 470,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_jacket_left",
+   "x": 564,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_jacket_right",
+   "x": 658,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_scrap_left",
+   "x": 752,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_scrap_right",
+   "x": 846,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_poncho_left",
+   "x": 940,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_poncho_right",
+   "x": 1034,
+   "y": 1670,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_cardigan_left",
+   "x": 0,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_cardigan_right",
+   "x": 94,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_sweater_left",
+   "x": 188,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_sweater_right",
+   "x": 282,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_vest_left",
+   "x": 376,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_vest_right",
+   "x": 470,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_suspenders_left",
+   "x": 564,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_suspenders_right",
+   "x": 658,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_overalls_left",
+   "x": 752,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_overalls_right",
+   "x": 846,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_shirt_left",
+   "x": 940,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_shirt_right",
+   "x": 1034,
+   "y": 1816,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_tank_left",
+   "x": 0,
+   "y": 1962,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_tank_right",
+   "x": 94,
+   "y": 1962,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "tops",
+   "name": "top_dress_left",
+   "x": 188,
+   "y": 1962,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "tops",
+   "name": "top_dress_right",
+   "x": 282,
+   "y": 1962,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "bottoms",
+   "name": "bottom_pants_left",
+   "x": 0,
+   "y": 2116,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "bottoms",
+   "name": "bottom_pants_right",
+   "x": 94,
+   "y": 2116,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "bottoms",
+   "name": "bottom_breeches_left",
+   "x": 188,
+   "y": 2116,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "bottoms",
+   "name": "bottom_breeches_right",
+   "x": 282,
+   "y": 2116,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "bottoms",
+   "name": "bottom_knickers_left",
+   "x": 376,
+   "y": 2116,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "bottoms",
+   "name": "bottom_knickers_right",
+   "x": 470,
+   "y": 2116,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "bottoms",
+   "name": "bottom_ragged_left",
+   "x": 564,
+   "y": 2116,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "bottoms",
+   "name": "bottom_ragged_right",
+   "x": 658,
+   "y": 2116,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "bottoms",
+   "name": "bottom_skirt_left",
+   "x": 752,
+   "y": 2116,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "bottoms",
+   "name": "bottom_skirt_right",
+   "x": 846,
+   "y": 2116,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gloves",
+   "name": "gloves_none_left",
+   "x": 0,
+   "y": 2270,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gloves",
+   "name": "gloves_none_right",
+   "x": 94,
+   "y": 2270,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gloves",
+   "name": "gloves_fingerless_left",
+   "x": 188,
+   "y": 2270,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gloves",
+   "name": "gloves_fingerless_right",
+   "x": 282,
+   "y": 2270,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gloves",
+   "name": "gloves_work_left",
+   "x": 376,
+   "y": 2270,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gloves",
+   "name": "gloves_work_right",
+   "x": 470,
+   "y": 2270,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_none_left",
+   "x": 0,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_none_right",
+   "x": 94,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_0_left",
+   "x": 188,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_0_right",
+   "x": 282,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_1_left",
+   "x": 376,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_1_right",
+   "x": 470,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_2_left",
+   "x": 564,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_2_right",
+   "x": 658,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_3_left",
+   "x": 752,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_3_right",
+   "x": 846,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_4_left",
+   "x": 940,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "scarf",
+   "name": "scarf_4_right",
+   "x": 1034,
+   "y": 2424,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gear and extras",
+   "name": "bandolier_left",
+   "x": 0,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gear and extras",
+   "name": "bandolier_right",
+   "x": 94,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_canteen_left",
+   "x": 188,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_canteen_right",
+   "x": 282,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_dogtags_left",
+   "x": 376,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_dogtags_right",
+   "x": 470,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_rope_left",
+   "x": 564,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_rope_right",
+   "x": 658,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_watch_left",
+   "x": 752,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_watch_right",
+   "x": 846,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_holster_left",
+   "x": 940,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_holster_right",
+   "x": 1034,
+   "y": 2578,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_boot_knife_left",
+   "x": 0,
+   "y": 2724,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gear and extras",
+   "name": "gear_boot_knife_right",
+   "x": 94,
+   "y": 2724,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gear and extras",
+   "name": "lantern_off_left",
+   "x": 188,
+   "y": 2724,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gear and extras",
+   "name": "lantern_off_right",
+   "x": 282,
+   "y": 2724,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  },
+  {
+   "group": "gear and extras",
+   "name": "no_pack_left",
+   "x": 376,
+   "y": 2724,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "left"
+  },
+  {
+   "group": "gear and extras",
+   "name": "no_pack_right",
+   "x": 470,
+   "y": 2724,
+   "w": 92,
+   "h": 144,
+   "hires": 2,
+   "dir": "right"
+  }
+ ]
+}

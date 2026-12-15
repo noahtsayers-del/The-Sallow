@@ -1,0 +1,836 @@
+{
+ "sheet": "06_buildings_walls_roofs",
+ "width": 1700,
+ "height": 1532,
+ "note": "Wall tiles, palisade, doors and roofs. The game builds walls per tile with random brick/vine/stain detail, so these are real in-game samples; for a full set of variants the game itself re-rolls details each launch.",
+ "sprites": [
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_red_brick_plain_1",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    179,
+    72
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_red_brick_window_1",
+   "x": 34,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    180,
+    72
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_red_brick_plain_2",
+   "x": 68,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    181,
+    72
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_red_brick_window_2",
+   "x": 102,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    182,
+    72
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_red_brick_interior_face",
+   "x": 136,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    179,
+    68
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_wood_siding_window_1",
+   "x": 170,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    188,
+    34
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_wood_siding_window_2",
+   "x": 204,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    189,
+    34
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_wood_siding_plain_1",
+   "x": 238,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    190,
+    34
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_wood_siding_plain_2",
+   "x": 272,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    192,
+    34
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_wood_siding_interior_face",
+   "x": 306,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    188,
+    28
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_painted_wood_window_1",
+   "x": 340,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    187,
+    56
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_painted_wood_plain_1",
+   "x": 374,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    188,
+    56
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_painted_wood_plain_2",
+   "x": 408,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    189,
+    56
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_painted_wood_window_2",
+   "x": 442,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    190,
+    56
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_painted_wood_interior_face",
+   "x": 476,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    187,
+    50
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_sandstone_plain_1",
+   "x": 510,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    158,
+    43
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_sandstone_plain_2",
+   "x": 544,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    159,
+    43
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_sandstone_window_1",
+   "x": 578,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    160,
+    43
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_sandstone_interior_face",
+   "x": 612,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    158,
+    37
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_sandstone_window_2",
+   "x": 646,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    44,
+    41
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_barn_red_planks_plain_1",
+   "x": 680,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    159,
+    34
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_barn_red_planks_window_1",
+   "x": 714,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    160,
+    34
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_barn_red_planks_plain_2",
+   "x": 748,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    161,
+    34
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_barn_red_planks_interior_face",
+   "x": 782,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    159,
+    28
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_barn_red_planks_window_2",
+   "x": 816,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    503,
+    216
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_whitewash_window_1",
+   "x": 850,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    168,
+    35
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_whitewash_window_2",
+   "x": 884,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    169,
+    35
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_whitewash_plain_1",
+   "x": 918,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    171,
+    35
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_whitewash_plain_2",
+   "x": 952,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    172,
+    35
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_whitewash_interior_face",
+   "x": 986,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    168,
+    28
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_sod_log_plain_1",
+   "x": 1020,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    149,
+    63
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_sod_log_window_1",
+   "x": 1054,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    150,
+    63
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_sod_log_plain_2",
+   "x": 1088,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    151,
+    63
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_sod_log_window_2",
+   "x": 1122,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    152,
+    63
+   ]
+  },
+  {
+   "group": "wall tiles (32 wide, tall: face + top)",
+   "name": "wall_sod_log_interior_face",
+   "x": 1156,
+   "y": 0,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    149,
+    58
+   ]
+  },
+  {
+   "group": "palisade (Warwick wall)",
+   "name": "palisade_1",
+   "x": 0,
+   "y": 146,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    148,
+    26
+   ]
+  },
+  {
+   "group": "palisade (Warwick wall)",
+   "name": "palisade_2",
+   "x": 34,
+   "y": 146,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    149,
+    26
+   ]
+  },
+  {
+   "group": "palisade (Warwick wall)",
+   "name": "palisade_broken_1",
+   "x": 68,
+   "y": 146,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    150,
+    26
+   ]
+  },
+  {
+   "group": "palisade (Warwick wall)",
+   "name": "palisade_broken_2",
+   "x": 102,
+   "y": 146,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    151,
+    26
+   ]
+  },
+  {
+   "group": "palisade (Warwick wall)",
+   "name": "palisade_broken_3",
+   "x": 136,
+   "y": 146,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    152,
+    26
+   ]
+  },
+  {
+   "group": "palisade (Warwick wall)",
+   "name": "palisade_3",
+   "x": 170,
+   "y": 146,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    156,
+    26
+   ]
+  },
+  {
+   "group": "palisade (Warwick wall)",
+   "name": "palisade_4",
+   "x": 204,
+   "y": 146,
+   "w": 32,
+   "h": 136,
+   "tile": [
+    157,
+    26
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_front_1_closed",
+   "x": 0,
+   "y": 292,
+   "w": 32,
+   "h": 136,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_front_1_open",
+   "x": 34,
+   "y": 292,
+   "w": 32,
+   "h": 136,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_front_2_closed",
+   "x": 68,
+   "y": 292,
+   "w": 32,
+   "h": 136,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_front_2_open",
+   "x": 102,
+   "y": 292,
+   "w": 32,
+   "h": 136,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_front_3_closed",
+   "x": 136,
+   "y": 292,
+   "w": 32,
+   "h": 136,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_front_3_open",
+   "x": 170,
+   "y": 292,
+   "w": 32,
+   "h": 136,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_side_1_closed",
+   "x": 204,
+   "y": 292,
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_side_1_open",
+   "x": 238,
+   "y": 292,
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_side_2_closed",
+   "x": 272,
+   "y": 292,
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_side_2_open",
+   "x": 306,
+   "y": 292,
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_side_3_closed",
+   "x": 340,
+   "y": 292,
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "doors (closed / open, front-facing and side-facing)",
+   "name": "door_side_3_open",
+   "x": 374,
+   "y": 292,
+   "w": 32,
+   "h": 32,
+   "anchor": [
+    0,
+    104
+   ]
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_gambrel_0_chimney",
+   "x": 0,
+   "y": 438,
+   "w": 264,
+   "h": 238,
+   "building": 0
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_gambrel_1_chimney",
+   "x": 266,
+   "y": 438,
+   "w": 360,
+   "h": 302,
+   "building": 444
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_gable_0",
+   "x": 628,
+   "y": 438,
+   "w": 232,
+   "h": 174,
+   "building": 82
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_gable_1_chimney",
+   "x": 862,
+   "y": 438,
+   "w": 296,
+   "h": 206,
+   "building": 505
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_tin_0",
+   "x": 1160,
+   "y": 438,
+   "w": 232,
+   "h": 174,
+   "building": 245
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_tin_1_chimney",
+   "x": 1394,
+   "y": 438,
+   "w": 264,
+   "h": 238,
+   "building": 541
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_flat_0",
+   "x": 0,
+   "y": 742,
+   "w": 232,
+   "h": 174,
+   "building": 96
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_flat_1_chimney",
+   "x": 234,
+   "y": 742,
+   "w": 360,
+   "h": 174,
+   "building": 335
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_ruin_0_chimney",
+   "x": 596,
+   "y": 742,
+   "w": 232,
+   "h": 206,
+   "building": 10
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_ruin_1",
+   "x": 830,
+   "y": 742,
+   "w": 264,
+   "h": 206,
+   "building": 6
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_sod_0",
+   "x": 1096,
+   "y": 742,
+   "w": 232,
+   "h": 206,
+   "building": 465
+  },
+  {
+   "group": "roofs (shingle surface only)",
+   "name": "roof_sod_1",
+   "x": 1330,
+   "y": 742,
+   "w": 232,
+   "h": 238,
+   "building": 457
+  },
+  {
+   "group": "complete roofs with steeple / cupola / porch / awning",
+   "name": "roof_complete_church",
+   "x": 0,
+   "y": 990,
+   "w": 356,
+   "h": 243,
+   "anchor": [
+    2,
+    106
+   ]
+  },
+  {
+   "group": "complete roofs with steeple / cupola / porch / awning",
+   "name": "roof_complete_school",
+   "x": 358,
+   "y": 990,
+   "w": 392,
+   "h": 239,
+   "anchor": [
+    2,
+    106
+   ]
+  },
+  {
+   "group": "complete roofs with steeple / cupola / porch / awning",
+   "name": "roof_complete_porch_house",
+   "x": 752,
+   "y": 990,
+   "w": 232,
+   "h": 339,
+   "anchor": [
+    2,
+    178
+   ]
+  },
+  {
+   "group": "complete roofs with steeple / cupola / porch / awning",
+   "name": "roof_complete_awning_shop",
+   "x": 986,
+   "y": 990,
+   "w": 234,
+   "h": 260,
+   "anchor": [
+    6,
+    178
+   ]
+  },
+  {
+   "group": "complete roofs with steeple / cupola / porch / awning",
+   "name": "roof_complete_bank",
+   "x": 1222,
+   "y": 990,
+   "w": 266,
+   "h": 200,
+   "anchor": [
+    4,
+    106
+   ]
+  },
+  {
+   "group": "complete roofs with steeple / cupola / porch / awning",
+   "name": "roof_complete_barn",
+   "x": 0,
+   "y": 1331,
+   "w": 264,
+   "h": 201,
+   "anchor": [
+    2,
+    106
+   ]
+  }
+ ]
+}

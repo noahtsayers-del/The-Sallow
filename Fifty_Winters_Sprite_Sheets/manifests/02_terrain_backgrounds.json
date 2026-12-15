@@ -1,0 +1,167 @@
+{
+ "sheet": "02_terrain_backgrounds",
+ "width": 1544,
+ "height": 1942,
+ "note": "Raw painted ground. The 512px chunks are exactly what the game uses to draw the world; rooms are whole building footprints with rugs, planks and floor damage.",
+ "sprites": [
+  {
+   "group": "terrain chunks (512x512)",
+   "name": "chunk_grassland",
+   "x": 0,
+   "y": 0,
+   "w": 512,
+   "h": 512,
+   "chunk": 9,
+   "note": "512x512 raw world chunk"
+  },
+  {
+   "group": "terrain chunks (512x512)",
+   "name": "chunk_roads_town",
+   "x": 516,
+   "y": 0,
+   "w": 512,
+   "h": 512,
+   "chunk": 716,
+   "note": "512x512 raw world chunk"
+  },
+  {
+   "group": "terrain chunks (512x512)",
+   "name": "chunk_dirt_highway",
+   "x": 1032,
+   "y": 0,
+   "w": 512,
+   "h": 512,
+   "chunk": 602,
+   "note": "512x512 raw world chunk"
+  },
+  {
+   "group": "terrain chunks (512x512)",
+   "name": "chunk_farm_fields",
+   "x": 0,
+   "y": 516,
+   "w": 512,
+   "h": 512,
+   "chunk": 1116,
+   "note": "512x512 raw world chunk"
+  },
+  {
+   "group": "terrain chunks (512x512)",
+   "name": "chunk_interiors_wood",
+   "x": 516,
+   "y": 516,
+   "w": 512,
+   "h": 512,
+   "chunk": 860,
+   "note": "512x512 raw world chunk"
+  },
+  {
+   "group": "terrain chunks (512x512)",
+   "name": "chunk_railway",
+   "x": 1032,
+   "y": 516,
+   "w": 512,
+   "h": 512,
+   "chunk": 208,
+   "note": "512x512 raw world chunk"
+  },
+  {
+   "group": "terrain chunks (512x512)",
+   "name": "warwick_outpost_ground",
+   "x": 0,
+   "y": 1032,
+   "w": 512,
+   "h": 512,
+   "note": "512x512 at the Warwick palisade corner"
+  },
+  {
+   "group": "room interiors (rugs, boards, holes)",
+   "name": "room_01_house",
+   "x": 0,
+   "y": 1554,
+   "w": 224,
+   "h": 160,
+   "building": 82
+  },
+  {
+   "group": "room interiors (rugs, boards, holes)",
+   "name": "room_02_house",
+   "x": 228,
+   "y": 1554,
+   "w": 256,
+   "h": 160,
+   "building": 119
+  },
+  {
+   "group": "room interiors (rugs, boards, holes)",
+   "name": "room_03_FARMHOUSE",
+   "x": 488,
+   "y": 1554,
+   "w": 224,
+   "h": 192,
+   "building": 439
+  },
+  {
+   "group": "room interiors (rugs, boards, holes)",
+   "name": "room_04_house",
+   "x": 716,
+   "y": 1554,
+   "w": 288,
+   "h": 160,
+   "building": 102
+  },
+  {
+   "group": "room interiors (rugs, boards, holes)",
+   "name": "room_05_HOME",
+   "x": 1008,
+   "y": 1554,
+   "w": 256,
+   "h": 192,
+   "building": 5
+  },
+  {
+   "group": "room interiors (rugs, boards, holes)",
+   "name": "room_06_RUIN",
+   "x": 1268,
+   "y": 1554,
+   "w": 256,
+   "h": 192,
+   "building": 6
+  },
+  {
+   "group": "room interiors (rugs, boards, holes)",
+   "name": "room_07_FARMHOUSE",
+   "x": 0,
+   "y": 1750,
+   "w": 256,
+   "h": 192,
+   "building": 445
+  },
+  {
+   "group": "room interiors (rugs, boards, holes)",
+   "name": "room_08_TRADER",
+   "x": 260,
+   "y": 1750,
+   "w": 320,
+   "h": 160,
+   "building": 11
+  },
+  {
+   "group": "room interiors (rugs, boards, holes)",
+   "name": "room_09_house",
+   "x": 584,
+   "y": 1750,
+   "w": 320,
+   "h": 160,
+   "building": 113
+  },
+  {
+   "group": "room interiors (rugs, boards, holes)",
+   "name": "room_10_FARMHOUSE",
+   "x": 908,
+   "y": 1750,
+   "w": 288,
+   "h": 192,
+   "building": 437
+  }
+ ]
+}

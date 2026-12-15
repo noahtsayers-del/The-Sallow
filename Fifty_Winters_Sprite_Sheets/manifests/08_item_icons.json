@@ -1,0 +1,794 @@
+{
+ "sheet": "08_item_icons",
+ "width": 448,
+ "height": 246,
+ "note": "26x26 inventory icons, exactly as shown in the backpack and trade windows. (label = in-game name)",
+ "sprites": [
+  {
+   "group": "supplies",
+   "name": "item_rounds",
+   "x": 0,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_rifle",
+   "x": 28,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_flares",
+   "x": 56,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_shells",
+   "x": 84,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_arrows",
+   "x": 112,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_scrap",
+   "x": 140,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_bandages",
+   "x": 168,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_oil",
+   "x": 196,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_powder",
+   "x": 224,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_food",
+   "x": 252,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_cash",
+   "x": 280,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "supplies",
+   "name": "item_pack",
+   "x": 308,
+   "y": 0,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_rev",
+   "x": 0,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Patched revolver"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_pipeshot",
+   "x": 28,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Pipe shotgun"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_eoka",
+   "x": 56,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Spark pistol"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_piperifle",
+   "x": 84,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Pipe rifle"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_derringer",
+   "x": 112,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Remington derringer"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_pocketrev",
+   "x": 140,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Pocket revolver"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_stevens",
+   "x": 168,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Stevens .22 rifle"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_singleshot",
+   "x": 196,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Single-barrel shotgun"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_saa",
+   "x": 224,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Colt Single Action Army"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_sw38",
+   "x": 252,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Smith & Wesson .38"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_coach",
+   "x": 280,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Double-barrel coach gun"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_win94",
+   "x": 308,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Winchester 1894"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_spring03",
+   "x": 336,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Springfield M1903"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_win97",
+   "x": 364,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Winchester 1897 trench gun"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_m1911",
+   "x": 392,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Colt M1911"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_luger",
+   "x": 420,
+   "y": 36,
+   "w": 26,
+   "h": 26,
+   "label": "Luger P08"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_c96",
+   "x": 0,
+   "y": 64,
+   "w": 26,
+   "h": 26,
+   "label": "Mauser C96"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_rem8",
+   "x": 28,
+   "y": 64,
+   "w": 26,
+   "h": 26,
+   "label": "Remington Model 8"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_flare",
+   "x": 56,
+   "y": 64,
+   "w": 26,
+   "h": 26,
+   "label": "Very flare pistol"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_thompson",
+   "x": 84,
+   "y": 64,
+   "w": 26,
+   "h": 26,
+   "label": "Thompson submachine gun"
+  },
+  {
+   "group": "guns (inventory icons)",
+   "name": "gun_bar",
+   "x": 112,
+   "y": 64,
+   "w": 26,
+   "h": 26,
+   "label": "Browning Automatic Rifle"
+  },
+  {
+   "group": "bow, arrows, brick",
+   "name": "item_bow",
+   "x": 0,
+   "y": 100,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "bow, arrows, brick",
+   "name": "item_arrows",
+   "x": 28,
+   "y": 100,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "bow, arrows, brick",
+   "name": "item_brick",
+   "x": 56,
+   "y": 100,
+   "w": 26,
+   "h": 26
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_knife",
+   "x": 0,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Hunting knife"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_hatchet",
+   "x": 28,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Hatchet"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_hammer",
+   "x": 56,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Claw hammer"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_bat",
+   "x": 84,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Baseball bat"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_rebar",
+   "x": 112,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Rebar club"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_pipe",
+   "x": 140,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Lead pipe"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_machete",
+   "x": 168,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Machete"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_brick",
+   "x": 196,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Brick"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_board",
+   "x": 224,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Board"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_bone",
+   "x": 252,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Sharpened bone"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_bottle",
+   "x": 280,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Broken bottle"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_golf",
+   "x": 308,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Golf club"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_singletree",
+   "x": 336,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Singletree"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_spoke",
+   "x": 364,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Wagon spoke"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_axehandle",
+   "x": 392,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Axe handle"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_tireiron",
+   "x": 420,
+   "y": 136,
+   "w": 26,
+   "h": 26,
+   "label": "Tire iron"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_cornknife",
+   "x": 0,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Corn knife"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_shovel",
+   "x": 28,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Trench shovel"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_cleaver",
+   "x": 56,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Meat cleaver"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_razor",
+   "x": 84,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Straight razor"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_knuckles",
+   "x": 112,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Brass knuckles"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_poker",
+   "x": 140,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Fireplace poker"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_sickle",
+   "x": 168,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Sickle"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_hoe",
+   "x": 196,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Garden hoe"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_rake",
+   "x": 224,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Iron rake"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_huskhook",
+   "x": 252,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Corn husking hook"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_shears",
+   "x": 280,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Sheep shears"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_scoop",
+   "x": 308,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Grain scoop shovel"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_hoofknife",
+   "x": 336,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Hoof knife"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_crowbar",
+   "x": 364,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Crowbar"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_pitchfork",
+   "x": 392,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Pitchfork"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_hayhook",
+   "x": 420,
+   "y": 164,
+   "w": 26,
+   "h": 26,
+   "label": "Hay hook"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_icepick",
+   "x": 0,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Ice pick"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_blackjack",
+   "x": 28,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Blackjack"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_nightstick",
+   "x": 56,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Nightstick"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_flail",
+   "x": 84,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Grain flail"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_hayknife",
+   "x": 112,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Hay knife"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_billhook",
+   "x": 140,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Billhook"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_posthole",
+   "x": 168,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Post-hole digger"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_chain",
+   "x": 196,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Log chain"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_snare",
+   "x": 224,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Hog snare pole"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_brand",
+   "x": 252,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Branding iron"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_woodaxe",
+   "x": 280,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Wood axe"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_pickaxe",
+   "x": 308,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Pick axe"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_sledge",
+   "x": 336,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Sledgehammer"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_scythe",
+   "x": 364,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Scythe"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_maul",
+   "x": 392,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Splitting maul"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_mattock",
+   "x": 420,
+   "y": 192,
+   "w": 26,
+   "h": 26,
+   "label": "Mattock"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_trenchknife",
+   "x": 0,
+   "y": 220,
+   "w": 26,
+   "h": 26,
+   "label": "Trench knife (Mark I)"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_canesword",
+   "x": 28,
+   "y": 220,
+   "w": 26,
+   "h": 26,
+   "label": "Cane sword"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_broadaxe",
+   "x": 56,
+   "y": 220,
+   "w": 26,
+   "h": 26,
+   "label": "Broadaxe"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_saber",
+   "x": 84,
+   "y": 220,
+   "w": 26,
+   "h": 26,
+   "label": "M1913 cavalry saber"
+  },
+  {
+   "group": "melee weapons (inventory icons)",
+   "name": "melee_pulaski",
+   "x": 112,
+   "y": 220,
+   "w": 26,
+   "h": 26,
+   "label": "Pulaski"
+  }
+ ]
+}

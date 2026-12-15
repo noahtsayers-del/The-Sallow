@@ -1,0 +1,408 @@
+{
+ "sheet": "16_faces_styling",
+ "width": 1656,
+ "height": 3920,
+ "note": "Hair, hats, coats and eyewear on the portrait.",
+ "sprites": [
+  {
+   "group": "hair",
+   "name": "hair_short",
+   "x": 0,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "hair",
+   "name": "hair_messy",
+   "x": 276,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "hair",
+   "name": "hair_buzz",
+   "x": 552,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "hair",
+   "name": "hair_bald",
+   "x": 828,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "hair",
+   "name": "hair_long",
+   "x": 1104,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "hair",
+   "name": "hair_ponytail",
+   "x": 1380,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "hair",
+   "name": "hair_bun",
+   "x": 0,
+   "y": 324,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "hair",
+   "name": "hair_braid",
+   "x": 276,
+   "y": 324,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_none",
+   "x": 0,
+   "y": 654,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_stubble",
+   "x": 276,
+   "y": 654,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_beard",
+   "x": 552,
+   "y": 654,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "facial hair",
+   "name": "facial_mustache",
+   "x": 828,
+   "y": 654,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eyewear",
+   "name": "eyewear_none",
+   "x": 0,
+   "y": 984,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eyewear",
+   "name": "eyewear_glasses",
+   "x": 276,
+   "y": 984,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eyewear",
+   "name": "eyewear_patch",
+   "x": 552,
+   "y": 984,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "headwear",
+   "name": "head_none",
+   "x": 0,
+   "y": 1314,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "headwear",
+   "name": "head_fedora",
+   "x": 276,
+   "y": 1314,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "headwear",
+   "name": "head_widebrim",
+   "x": 552,
+   "y": 1314,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "headwear",
+   "name": "head_bowler",
+   "x": 828,
+   "y": 1314,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "headwear",
+   "name": "head_flatcap",
+   "x": 1104,
+   "y": 1314,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "headwear",
+   "name": "head_beanie",
+   "x": 1380,
+   "y": 1314,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "headwear",
+   "name": "head_hood",
+   "x": 0,
+   "y": 1638,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "headwear",
+   "name": "head_bandana",
+   "x": 276,
+   "y": 1638,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "headwear",
+   "name": "head_goggles",
+   "x": 552,
+   "y": 1638,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "headwear",
+   "name": "head_facewrap",
+   "x": 828,
+   "y": 1638,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_duster",
+   "x": 0,
+   "y": 1968,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_greatcoat",
+   "x": 276,
+   "y": 1968,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_cloak",
+   "x": 552,
+   "y": 1968,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_jacket",
+   "x": 828,
+   "y": 1968,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_scrap",
+   "x": 1104,
+   "y": 1968,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_poncho",
+   "x": 1380,
+   "y": 1968,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_cardigan",
+   "x": 0,
+   "y": 2292,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_sweater",
+   "x": 276,
+   "y": 2292,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_vest",
+   "x": 552,
+   "y": 2292,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_suspenders",
+   "x": 828,
+   "y": 2292,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_overalls",
+   "x": 1104,
+   "y": 2292,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_shirt",
+   "x": 1380,
+   "y": 2292,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_tank",
+   "x": 0,
+   "y": 2616,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "tops / coats",
+   "name": "top_dress",
+   "x": 276,
+   "y": 2616,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "female survivors",
+   "name": "female_long_hair",
+   "x": 0,
+   "y": 2946,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "female survivors",
+   "name": "female_bun",
+   "x": 276,
+   "y": 2946,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "female survivors",
+   "name": "female_braid",
+   "x": 552,
+   "y": 2946,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "female survivors",
+   "name": "female_ponytail",
+   "x": 828,
+   "y": 2946,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "female survivors",
+   "name": "female_short",
+   "x": 1104,
+   "y": 2946,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "female survivors",
+   "name": "female_young",
+   "x": 1380,
+   "y": 2946,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "female survivors",
+   "name": "female_old",
+   "x": 0,
+   "y": 3270,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "scarf and gloves in frame",
+   "name": "scarf_0",
+   "x": 0,
+   "y": 3600,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "scarf and gloves in frame",
+   "name": "scarf_1",
+   "x": 276,
+   "y": 3600,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "scarf and gloves in frame",
+   "name": "scarf_2",
+   "x": 552,
+   "y": 3600,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "scarf and gloves in frame",
+   "name": "bandolier",
+   "x": 828,
+   "y": 3600,
+   "w": 272,
+   "h": 320
+  }
+ ]
+}

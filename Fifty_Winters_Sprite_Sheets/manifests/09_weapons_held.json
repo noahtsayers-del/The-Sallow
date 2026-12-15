@@ -1,0 +1,1048 @@
+{
+ "sheet": "09_weapons_held",
+ "width": 1400,
+ "height": 263,
+ "note": "Held weapon art at 2 pixels per game pixel (hires:2), rotated to point right. origin = the grip point inside each PNG (where the hand holds it). The game rotates these at runtime; the in-game weapons are generated from compact shape tables in the code.",
+ "sprites": [
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Hunting knife",
+   "x": 0,
+   "y": 0,
+   "w": 43,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    12,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Hatchet",
+   "x": 45,
+   "y": 0,
+   "w": 51,
+   "h": 21,
+   "hires": 2,
+   "origin": [
+    12,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Claw hammer",
+   "x": 98,
+   "y": 0,
+   "w": 49,
+   "h": 27,
+   "hires": 2,
+   "origin": [
+    12,
+    16
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Baseball bat",
+   "x": 149,
+   "y": 0,
+   "w": 69,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    14,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Rebar club",
+   "x": 220,
+   "y": 0,
+   "w": 69,
+   "h": 11,
+   "hires": 2,
+   "origin": [
+    12,
+    4
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Lead pipe",
+   "x": 291,
+   "y": 0,
+   "w": 67,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    12,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Machete",
+   "x": 360,
+   "y": 0,
+   "w": 69,
+   "h": 15,
+   "hires": 2,
+   "origin": [
+    12,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Board",
+   "x": 431,
+   "y": 0,
+   "w": 69,
+   "h": 15,
+   "hires": 2,
+   "origin": [
+    12,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Sharpened bone",
+   "x": 502,
+   "y": 0,
+   "w": 47,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    14,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Broken bottle",
+   "x": 551,
+   "y": 0,
+   "w": 33,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    8,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Golf club",
+   "x": 586,
+   "y": 0,
+   "w": 65,
+   "h": 15,
+   "hires": 2,
+   "origin": [
+    12,
+    4
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Singletree",
+   "x": 653,
+   "y": 0,
+   "w": 67,
+   "h": 15,
+   "hires": 2,
+   "origin": [
+    16,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Wagon spoke",
+   "x": 722,
+   "y": 0,
+   "w": 51,
+   "h": 11,
+   "hires": 2,
+   "origin": [
+    12,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Axe handle",
+   "x": 775,
+   "y": 0,
+   "w": 65,
+   "h": 11,
+   "hires": 2,
+   "origin": [
+    12,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Tire iron",
+   "x": 842,
+   "y": 0,
+   "w": 57,
+   "h": 15,
+   "hires": 2,
+   "origin": [
+    14,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Corn knife",
+   "x": 901,
+   "y": 0,
+   "w": 61,
+   "h": 11,
+   "hires": 2,
+   "origin": [
+    12,
+    4
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Trench shovel",
+   "x": 964,
+   "y": 0,
+   "w": 67,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    14,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Meat cleaver",
+   "x": 1033,
+   "y": 0,
+   "w": 37,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    10,
+    12
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Straight razor",
+   "x": 1072,
+   "y": 0,
+   "w": 33,
+   "h": 7,
+   "hires": 2,
+   "origin": [
+    10,
+    4
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Brass knuckles",
+   "x": 1107,
+   "y": 0,
+   "w": 15,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    2,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Fireplace poker",
+   "x": 1124,
+   "y": 0,
+   "w": 71,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    12,
+    4
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Sickle",
+   "x": 1197,
+   "y": 0,
+   "w": 49,
+   "h": 19,
+   "hires": 2,
+   "origin": [
+    10,
+    14
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Garden hoe",
+   "x": 1248,
+   "y": 0,
+   "w": 69,
+   "h": 19,
+   "hires": 2,
+   "origin": [
+    14,
+    4
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Iron rake",
+   "x": 1319,
+   "y": 0,
+   "w": 69,
+   "h": 25,
+   "hires": 2,
+   "origin": [
+    10,
+    12
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Corn husking hook",
+   "x": 0,
+   "y": 29,
+   "w": 23,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    6,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Sheep shears",
+   "x": 25,
+   "y": 29,
+   "w": 37,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    12,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Grain scoop shovel",
+   "x": 64,
+   "y": 29,
+   "w": 67,
+   "h": 21,
+   "hires": 2,
+   "origin": [
+    14,
+    10
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Hoof knife",
+   "x": 133,
+   "y": 29,
+   "w": 33,
+   "h": 11,
+   "hires": 2,
+   "origin": [
+    10,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Crowbar",
+   "x": 168,
+   "y": 29,
+   "w": 69,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    18,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Pitchfork",
+   "x": 239,
+   "y": 29,
+   "w": 79,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    12,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Hay hook",
+   "x": 320,
+   "y": 29,
+   "w": 33,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    6,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Ice pick",
+   "x": 355,
+   "y": 29,
+   "w": 43,
+   "h": 9,
+   "hires": 2,
+   "origin": [
+    10,
+    4
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Blackjack",
+   "x": 400,
+   "y": 29,
+   "w": 29,
+   "h": 11,
+   "hires": 2,
+   "origin": [
+    10,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Nightstick",
+   "x": 431,
+   "y": 29,
+   "w": 51,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    12,
+    4
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Grain flail",
+   "x": 484,
+   "y": 29,
+   "w": 67,
+   "h": 9,
+   "hires": 2,
+   "origin": [
+    12,
+    4
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Hay knife",
+   "x": 553,
+   "y": 29,
+   "w": 61,
+   "h": 19,
+   "hires": 2,
+   "origin": [
+    10,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Billhook",
+   "x": 616,
+   "y": 29,
+   "w": 47,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    10,
+    10
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Post-hole digger",
+   "x": 665,
+   "y": 29,
+   "w": 69,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    14,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Log chain",
+   "x": 736,
+   "y": 29,
+   "w": 67,
+   "h": 11,
+   "hires": 2,
+   "origin": [
+    10,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Hog snare pole",
+   "x": 805,
+   "y": 29,
+   "w": 85,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    14,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Branding iron",
+   "x": 892,
+   "y": 29,
+   "w": 67,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    12,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Wood axe",
+   "x": 961,
+   "y": 29,
+   "w": 67,
+   "h": 25,
+   "hires": 2,
+   "origin": [
+    14,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Pick axe",
+   "x": 1030,
+   "y": 29,
+   "w": 61,
+   "h": 45,
+   "hires": 2,
+   "origin": [
+    14,
+    22
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Sledgehammer",
+   "x": 1093,
+   "y": 29,
+   "w": 69,
+   "h": 23,
+   "hires": 2,
+   "origin": [
+    14,
+    10
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Scythe",
+   "x": 1164,
+   "y": 29,
+   "w": 75,
+   "h": 31,
+   "hires": 2,
+   "origin": [
+    14,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Splitting maul",
+   "x": 1241,
+   "y": 29,
+   "w": 67,
+   "h": 25,
+   "hires": 2,
+   "origin": [
+    14,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Mattock",
+   "x": 1310,
+   "y": 29,
+   "w": 63,
+   "h": 41,
+   "hires": 2,
+   "origin": [
+    14,
+    20
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Trench knife (Mark I)",
+   "x": 0,
+   "y": 76,
+   "w": 41,
+   "h": 15,
+   "hires": 2,
+   "origin": [
+    8,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Cane sword",
+   "x": 43,
+   "y": 76,
+   "w": 69,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    14,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Broadaxe",
+   "x": 114,
+   "y": 76,
+   "w": 69,
+   "h": 27,
+   "hires": 2,
+   "origin": [
+    14,
+    6
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "M1913 cavalry saber",
+   "x": 185,
+   "y": 76,
+   "w": 75,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    12,
+    8
+   ]
+  },
+  {
+   "group": "melee weapons (pointing right, grip at origin)",
+   "name": "Pulaski",
+   "x": 262,
+   "y": 76,
+   "w": 67,
+   "h": 33,
+   "hires": 2,
+   "origin": [
+    14,
+    16
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Patched revolver",
+   "x": 0,
+   "y": 119,
+   "w": 43,
+   "h": 21,
+   "hires": 2,
+   "origin": [
+    6,
+    8
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Pipe shotgun",
+   "x": 45,
+   "y": 119,
+   "w": 89,
+   "h": 19,
+   "hires": 2,
+   "origin": [
+    28,
+    8
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Spark pistol",
+   "x": 136,
+   "y": 119,
+   "w": 39,
+   "h": 29,
+   "hires": 2,
+   "origin": [
+    6,
+    14
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Pipe rifle",
+   "x": 177,
+   "y": 119,
+   "w": 103,
+   "h": 19,
+   "hires": 2,
+   "origin": [
+    30,
+    8
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Remington derringer",
+   "x": 282,
+   "y": 119,
+   "w": 19,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    4,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Pocket revolver",
+   "x": 303,
+   "y": 119,
+   "w": 31,
+   "h": 19,
+   "hires": 2,
+   "origin": [
+    4,
+    8
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Stevens .22 rifle",
+   "x": 336,
+   "y": 119,
+   "w": 89,
+   "h": 11,
+   "hires": 2,
+   "origin": [
+    26,
+    4
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Single-barrel shotgun",
+   "x": 427,
+   "y": 119,
+   "w": 91,
+   "h": 13,
+   "hires": 2,
+   "origin": [
+    26,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Colt Single Action Army",
+   "x": 520,
+   "y": 119,
+   "w": 45,
+   "h": 23,
+   "hires": 2,
+   "origin": [
+    4,
+    8
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Smith & Wesson .38",
+   "x": 567,
+   "y": 119,
+   "w": 39,
+   "h": 21,
+   "hires": 2,
+   "origin": [
+    4,
+    8
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Double-barrel coach gun",
+   "x": 608,
+   "y": 119,
+   "w": 83,
+   "h": 15,
+   "hires": 2,
+   "origin": [
+    26,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Winchester 1894",
+   "x": 693,
+   "y": 119,
+   "w": 95,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    28,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Springfield M1903",
+   "x": 790,
+   "y": 119,
+   "w": 105,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    30,
+    10
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Winchester 1897 trench gun",
+   "x": 897,
+   "y": 119,
+   "w": 91,
+   "h": 15,
+   "hires": 2,
+   "origin": [
+    26,
+    8
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Colt M1911",
+   "x": 990,
+   "y": 119,
+   "w": 29,
+   "h": 21,
+   "hires": 2,
+   "origin": [
+    4,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Luger P08",
+   "x": 1021,
+   "y": 119,
+   "w": 35,
+   "h": 25,
+   "hires": 2,
+   "origin": [
+    6,
+    10
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Mauser C96",
+   "x": 1058,
+   "y": 119,
+   "w": 41,
+   "h": 21,
+   "hires": 2,
+   "origin": [
+    6,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Remington Model 8",
+   "x": 1101,
+   "y": 119,
+   "w": 91,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    28,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Very flare pistol",
+   "x": 1194,
+   "y": 119,
+   "w": 31,
+   "h": 21,
+   "hires": 2,
+   "origin": [
+    4,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Thompson submachine gun",
+   "x": 1227,
+   "y": 119,
+   "w": 77,
+   "h": 23,
+   "hires": 2,
+   "origin": [
+    26,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "Browning Automatic Rifle",
+   "x": 0,
+   "y": 150,
+   "w": 109,
+   "h": 21,
+   "hires": 2,
+   "origin": [
+    30,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "shot",
+   "x": 111,
+   "y": 150,
+   "w": 91,
+   "h": 15,
+   "hires": 2,
+   "origin": [
+    26,
+    6
+   ]
+  },
+  {
+   "group": "firearms (pointing right)",
+   "name": "rifle",
+   "x": 204,
+   "y": 150,
+   "w": 93,
+   "h": 15,
+   "hires": 2,
+   "origin": [
+    26,
+    4
+   ]
+  },
+  {
+   "group": "thrown / ammo",
+   "name": "arrow",
+   "x": 0,
+   "y": 181,
+   "w": 49,
+   "h": 9,
+   "hires": 2,
+   "origin": [
+    22,
+    4
+   ]
+  },
+  {
+   "group": "thrown / ammo",
+   "name": "Brick",
+   "x": 51,
+   "y": 181,
+   "w": 21,
+   "h": 17,
+   "hires": 2,
+   "origin": [
+    6,
+    8
+   ]
+  },
+  {
+   "group": "short bow: rest, half-draw, full draw with arrow",
+   "name": "bow_rest",
+   "x": 0,
+   "y": 208,
+   "w": 15,
+   "h": 55,
+   "hires": 2,
+   "origin": [
+    -5,
+    27
+   ]
+  },
+  {
+   "group": "short bow: rest, half-draw, full draw with arrow",
+   "name": "bow_half",
+   "x": 17,
+   "y": 208,
+   "w": 49,
+   "h": 55,
+   "hires": 2,
+   "origin": [
+    10,
+    27
+   ]
+  },
+  {
+   "group": "short bow: rest, half-draw, full draw with arrow",
+   "name": "bow_full",
+   "x": 68,
+   "y": 208,
+   "w": 49,
+   "h": 55,
+   "hires": 2,
+   "origin": [
+    23,
+    27
+   ]
+  }
+ ]
+}

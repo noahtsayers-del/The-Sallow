@@ -1,0 +1,473 @@
+{
+ "sheet": "07_containers_stations_lights",
+ "width": 1400,
+ "height": 331,
+ "note": "Recovered from the game's draw routines using alpha-matting (drawn on black and on white to recover true transparency). anchor = the point inside each PNG that corresponds to the object's world position; drawScale is the multiplier the game applies when drawing it.",
+ "sprites": [
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_cabinet_closed",
+   "x": 0,
+   "y": 0,
+   "w": 42,
+   "h": 49,
+   "anchor": [
+    21,
+    44
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_icebox_closed",
+   "x": 44,
+   "y": 0,
+   "w": 42,
+   "h": 55,
+   "anchor": [
+    21,
+    50
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_trunk_closed",
+   "x": 88,
+   "y": 0,
+   "w": 46,
+   "h": 32,
+   "anchor": [
+    23,
+    27
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_hay_closed",
+   "x": 136,
+   "y": 0,
+   "w": 46,
+   "h": 34,
+   "anchor": [
+    23,
+    29
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_feed_bin_closed",
+   "x": 184,
+   "y": 0,
+   "w": 42,
+   "h": 38,
+   "anchor": [
+    21,
+    33
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_cellar_closed",
+   "x": 228,
+   "y": 0,
+   "w": 52,
+   "h": 25,
+   "anchor": [
+    26,
+    20
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_wagon_closed",
+   "x": 282,
+   "y": 0,
+   "w": 104,
+   "h": 42,
+   "anchor": [
+    42,
+    36
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_pew_closed",
+   "x": 388,
+   "y": 0,
+   "w": 52,
+   "h": 28,
+   "anchor": [
+    26,
+    23
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_desk_closed",
+   "x": 442,
+   "y": 0,
+   "w": 42,
+   "h": 34,
+   "anchor": [
+    21,
+    29
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_locker_closed",
+   "x": 486,
+   "y": 0,
+   "w": 42,
+   "h": 58,
+   "anchor": [
+    21,
+    53
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_footlocker_closed",
+   "x": 530,
+   "y": 0,
+   "w": 42,
+   "h": 28,
+   "anchor": [
+    21,
+    23
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_shelf_closed",
+   "x": 574,
+   "y": 0,
+   "w": 42,
+   "h": 52,
+   "anchor": [
+    21,
+    47
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_dresser_closed",
+   "x": 618,
+   "y": 0,
+   "w": 46,
+   "h": 40,
+   "anchor": [
+    23,
+    35
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_crate_closed",
+   "x": 666,
+   "y": 0,
+   "w": 42,
+   "h": 34,
+   "anchor": [
+    21,
+    29
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_cabinet_open",
+   "x": 710,
+   "y": 0,
+   "w": 42,
+   "h": 49,
+   "anchor": [
+    21,
+    44
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_icebox_open",
+   "x": 754,
+   "y": 0,
+   "w": 45,
+   "h": 55,
+   "anchor": [
+    24,
+    50
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_trunk_open",
+   "x": 801,
+   "y": 0,
+   "w": 46,
+   "h": 41,
+   "anchor": [
+    23,
+    36
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_hay_open",
+   "x": 849,
+   "y": 0,
+   "w": 46,
+   "h": 34,
+   "anchor": [
+    23,
+    29
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_feed_bin_open",
+   "x": 897,
+   "y": 0,
+   "w": 42,
+   "h": 44,
+   "anchor": [
+    21,
+    39
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_cellar_open",
+   "x": 941,
+   "y": 0,
+   "w": 52,
+   "h": 38,
+   "anchor": [
+    26,
+    33
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_wagon_open",
+   "x": 995,
+   "y": 0,
+   "w": 104,
+   "h": 42,
+   "anchor": [
+    42,
+    36
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_pew_open",
+   "x": 1101,
+   "y": 0,
+   "w": 52,
+   "h": 28,
+   "anchor": [
+    26,
+    23
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_desk_open",
+   "x": 1155,
+   "y": 0,
+   "w": 42,
+   "h": 34,
+   "anchor": [
+    21,
+    29
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_locker_open",
+   "x": 1199,
+   "y": 0,
+   "w": 42,
+   "h": 58,
+   "anchor": [
+    21,
+    53
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_footlocker_open",
+   "x": 1243,
+   "y": 0,
+   "w": 42,
+   "h": 32,
+   "anchor": [
+    21,
+    27
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_shelf_open",
+   "x": 1287,
+   "y": 0,
+   "w": 42,
+   "h": 52,
+   "anchor": [
+    21,
+    47
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_dresser_open",
+   "x": 1331,
+   "y": 0,
+   "w": 46,
+   "h": 40,
+   "anchor": [
+    23,
+    35
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "lootable containers (closed, then opened/searched)",
+   "name": "container_crate_open",
+   "x": 0,
+   "y": 60,
+   "w": 42,
+   "h": 38,
+   "anchor": [
+    21,
+    33
+   ],
+   "drawScale": 1.5
+  },
+  {
+   "group": "Warwick stations",
+   "name": "station_bench",
+   "x": 0,
+   "y": 108,
+   "w": 66,
+   "h": 42,
+   "anchor": [
+    33,
+    37
+   ],
+   "drawScale": 1.4
+  },
+  {
+   "group": "Warwick stations",
+   "name": "station_stash",
+   "x": 68,
+   "y": 108,
+   "w": 62,
+   "h": 35,
+   "anchor": [
+    31,
+    30
+   ],
+   "drawScale": 1.4
+  },
+  {
+   "group": "Warwick stations",
+   "name": "station_bed",
+   "x": 132,
+   "y": 108,
+   "w": 62,
+   "h": 57,
+   "anchor": [
+    31,
+    52
+   ],
+   "drawScale": 1.4
+  },
+  {
+   "group": "lights and fire",
+   "name": "street_lamp",
+   "x": 0,
+   "y": 175,
+   "w": 24,
+   "h": 78,
+   "anchor": [
+    4,
+    76
+   ],
+   "drawScale": 1.6
+  },
+  {
+   "group": "lights and fire",
+   "name": "wall_torch",
+   "x": 26,
+   "y": 175,
+   "w": 12,
+   "h": 60,
+   "anchor": [
+    5,
+    60
+   ],
+   "drawScale": 1.6
+  },
+  {
+   "group": "lights and fire",
+   "name": "campfire",
+   "x": 40,
+   "y": 175,
+   "w": 32,
+   "h": 29,
+   "anchor": [
+    16,
+    21
+   ]
+  },
+  {
+   "group": "stairs",
+   "name": "stairs_up",
+   "x": 0,
+   "y": 263,
+   "w": 30,
+   "h": 68,
+   "anchor": [
+    15,
+    52
+   ]
+  },
+  {
+   "group": "stairs",
+   "name": "stairs_down",
+   "x": 32,
+   "y": 263,
+   "w": 34,
+   "h": 34,
+   "anchor": [
+    17,
+    17
+   ]
+  }
+ ]
+}

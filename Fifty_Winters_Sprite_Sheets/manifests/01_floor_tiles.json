@@ -1,0 +1,1640 @@
+{
+ "sheet": "01_floor_tiles",
+ "width": 512,
+ "height": 288,
+ "note": "Every tile is 32x32, 16 per row, grouped by terrain type. Tiles are pulled from the game's own painted world, so edge-blends, cracks, puddles and grime decals are real in-game variants. (tile = map coordinate it came from)",
+ "sprites": [
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_00",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    386,
+    19
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_01",
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    302,
+    32
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_02",
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    561,
+    66
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_03",
+   "x": 96,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    613,
+    173
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_04",
+   "x": 128,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    218,
+    86
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_05",
+   "x": 160,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    151,
+    378
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_06",
+   "x": 192,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    609,
+    44
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_07",
+   "x": 224,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    599,
+    44
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_08",
+   "x": 256,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    317,
+    185
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_09",
+   "x": 288,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    730,
+    80
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_10",
+   "x": 320,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    566,
+    143
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_11",
+   "x": 352,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    226,
+    89
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_12",
+   "x": 384,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    65,
+    364
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_13",
+   "x": 416,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    186,
+    120
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_14",
+   "x": 448,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    143,
+    244
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_15",
+   "x": 480,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    417,
+    169
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_16",
+   "x": 0,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    141,
+    62
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_17",
+   "x": 32,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    520,
+    119
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_18",
+   "x": 64,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    290,
+    93
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_19",
+   "x": 96,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    598,
+    279
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_20",
+   "x": 128,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    683,
+    15
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_21",
+   "x": 160,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    509,
+    36
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_22",
+   "x": 192,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    395,
+    399
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_23",
+   "x": 224,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    794,
+    172
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_24",
+   "x": 256,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    244,
+    35
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_25",
+   "x": 288,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    84,
+    234
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_26",
+   "x": 320,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    510,
+    116
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_27",
+   "x": 352,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    778,
+    315
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_28",
+   "x": 384,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    156,
+    5
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_29",
+   "x": 416,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    126,
+    71
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_30",
+   "x": 448,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    437,
+    362
+   ]
+  },
+  {
+   "group": "ground_grass",
+   "name": "ground_grass_31",
+   "x": 480,
+   "y": 32,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    488,
+    42
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_00",
+   "x": 0,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    489,
+    300
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_01",
+   "x": 32,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    389,
+    157
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_02",
+   "x": 64,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    384,
+    141
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_03",
+   "x": 96,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    818,
+    364
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_04",
+   "x": 128,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    796,
+    387
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_05",
+   "x": 160,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    642,
+    277
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_06",
+   "x": 192,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    612,
+    200
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_07",
+   "x": 224,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    626,
+    239
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_08",
+   "x": 256,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    757,
+    312
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_09",
+   "x": 288,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    701,
+    309
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_10",
+   "x": 320,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    819,
+    215
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_11",
+   "x": 352,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    640,
+    197
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_12",
+   "x": 384,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    612,
+    365
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_13",
+   "x": 416,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    507,
+    300
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_14",
+   "x": 448,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    59,
+    48
+   ]
+  },
+  {
+   "group": "road_asphalt",
+   "name": "road_asphalt_15",
+   "x": 480,
+   "y": 64,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    640,
+    241
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_00",
+   "x": 0,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    723,
+    222
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_01",
+   "x": 32,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    646,
+    275
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_02",
+   "x": 64,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    800,
+    384
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_03",
+   "x": 96,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    776,
+    369
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_04",
+   "x": 128,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    813,
+    243
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_05",
+   "x": 160,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    727,
+    401
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_06",
+   "x": 192,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    725,
+    348
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_07",
+   "x": 224,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    727,
+    273
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_08",
+   "x": 256,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    653,
+    237
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_09",
+   "x": 288,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    727,
+    248
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_10",
+   "x": 320,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    171,
+    42
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_11",
+   "x": 352,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    646,
+    278
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_12",
+   "x": 384,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    698,
+    400
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_13",
+   "x": 416,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    661,
+    258
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_14",
+   "x": 448,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    712,
+    348
+   ]
+  },
+  {
+   "group": "cobble",
+   "name": "cobble_15",
+   "x": 480,
+   "y": 96,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    640,
+    253
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_00",
+   "x": 0,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    107,
+    47
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_01",
+   "x": 32,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    28,
+    264
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_02",
+   "x": 64,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    55,
+    215
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_03",
+   "x": 96,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    55,
+    382
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_04",
+   "x": 128,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    50,
+    302
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_05",
+   "x": 160,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    37,
+    302
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_06",
+   "x": 192,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    28,
+    402
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_07",
+   "x": 224,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    188,
+    46
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_08",
+   "x": 256,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    126,
+    300
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_09",
+   "x": 288,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    173,
+    139
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_10",
+   "x": 320,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    79,
+    324
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_11",
+   "x": 352,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    318,
+    301
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_12",
+   "x": 384,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    174,
+    181
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_13",
+   "x": 416,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    28,
+    311
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_14",
+   "x": 448,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    482,
+    212
+   ]
+  },
+  {
+   "group": "dirt_road",
+   "name": "dirt_road_15",
+   "x": 480,
+   "y": 128,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    242,
+    302
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_00",
+   "x": 0,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    488,
+    89
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_01",
+   "x": 32,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    799,
+    174
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_02",
+   "x": 64,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    388,
+    395
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_03",
+   "x": 96,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    498,
+    195
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_04",
+   "x": 128,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    39,
+    261
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_05",
+   "x": 160,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    215,
+    387
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_06",
+   "x": 192,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    261,
+    87
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_07",
+   "x": 224,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    234,
+    143
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_08",
+   "x": 256,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    736,
+    171
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_09",
+   "x": 288,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    118,
+    140
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_10",
+   "x": 320,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    436,
+    220
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_11",
+   "x": 352,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    64,
+    280
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_12",
+   "x": 384,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    591,
+    362
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_13",
+   "x": 416,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    365,
+    377
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_14",
+   "x": 448,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    212,
+    348
+   ]
+  },
+  {
+   "group": "field_furrows",
+   "name": "field_furrows_15",
+   "x": 480,
+   "y": 160,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    584,
+    282
+   ]
+  },
+  {
+   "group": "rail_horizontal",
+   "name": "rail_horizontal_00",
+   "x": 0,
+   "y": 192,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    366,
+    74
+   ]
+  },
+  {
+   "group": "rail_horizontal",
+   "name": "rail_horizontal_01",
+   "x": 32,
+   "y": 192,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    727,
+    74
+   ]
+  },
+  {
+   "group": "rail_horizontal",
+   "name": "rail_horizontal_02",
+   "x": 64,
+   "y": 192,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    614,
+    74
+   ]
+  },
+  {
+   "group": "rail_horizontal",
+   "name": "rail_horizontal_03",
+   "x": 96,
+   "y": 192,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    696,
+    74
+   ]
+  },
+  {
+   "group": "rail_horizontal",
+   "name": "rail_horizontal_04",
+   "x": 128,
+   "y": 192,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    443,
+    74
+   ]
+  },
+  {
+   "group": "rail_horizontal",
+   "name": "rail_horizontal_05",
+   "x": 160,
+   "y": 192,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    4,
+    74
+   ]
+  },
+  {
+   "group": "rail_horizontal",
+   "name": "rail_horizontal_06",
+   "x": 192,
+   "y": 192,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    146,
+    74
+   ]
+  },
+  {
+   "group": "rail_horizontal",
+   "name": "rail_horizontal_07",
+   "x": 224,
+   "y": 192,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    675,
+    74
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_00",
+   "x": 0,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    92,
+    27
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_01",
+   "x": 32,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    530,
+    355
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_02",
+   "x": 64,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    711,
+    381
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_03",
+   "x": 96,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    651,
+    177
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_04",
+   "x": 128,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    653,
+    227
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_05",
+   "x": 160,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    538,
+    337
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_06",
+   "x": 192,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    628,
+    380
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_07",
+   "x": 224,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    629,
+    294
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_08",
+   "x": 256,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    19,
+    37
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_09",
+   "x": 288,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    312,
+    294
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_10",
+   "x": 320,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    666,
+    402
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_11",
+   "x": 352,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    237,
+    290
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_12",
+   "x": 384,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    258,
+    165
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_13",
+   "x": 416,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    206,
+    316
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_14",
+   "x": 448,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    333,
+    200
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_15",
+   "x": 480,
+   "y": 224,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    689,
+    299
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_16",
+   "x": 0,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    713,
+    289
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_17",
+   "x": 32,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    620,
+    244
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_18",
+   "x": 64,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    472,
+    249
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_19",
+   "x": 96,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    84,
+    362
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_20",
+   "x": 128,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    336,
+    320
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_21",
+   "x": 160,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    460,
+    259
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_22",
+   "x": 192,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    806,
+    307
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_23",
+   "x": 224,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    737,
+    277
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_24",
+   "x": 256,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    680,
+    383
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_25",
+   "x": 288,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    473,
+    156
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_26",
+   "x": 320,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    619,
+    360
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_27",
+   "x": 352,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    347,
+    146
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_28",
+   "x": 384,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    548,
+    292
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_29",
+   "x": 416,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    149,
+    50
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_30",
+   "x": 448,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    391,
+    147
+   ]
+  },
+  {
+   "group": "floor_wood_planks",
+   "name": "floor_wood_planks_31",
+   "x": 480,
+   "y": 256,
+   "w": 32,
+   "h": 32,
+   "tile": [
+    545,
+    296
+   ]
+  }
+ ]
+}

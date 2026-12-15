@@ -1,0 +1,384 @@
+{
+ "sheet": "15_faces_features",
+ "width": 1656,
+ "height": 3284,
+ "note": "272x320 painted portraits (what the HUD and character creator show). Each swaps one face feature on the same default survivor.",
+ "sprites": [
+  {
+   "group": "face shapes",
+   "name": "face_shape_oval",
+   "x": 0,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face shapes",
+   "name": "face_shape_round",
+   "x": 276,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face shapes",
+   "name": "face_shape_square",
+   "x": 552,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face shapes",
+   "name": "face_shape_long",
+   "x": 828,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face shapes",
+   "name": "face_shape_narrow",
+   "x": 1104,
+   "y": 0,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eyes",
+   "name": "eyes_normal",
+   "x": 0,
+   "y": 330,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eyes",
+   "name": "eyes_narrow",
+   "x": 276,
+   "y": 330,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eyes",
+   "name": "eyes_wide",
+   "x": 552,
+   "y": 330,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eyes",
+   "name": "eyes_droopy",
+   "x": 828,
+   "y": 330,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eyes",
+   "name": "eyes_hooded",
+   "x": 1104,
+   "y": 330,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eye colours",
+   "name": "eyecolor_0",
+   "x": 0,
+   "y": 660,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eye colours",
+   "name": "eyecolor_1",
+   "x": 276,
+   "y": 660,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eye colours",
+   "name": "eyecolor_2",
+   "x": 552,
+   "y": 660,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eye colours",
+   "name": "eyecolor_3",
+   "x": 828,
+   "y": 660,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eye colours",
+   "name": "eyecolor_4",
+   "x": 1104,
+   "y": 660,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "eye colours",
+   "name": "eyecolor_5",
+   "x": 1380,
+   "y": 660,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "brows",
+   "name": "brows_flat",
+   "x": 0,
+   "y": 990,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "brows",
+   "name": "brows_arched",
+   "x": 276,
+   "y": 990,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "brows",
+   "name": "brows_angled",
+   "x": 552,
+   "y": 990,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "brows",
+   "name": "brows_heavy",
+   "x": 828,
+   "y": 990,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "brows",
+   "name": "brows_thin",
+   "x": 1104,
+   "y": 990,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "noses",
+   "name": "nose_small",
+   "x": 0,
+   "y": 1320,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "noses",
+   "name": "nose_broad",
+   "x": 276,
+   "y": 1320,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "noses",
+   "name": "nose_long",
+   "x": 552,
+   "y": 1320,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "noses",
+   "name": "nose_hooked",
+   "x": 828,
+   "y": 1320,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "noses",
+   "name": "nose_crooked",
+   "x": 1104,
+   "y": 1320,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "mouths",
+   "name": "mouth_thin",
+   "x": 0,
+   "y": 1650,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "mouths",
+   "name": "mouth_wide",
+   "x": 276,
+   "y": 1650,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "mouths",
+   "name": "mouth_full",
+   "x": 552,
+   "y": 1650,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "mouths",
+   "name": "mouth_frown",
+   "x": 828,
+   "y": 1650,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "mouths",
+   "name": "mouth_smirk",
+   "x": 1104,
+   "y": 1650,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "ages",
+   "name": "age_young",
+   "x": 0,
+   "y": 1980,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "ages",
+   "name": "age_adult",
+   "x": 276,
+   "y": 1980,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "ages",
+   "name": "age_old",
+   "x": 552,
+   "y": 1980,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_0",
+   "x": 0,
+   "y": 2310,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_1",
+   "x": 276,
+   "y": 2310,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_2",
+   "x": 552,
+   "y": 2310,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_3",
+   "x": 828,
+   "y": 2310,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_4",
+   "x": 1104,
+   "y": 2310,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "skin tones",
+   "name": "skin_5",
+   "x": 1380,
+   "y": 2310,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face marks (one each)",
+   "name": "mark_scar",
+   "x": 0,
+   "y": 2640,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face marks (one each)",
+   "name": "mark_eyescar",
+   "x": 276,
+   "y": 2640,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face marks (one each)",
+   "name": "mark_burn",
+   "x": 552,
+   "y": 2640,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face marks (one each)",
+   "name": "mark_freckles",
+   "x": 828,
+   "y": 2640,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face marks (one each)",
+   "name": "mark_bruise",
+   "x": 1104,
+   "y": 2640,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face marks (one each)",
+   "name": "mark_stitches",
+   "x": 1380,
+   "y": 2640,
+   "w": 272,
+   "h": 320
+  },
+  {
+   "group": "face marks (one each)",
+   "name": "mark_dirt",
+   "x": 0,
+   "y": 2964,
+   "w": 272,
+   "h": 320
+  }
+ ]
+}

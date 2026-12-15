@@ -1,0 +1,3 @@
+Server source availability
+
+No server source files were present in the supplied ZIP or in the available Fifty Winters project artifacts inspected for this package. The server executable is included unchanged under Builds/, but its implementation source and a reproducible native build project are not available here.

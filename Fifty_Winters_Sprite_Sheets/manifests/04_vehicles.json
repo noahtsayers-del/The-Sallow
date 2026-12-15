@@ -1,0 +1,162 @@
+{
+ "sheet": "04_vehicles",
+ "width": 1024,
+ "height": 400,
+ "note": "Wrecked cars drawn at 2x the game's base pixel grid (hires:2).",
+ "sprites": [
+  {
+   "group": "cars (final, 2x res) - horizontal then vertical, 5 paint colours",
+   "name": "car_0_horizontal",
+   "x": 0,
+   "y": 0,
+   "w": 144,
+   "h": 100,
+   "hires": 2
+  },
+  {
+   "group": "cars (final, 2x res) - horizontal then vertical, 5 paint colours",
+   "name": "car_0_vertical",
+   "x": 146,
+   "y": 0,
+   "w": 76,
+   "h": 156,
+   "hires": 2
+  },
+  {
+   "group": "cars (final, 2x res) - horizontal then vertical, 5 paint colours",
+   "name": "car_1_horizontal",
+   "x": 224,
+   "y": 0,
+   "w": 144,
+   "h": 100,
+   "hires": 2
+  },
+  {
+   "group": "cars (final, 2x res) - horizontal then vertical, 5 paint colours",
+   "name": "car_1_vertical",
+   "x": 370,
+   "y": 0,
+   "w": 76,
+   "h": 156,
+   "hires": 2
+  },
+  {
+   "group": "cars (final, 2x res) - horizontal then vertical, 5 paint colours",
+   "name": "car_2_horizontal",
+   "x": 448,
+   "y": 0,
+   "w": 144,
+   "h": 100,
+   "hires": 2
+  },
+  {
+   "group": "cars (final, 2x res) - horizontal then vertical, 5 paint colours",
+   "name": "car_2_vertical",
+   "x": 594,
+   "y": 0,
+   "w": 76,
+   "h": 156,
+   "hires": 2
+  },
+  {
+   "group": "cars (final, 2x res) - horizontal then vertical, 5 paint colours",
+   "name": "car_3_horizontal",
+   "x": 672,
+   "y": 0,
+   "w": 144,
+   "h": 100,
+   "hires": 2
+  },
+  {
+   "group": "cars (final, 2x res) - horizontal then vertical, 5 paint colours",
+   "name": "car_3_vertical",
+   "x": 818,
+   "y": 0,
+   "w": 76,
+   "h": 156,
+   "hires": 2
+  },
+  {
+   "group": "cars (final, 2x res) - horizontal then vertical, 5 paint colours",
+   "name": "car_4_horizontal",
+   "x": 0,
+   "y": 158,
+   "w": 144,
+   "h": 100,
+   "hires": 2
+  },
+  {
+   "group": "cars (final, 2x res) - horizontal then vertical, 5 paint colours",
+   "name": "car_4_vertical",
+   "x": 146,
+   "y": 158,
+   "w": 76,
+   "h": 156,
+   "hires": 2
+  },
+  {
+   "group": "cars (legacy low-res set, defined in code but superseded)",
+   "name": "legacy_car_0_horizontal",
+   "x": 0,
+   "y": 324,
+   "w": 70,
+   "h": 48
+  },
+  {
+   "group": "cars (legacy low-res set, defined in code but superseded)",
+   "name": "legacy_car_0_vertical",
+   "x": 72,
+   "y": 324,
+   "w": 36,
+   "h": 76
+  },
+  {
+   "group": "cars (legacy low-res set, defined in code but superseded)",
+   "name": "legacy_car_1_horizontal",
+   "x": 110,
+   "y": 324,
+   "w": 70,
+   "h": 48
+  },
+  {
+   "group": "cars (legacy low-res set, defined in code but superseded)",
+   "name": "legacy_car_1_vertical",
+   "x": 182,
+   "y": 324,
+   "w": 36,
+   "h": 76
+  },
+  {
+   "group": "cars (legacy low-res set, defined in code but superseded)",
+   "name": "legacy_car_2_horizontal",
+   "x": 220,
+   "y": 324,
+   "w": 70,
+   "h": 48
+  },
+  {
+   "group": "cars (legacy low-res set, defined in code but superseded)",
+   "name": "legacy_car_2_vertical",
+   "x": 292,
+   "y": 324,
+   "w": 36,
+   "h": 76
+  },
+  {
+   "group": "cars (legacy low-res set, defined in code but superseded)",
+   "name": "legacy_car_3_horizontal",
+   "x": 330,
+   "y": 324,
+   "w": 70,
+   "h": 48
+  },
+  {
+   "group": "cars (legacy low-res set, defined in code but superseded)",
+   "name": "legacy_car_3_vertical",
+   "x": 402,
+   "y": 324,
+   "w": 36,
+   "h": 76
+  }
+ ]
+}
