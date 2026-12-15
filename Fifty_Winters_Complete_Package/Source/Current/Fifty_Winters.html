@@ -1727,6 +1727,13 @@ const OPTS=[['Starting melee weapon','smelee','chips',START_MELEE,()=>!started],
   ['Headwear','head','chips',HEADS],['Headwear color','headC','sw',HEADC,L=>L.head!=='none'],['Top','top','chips',TOPS,null,(v,L)=>v!=='dress'||L.sex==='f'],['Top color','topC','sw',CLOTHC],
   ['Shirt underneath','shirtC','sw',SHIRTC,L=>['duster','vest','poncho','overalls','cloak','scrap','cardigan','suspenders'].includes(L.top)],['Bottoms','bottom','chips',BOTTOMS,L=>L.top!=='dress'&&L.top!=='overalls'],['Bottoms color','bottomC','sw',BOTC,L=>L.top!=='dress'&&L.top!=='overalls'],
   ['Boots','boots','sw',BOOTC],['Gloves','gloves','chips',GLOVES],['Scarf','scarf','swNone',SCARFC],['Bandolier','bandolier','bool',['no','yes']],['Gear (pick any)','gear','multi',GEAR]];
+const OPT_GROUPS=[
+  ['The basics','Who you are, and what you carry into Warwick.',['smelee','sex','build','skin','age']],
+  ['Face','The details that make the face yours.',['fshape','feyes','eyes','fbrows','fnose','fmouth','marks']],
+  ['Hair & headwear','Hair, facial hair, and what you wear against the weather.',['hair','hairC','facial','eyewear','head','headC']],
+  ['Clothing','Practical layers, worn colors, and working clothes.',['top','topC','shirtC','bottom','bottomC','boots','gloves','scarf','bandolier']],
+  ['Personal effects','Small things worth keeping close.',['gear']]
+];
 function renderOpts(){
   const renderRow=([lab,key,kind,vals,_,ok])=>{
     let h='';
