@@ -83,6 +83,50 @@ button:hover{background:#221d19;border-color:#fff}button:focus-visible{outline:2
 .eq b{display:block;font-weight:600;font-size:15px}.eq small{color:var(--dim);font-size:13px}.eqi{width:40px;height:40px;display:grid;place-items:center}.eqi img{width:40px;height:40px;image-rendering:pixelated}
 .ivd p{margin:0 0 8px;font-size:14px;color:#c8bca8}.ivd .ivt{font-size:17px;color:#e8dcc4;font-weight:600}.ivd .ivhint{color:#8a8070;font-size:13px}
 .ivb{display:flex;gap:6px;flex-wrap:wrap}.ivb button{min-height:40px;padding:0 14px;font-size:15px}
+
+/* CHARACTER CREATOR: a restrained, workshop-like layout that lets the survivor remain the focus. */
+#cc{padding:clamp(10px,2.5vw,28px);background:radial-gradient(ellipse at 50% 28%,rgba(48,38,27,.34),rgba(5,5,5,.96))}
+#cc .card.wide{width:min(1080px,100%);padding:clamp(18px,2.8vw,30px);border-color:#5a5145;background:linear-gradient(145deg,#11100e,#090807 72%);box-shadow:0 18px 70px rgba(0,0,0,.58),inset 0 0 0 2px rgba(201,191,169,.035)}
+#cc .kick{letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:#a8785d}
+#cc .h2{margin-bottom:5px}
+.ccintro{margin:0 0 20px;color:#9c9180;font:italic 16px/1.45 "IM Fell English",Georgia,serif}
+#cc .ccg{grid-template-columns:minmax(270px,350px) minmax(0,1fr);gap:clamp(18px,3vw,34px)}
+#cc .pvw{position:sticky;top:10px;padding:14px 12px 16px;border:1px solid #332d26;background:linear-gradient(180deg,#15120f,#0b0908);box-shadow:inset 0 0 0 3px rgba(255,255,255,.018)}
+#cc #pp{width:144px;height:170px;border-color:#514536;background:#100d0a}
+#cc #pv{width:256px;height:344px;border-color:#514536;background:#100d0a;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+#cc .turn{gap:6px}
+#cc .turn button{min-width:48px;border-color:#4b4135;background:#17130f;color:#c9bfa9}
+#cc .ghost{border-color:#6b5545;color:#c9bfa9}
+#cc .opts{max-height:min(66vh,680px);padding:2px 10px 8px 0;gap:17px;scrollbar-color:#5b4d3e #100e0c;scrollbar-width:thin}
+#cc .optgroup{padding:12px 13px 13px;border:1px solid #302a23;background:linear-gradient(135deg,rgba(31,26,21,.72),rgba(13,11,9,.76));}
+#cc .optgroup-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 10px;padding-bottom:7px;border-bottom:1px solid #302a23}
+#cc .optgroup-head h3{margin:0;color:#d0c4ae;font:400 21px/1.1 "IM Fell English",Georgia,serif}
+#cc .optgroup-head p{margin:0;color:#756b5d;font-size:11px;text-align:right}
+#cc .optgroup-rows{display:grid;gap:12px}
+#cc .row{gap:7px}
+#cc .row>span{font-size:12px;letter-spacing:.045em;color:#9b907e}
+#cc .chip{min-height:33px;padding:0 10px;border-color:#393229;background:#100e0c;color:#a99f8e;font-size:14px}
+#cc .chip:hover{border-color:#74614b;background:#211a14;color:#e1d5bf}
+#cc .chip[aria-pressed=true]{border-color:#a88a68;background:#30251a;color:#eadbc1;box-shadow:inset 0 0 0 1px rgba(168,138,104,.14)}
+#cc .sw{width:30px;height:30px;min-height:30px;border:2px solid #28231e;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+#cc .sw[aria-pressed=true]{border-color:#e4d4b8;box-shadow:0 0 0 1px #0a0908,0 0 0 2px #9a7958}
+#cc .ccfoot{margin-top:20px;padding-top:14px;border-top:1px solid #302a23}
+#cc .ccfoot p{color:#827766}
+#cc #begin{min-width:142px;background:#33251b;border-color:#9b7657;color:#eadbc1}
+#cc #begin:hover{background:#493323;border-color:#c5a17b}
+@media(max-width:860px){
+  #cc .ccg{grid-template-columns:1fr}
+  #cc .pvw{position:static;display:grid;grid-template-columns:1fr;justify-items:center}
+  #cc .opts{max-height:none;overflow:visible;padding-right:0}
+}
+@media(max-width:520px){
+  #cc .pvrow{gap:8px}
+  #cc #pv{width:192px;height:258px}
+  #cc #pp{width:112px;height:132px}
+  #cc .optgroup{padding:10px}
+  #cc .optgroup-head{align-items:flex-start;flex-direction:column;gap:3px}
+  #cc .optgroup-head p{text-align:left}
+}
 </style>
 <canvas id="c"></canvas>
 <div id="ov" class="ov">
@@ -131,6 +175,7 @@ button:hover{background:#221d19;border-color:#fff}button:focus-visible{outline:2
   <div class="card wide">
     <p class="kick">Before you head out</p>
     <h1 class="h2">Your survivor</h1>
+    <p class="ccintro">Put a face to the years you have lived through. Nothing here is new, clean, or untouched.</p>
     <div class="ccg">
       <div class="pvw"><div class="pvrow"><div class="ppw"><canvas id="pp" width="272" height="320" aria-label="Portrait of your survivor"></canvas><label class="pinj">Preview wounds<input id="pinj" type="range" min="0" max="100" value="0"></label></div><canvas id="pv" width="128" height="172" aria-label="Preview of your survivor"></canvas></div>
         <div class="turn"><button id="tl" aria-label="Turn left">&#9664;</button><button id="tr" aria-label="Turn right">&#9654;</button></div>
@@ -466,15 +511,23 @@ const DEFAULT_LOOK={sex:'m',build:'gaunt',skin:1,hair:'messy',hairC:'#3a2a1c',fa
 const mixHex=(a,b,t)=>{const A=parseInt(a.slice(1),16),B=parseInt(b.slice(1),16),m=s=>Math.round(((A>>s)&255)*(1-t)+((B>>s)&255)*t);return '#'+[16,8,0].map(s=>m(s).toString(16).padStart(2,'0')).join('')};
 const pickR=a=>a[Math.floor(Math.random()*a.length)];
 const wpick=pairs=>{let t=Math.random()*pairs.reduce((s,p)=>s+p[1],0);for(const [v,w] of pairs){if((t-=w)<=0)return v}return pairs[0][0]};
+const OUTFIT_PALETTES=[
+  {top:'#4e5a3e',shirt:'#8a7a62',bottom:'#3a3028',boots:'#1e1812',head:'#2e2218',scarf:'#6e2a1e'},
+  {top:'#3e4a5a',shirt:'#a89a80',bottom:'#2e3440',boots:'#3a2a1c',head:'#3a3a3e',scarf:'#5a5a3a'},
+  {top:'#5a3a3a',shirt:'#8a7a62',bottom:'#4a4234',boots:'#2a2a2a',head:'#5a3a2a',scarf:'#3e4a5a'},
+  {top:'#6a6250',shirt:'#9a8a6a',bottom:'#3a3028',boots:'#4a3a2a',head:'#6a5a3a',scarf:'#7a6a4a'},
+  {top:'#3a3a3e',shirt:'#6a7268',bottom:'#2a2a2a',boots:'#1e1812',head:'#3a3a3e',scarf:'#4a2a3a'}
+];
 function randLook(zombie){const sex=Math.random()<.5?'m':'f';
   const hair=sex==='m'?wpick([['short',4],['messy',3],['buzz',2],['bald',2],['long',1],['ponytail',1]]):wpick([['long',4],['ponytail',3],['bun',2],['braid',2],['short',1],['messy',1],['buzz',.4]]);
-  const top=zombie?wpick([['shirt',3],['suspenders',3],['vest',2.5],['overalls',2.5],['jacket',2],['cardigan',1.5],['sweater',1.2],['tank',1],['dress',sex==='f'?3:0],['duster',.6],['greatcoat',.7],['poncho',.3],['cloak',.3],['scrap',.3]]):pickR(TOPS.filter(t=>t!=='dress'||sex==='f'));
+  const top=zombie?wpick([['shirt',3],['suspenders',3],['vest',2.5],['overalls',2.5],['jacket',2],['cardigan',1.5],['sweater',1.2],['tank',1],['dress',sex==='f'?3:0],['duster',.6],['greatcoat',.7],['poncho',.3],['cloak',.3],['scrap',.3]]):wpick([['shirt',2.2],['suspenders',1.5],['vest',1.3],['overalls',1.2],['jacket',1.8],['cardigan',.8],['sweater',.9],['tank',.2],['dress',sex==='f'?1.1:0],['duster',.8],['greatcoat',.9],['poncho',.15],['cloak',.08],['scrap',.12]]);
+  const palette=zombie?null:pickR(OUTFIT_PALETTES);
   const marks=MARKS.filter(()=>Math.random()<(zombie?.12:.2));
-  return {sex,build:Math.random()<(zombie?.85:.75)?'gaunt':'sturdy',skin:Math.floor(Math.random()*SKINS.length),hair,hairC:zombie?wpick([[pickR(HAIRC),3],['#9a9a92',1],['#5a5a52',1]]):pickR(HAIRC),
+  return {sex,build:Math.random()<(zombie?.85:.75)?'gaunt':'sturdy',skin:Math.floor(Math.random()*SKINS.length),hair,hairC:zombie?wpick([[pickR(HAIRC),3],['#9a9a92',1],['#5a5a52',1]]):wpick([['#1e1a16',3],['#3a2a1c',4],['#5a3e26',3],['#8a6a3e',1.5],['#7a2e1a',.7],['#9a9a92',.7],['#d8d0c0',.35]]),
     facial:sex==='m'?wpick([['none',3],['stubble',3],['beard',2],['mustache',1]]):'none',
-    head:zombie?wpick([['none',7],['fedora',1.4],['flatcap',1.4],['bowler',.6],['beanie',.5],['widebrim',.5],['bandana',.3],['hood',.3],['goggles',.15],['facewrap',.2]]):pickR(HEADS),headC:pickR(HEADC),
-    top,topC:pickR(CLOTHC),shirtC:pickR(SHIRTC),bottom:sex==='f'?wpick([['pants',2],['ragged',1.2],['skirt',top==='dress'?0:4],['breeches',.5],['knickers',.4]]):wpick([['pants',5],['breeches',1.5],['ragged',1.5],['knickers',.8]]),
-    bottomC:pickR(BOTC),boots:pickR(BOOTC),scarf:Math.random()<(zombie?.1:.45)?pickR(SCARFC):null,
+    head:zombie?wpick([['none',7],['fedora',1.4],['flatcap',1.4],['bowler',.6],['beanie',.5],['widebrim',.5],['bandana',.3],['hood',.3],['goggles',.15],['facewrap',.2]]):pickR(HEADS),headC:palette?palette.head:pickR(HEADC),
+    top,topC:palette?palette.top:pickR(CLOTHC),shirtC:palette?palette.shirt:pickR(SHIRTC),bottom:sex==='f'?wpick([['pants',2],['ragged',1.2],['skirt',top==='dress'?0:4],['breeches',.5],['knickers',.4]]):wpick([['pants',5],['breeches',1.5],['ragged',1.5],['knickers',.8]]),
+    bottomC:palette?palette.bottom:pickR(BOTC),boots:palette?palette.boots:pickR(BOOTC),scarf:Math.random()<(zombie?.1:.45)?(palette?palette.scarf:pickR(SCARFC)):null,
     eyewear:Math.random()<.12?(Math.random()<.75?'glasses':'patch'):'none',gloves:Math.random()<(zombie?.15:.5)?pickR(['fingerless','work']):'none',bandolier:!zombie&&Math.random()<.25,marks,seed:(Math.random()*1e9)|0,eyes:pickR(EYESC),age:zombie?wpick([['young',1],['adult',3],['old',1.5]]):wpick([['young',1],['adult',3],['old',1]]),gear:GEAR.filter(g=>Math.random()<(zombie?(g==='dogtags'||g==='watch'?.12:0):.35)),...(zombie?{}:{fshape:pickR(FACE_SHAPES),feyes:pickR(FACE_EYES),fbrows:pickR(FACE_BROWS),fnose:pickR(FACE_NOSES),fmouth:pickR(FACE_MOUTHS)})}}
 function zombieExtras(look){const rot=Math.random()<.18,base=SKINS[look.skin],skin=rot?mixHex(base,'#8a8670',.75):mixHex(base,'#7a8a66',.5);
   return {seed:(Math.random()*1e9)|0,skin,skinD:hex2(skin,-24),ribs:Math.random()<(rot?.3:.08),oneArm:Math.random()<.07,bare:Math.random()<.35,bloody:R(2,5)}}
@@ -1674,14 +1727,24 @@ const OPTS=[['Starting melee weapon','smelee','chips',START_MELEE,()=>!started],
   ['Headwear','head','chips',HEADS],['Headwear color','headC','sw',HEADC,L=>L.head!=='none'],['Top','top','chips',TOPS,null,(v,L)=>v!=='dress'||L.sex==='f'],['Top color','topC','sw',CLOTHC],
   ['Shirt underneath','shirtC','sw',SHIRTC,L=>['duster','vest','poncho','overalls','cloak','scrap','cardigan','suspenders'].includes(L.top)],['Bottoms','bottom','chips',BOTTOMS,L=>L.top!=='dress'&&L.top!=='overalls'],['Bottoms color','bottomC','sw',BOTC,L=>L.top!=='dress'&&L.top!=='overalls'],
   ['Boots','boots','sw',BOOTC],['Gloves','gloves','chips',GLOVES],['Scarf','scarf','swNone',SCARFC],['Bandolier','bandolier','bool',['no','yes']],['Gear (pick any)','gear','multi',GEAR]];
-function renderOpts(){optsEl.innerHTML=OPTS.filter(o=>!o[4]||o[4](LOOK)).map(([lab,key,kind,vals,_,ok])=>{let h='';
-  if(kind==='chips')h=vals.filter(v=>!ok||ok(v,LOOK)).map(v=>`<button class="chip" data-k="${key}" data-v="${v}" aria-pressed="${(LOOK[key]||vals[0])===v}">${LABEL[v]}</button>`).join('');
-  else if(kind==='multi')h=vals.map(v=>`<button class="chip" data-k="${key}" data-v="${v}" data-m="1" aria-pressed="${(LOOK[key]||[]).includes(v)}">${LABEL[v]}</button>`).join('');
-  else if(kind==='bool')h=vals.map(v=>`<button class="chip" data-k="${key}" data-v="${v}" data-b="1" aria-pressed="${!!LOOK[key]===(v==='yes')}">${LABEL[v]}</button>`).join('');
-  else{if(kind==='swNone')h=`<button class="sw none" data-k="${key}" data-v="" aria-label="No ${lab.toLowerCase()}" aria-pressed="${LOOK[key]==null}"></button>`;
-    h+=vals.map((v,i)=>{const val=kind==='swIdx'?i:v,on=LOOK[key]===val;return `<button class="sw" data-k="${key}" data-v="${val}"${kind==='swIdx'?' data-n="1"':''} style="background:${v}" aria-label="${lab} ${i+1}" aria-pressed="${on}"></button>`}).join('')}
-  const hint=(key==='smelee'||key==='sside')&&WDESC[LOOK[key]]?`<p class="hint">${WDESC[LOOK[key]]}</p>`:'';
-  return `<div class="row"><span>${lab}</span><div class="chips">${h}${hint}</div></div>`}).join('')}
+function renderOpts(){
+  const renderRow=([lab,key,kind,vals,_,ok])=>{
+    let h='';
+    if(kind==='chips')h=vals.filter(v=>!ok||ok(v,LOOK)).map(v=>`<button class="chip" data-k="${key}" data-v="${v}" aria-pressed="${(LOOK[key]||vals[0])===v}">${LABEL[v]}</button>`).join('');
+    else if(kind==='multi')h=vals.map(v=>`<button class="chip" data-k="${key}" data-v="${v}" data-m="1" aria-pressed="${(LOOK[key]||[]).includes(v)}">${LABEL[v]}</button>`).join('');
+    else if(kind==='bool')h=vals.map(v=>`<button class="chip" data-k="${key}" data-v="${v}" data-b="1" aria-pressed="${!!LOOK[key]===(v==='yes')}">${LABEL[v]}</button>`).join('');
+    else{
+      if(kind==='swNone')h=`<button class="sw none" data-k="${key}" data-v="" aria-label="No ${lab.toLowerCase()}" aria-pressed="${LOOK[key]==null}"></button>`;
+      h+=vals.map((v,i)=>{const val=kind==='swIdx'?i:v,on=LOOK[key]===val;return `<button class="sw" data-k="${key}" data-v="${val}"${kind==='swIdx'?' data-n="1"':''} style="background:${v}" aria-label="${lab} ${i+1}" aria-pressed="${on}"></button>`}).join('');
+    }
+    const hint=(key==='smelee'||key==='sside')&&WDESC[LOOK[key]]?`<p class="hint">${WDESC[LOOK[key]]}</p>`:'';
+    return `<div class="row"><span>${lab}</span><div class="chips">${h}${hint}</div></div>`;
+  };
+  optsEl.innerHTML=OPT_GROUPS.map(([title,description,keys])=>{
+    const rows=OPTS.filter(o=>keys.includes(o[1])&&(!o[4]||o[4](LOOK)));
+    return rows.length?`<section class="optgroup"><div class="optgroup-head"><h3>${title}</h3><p>${description}</p></div><div class="optgroup-rows">${rows.map(renderRow).join('')}</div></section>`:'';
+  }).join('');
+}
 function fixLook(){{const MAP={top:{hoodie:'cardigan'},head:{cap:'fedora'},bottom:{cargo:'breeches',shorts:'knickers'}};for(const k in MAP)if(MAP[k][LOOK[k]])LOOK[k]=MAP[k][LOOK[k]]}if(LOOK.sex!=='m')LOOK.facial='none';if(LOOK.top==='dress'&&LOOK.sex!=='f')LOOK.top='shirt';try{localStorage.setItem('fw_look_v1',JSON.stringify(LOOK))}catch(e){}clearPlayerSprites()}
 optsEl.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;const k=b.dataset.k;let v=b.dataset.v;if(b.dataset.m){const m=new Set(LOOK[k]||[]);m.has(v)?m.delete(v):m.add(v);LOOK[k]=[...m]}else if(b.dataset.b)LOOK[k]=v==='yes';else{v=b.dataset.n?+v:(v===''?null:v);LOOK[k]=v}fixLook();const st=optsEl.scrollTop;renderOpts();optsEl.scrollTop=st;pvHold=3});
 let pvDir=0,pvT=0,pvHold=0;
