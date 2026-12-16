@@ -56,12 +56,14 @@ jobs:
             if (!headResponse || !headResponse.ok()) throw new Error('Head gallery failed to load');
             await headPage.waitForTimeout(1200);
             const headCards = await headPage.locator('#sallow-head-gallery article').count();
+            const renderedSamples = await headPage.locator('#sallow-head-gallery canvas[data-rendered="true"]').count();
             await headPage.screenshot({path:'artifacts/head-gallery.png',fullPage:true});
             const report = {
               url: page.url(),
               title: await page.title(),
               canvasCount: await page.locator('canvas').count(),
               headGalleryCards: headCards,
+              renderedHeadSamples: renderedSamples,
               viewport: page.viewportSize(),
               pageErrors: errors
             };
@@ -71,6 +73,7 @@ jobs:
             if (errors.length) process.exit(1);
             if (!report.canvasCount) throw new Error('Expected game canvas was not found');
             if (headCards !== 15) throw new Error('Expected 15 production-renderer head samples, got ' + headCards);
+            if (renderedSamples !== 15) throw new Error('Expected 15 successfully rendered head sprites, got ' + renderedSamples);
           })().catch(e => { console.error(e); process.exit(1); });
           NODE
 
