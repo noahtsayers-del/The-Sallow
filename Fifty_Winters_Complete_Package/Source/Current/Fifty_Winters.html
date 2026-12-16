@@ -1880,26 +1880,30 @@ function faceOf(L,seed){const r=seeded(((L.seed||seed||1)^0x2c9277)>>>0),pk=a=>a
   const f={shape:pk(FACE_SHAPES),eyes:pk(FACE_EYES),brows:pk(FACE_BROWS),nose:pk(FACE_NOSES),mouth:pk(FACE_MOUTHS),bigEars:r()<.3,sp:r()<.35?1:0,mole:r()<.3?[2+Math.floor(r()*10),8+Math.floor(r()*5)]:null,cleft:r()<.25,socket:r(),noNose:r(),cheek:r(),skull:r(),bite:r()};
   if(L.fshape)f.shape=({oval:'weathered',narrow:'angular'})[L.fshape]||L.fshape;if(L.feyes)f.eyes=L.feyes;if(L.fbrows)f.brows=L.fbrows;if(L.fnose)f.nose=L.fnose;if(L.fmouth)f.mouth=L.fmouth;return f}
 function headRows(shape,fem,gaunt,side){
-  // Rebuilt adult skull contours. The front view has a broad cranial vault,
-  // real temple narrowing, cheek width, a weight-bearing jaw and a flat chin.
-  // The profile is a separate silhouette: forehead, brow, nose plane, mouth,
-  // forward chin and a rounded rear cranium are not squeezed into an oval.
+  // Independent anatomy maps. Front and profile are authored as different skulls,
+  // not mirrored or squeezed versions of one oval.
   const front=[
-    [0,5,6],[1,3,10],[2,2,12],[3,1,14],[4,0,16],
-    [5,0,16],[6,0,16],[7,0,16],[8,0,16],[9,0,16],
-    [10,1,14],[11,1,14],[12,2,12],[13,3,10],
-    [14,4,8],[15,5,7],[16,6,5],[17,7,3]
+    [0,5,8],[1,3,12],[2,1,16],[3,0,18],[4,0,18],[5,0,18],
+    [6,0,18],[7,0,18],[8,0,18],[9,0,18],[10,1,16],
+    [11,1,16],[12,2,14],[13,3,12],[14,4,10],[15,5,8],
+    [16,6,6],[17,7,4],[18,8,2]
   ];
+  // Profile faces left. The nose, upper lip, lower lip and chin form the
+  // forward contour; the rear cranium remains full behind the ear.
   const profile=[
-    [0,6,6],[1,4,10],[2,2,13],[3,1,15],[4,0,16],
-    [5,0,16],[6,0,16],[7,0,16],[8,1,15],[9,1,14],
-    [10,1,14],[11,1,13],[12,1,12],[13,1,11],
-    [14,1,10],[15,2,9],[16,3,8],[17,4,6]
+    [0,6,7],[1,3,11],[2,1,14],[3,0,16],[4,0,16],[5,0,16],
+    [6,0,16],[7,0,15],[8,0,14],[9,-2,15],[10,-1,15],
+    [11,0,14],[12,-1,14],[13,0,14],[14,1,13],[15,1,12],
+    [16,2,11],[17,3,10],[18,4,8]
   ];
-  const rows=(side?profile:front).map(([r,x,w])=>[r,x,w]);
-  if(!side&&fem)for(const row of rows)if(row[0]>=13&&row[1]+row[2]>8){row[1]++;row[2]--}
-  if(!side&&gaunt)for(const row of rows)if(row[0]>=10&&row[0]<=13&&row[2]>11){row[1]++;row[2]--}
-  return rows;
+  const src=side?profile:front;
+  return src.map(([y,x,w])=>{
+    let left=x,width=w;
+    if(!side&&fem&&y>=12){left+=1;width-=2}
+    if(!side&&gaunt&&y>=10&&y<=13){left+=1;width-=2}
+    if(side&&fem&&y>=14){left+=1;width-=1}
+    return [y,left,width];
+  });
 }
 function paintChar(L,d,f,ZX,st){
   scx.clearRect(0,0,CW,CH);MIR=d===2;
@@ -2050,124 +2054,84 @@ function paintChar(L,d,f,ZX,st){
   const X=front||back?15:16+hx,Y=4+hy,ey=Y+7,my=Y+13;
   // the neck sits behind collars, scarves and the pack: paint it only into empty pixels (first drawn ends up on top)
   const nw=gaunt?4:6;scx.globalCompositeOperation='destination-over';if(front&&gaunt){sp(20,Y+15,1,3,SK.B);sp(23,Y+15,1,3,SK.B)}sp(22-nw/2,Y+16,nw,1,SK.DD);sp(22-nw/2,Y+14,nw,5,SK.D);scx.globalCompositeOperation='source-over';
-  const hr=headRows(FC.shape,fem,gaunt,side);for(const [r,x0,w] of hr)sp(X+x0,Y+r,w,1,SK.B);FACE_A={X,Y,ey,my,sp:FC.sp,hr,mir:MIR,front,side,back,FC,sb};
-  if(!back){if(front){for(const [r,x0,w] of hr){if(r>=2&&r<=10)sp(X+x0,Y+r,1,1,SK.L);if(r>=3)sp(X+x0+w-1,Y+r,1,1,SK.D);if(r>=4&&r<=12&&w>8)sp(X+x0+w-2,Y+r,1,1,SK.D)}sp(X+4,Y+2,5,1,SK.L);const lr=hr[hr.length-1];sp(X+lr[1],Y+14,lr[2],1,SK.D)}
-    else{for(const [r,x0,w] of hr){if(r>=3)sp(X+x0+w-2,Y+r,2,1,SK.D)}sp(X+2,Y+2,4,1,SK.L)}}
-  else for(const [r,x0,w] of hr)if(r>=2)sp(X+x0+w-2,Y+r,2,1,SK.D);
-  const brim=hw==='widebrim'||hw==='bowler'||hw==='fedora',wrap=hw==='facewrap',IR=mixHex(L.eyes||'#3a2a1c','#100c0a',.2),PUP=mixHex(L.eyes||'#3a2a1c','#000000',.6),SCL='#d8d0c0';
-  const LIP=mixHex('#8a3c36',sb,fem?.35:.55),LIPD=mixHex('#4a1c18',sb,.38),BRC=fem?HC.D:mixHex(L.hairC,'#14100c',.3);
-  if(front){
-    if(!hood&&H!=='long'){const e2=FC.bigEars?2:1;sp(X-e2,ey-1,e2,5,SK.B);sp(X-e2,ey,1,3,SK.D);sp(X+14,ey-1,e2,5,SK.D);sp(X+14,ey,1,3,SK.DD)}
-    sp(X+1,ey+2,1,1,SK.L);sp(X+12,ey+2,1,1,SK.B);
-    if(gaunt||zm){sp(X+1,ey+4,2,1,SK.D);sp(X+11,ey+4,2,1,SK.DD);sp(X+2,ey+5,1,1,SK.D);sp(X+11,ey+5,1,1,SK.DD);sp(X,Y+3,1,3,SK.D);sp(X+13,Y+3,1,3,SK.DD)}
-    const lx=X+3-FC.sp,rx=X+8+FC.sp;
-    const eye=(ex,left)=>{if(zm){const empty=left?FC.socket<.22:FC.socket>.9;if(empty){sp(ex,ey-1,3,3,'#1a0606');sp(ex,ey+2,3,1,'#5a1410');sp(ex+1,ey,1,1,'#3a0a08');return}
-        sp(ex,ey-1,3,1,SK.DD);sp(ex,ey,3,1,'#c8c0a8');sp(ex+1,ey,1,1,'#a8a898');sp(ex,ey+1,3,1,BAG);sp(ex+(left?0:2),ey+1,1,1,'#5a3a3a');return}
-      switch(FC.eyes){
-        case 'narrow':sp(ex,ey-1,3,1,SK.D);sp(ex,ey,3,1,SK.DD);sp(ex+1,ey,1,1,IR);sp(ex,ey+1,3,1,BAG);break;
-        case 'wide':sp(ex,ey-2,3,1,SK.DD);sp(ex,ey-1,3,2,SCL);sp(ex+1,ey-1,1,2,IR);sp(ex+1,ey,1,1,PUP);sp(ex,ey+1,3,1,BAG);break;
-        case 'droopy':{const o=left?ex:ex+2;sp(ex,ey-1,3,1,SK.DD);sp(left?ex+1:ex,ey,2,1,SCL);sp(o,ey,1,1,SK.DD);sp(ex+1,ey,1,1,IR);sp(ex,ey+1,3,1,BAG);sp(o,ey+2,1,1,BAG);break}
-        case 'hooded':sp(ex-1,ey-2,5,1,SK.D);sp(ex,ey-1,3,1,SK.DD);sp(ex,ey,3,1,SCL);sp(ex+1,ey,1,1,IR);sp(left?ex:ex+2,ey,1,1,SK.D);sp(ex,ey+1,3,1,BAG);break;
-        default:sp(ex,ey-1,3,1,SK.DD);sp(ex,ey,3,1,SCL);sp(ex+1,ey,1,1,IR);sp(ex,ey+1,3,1,BAG)}
-      if(fem&&!zm){sp(left?ex-1:ex+3,ey-1,1,1,'#1a1410');sp(ex,ey-1,3,1,'#1a1410')}};
-    const brow=(ex,left)=>{const by=ey-(FC.eyes==='wide'?4:3),inner=left?ex+2:ex,outer=left?ex:ex+2;
-      switch(FC.brows){case 'arched':sp(outer,by+1,1,1,BRC);sp(ex+1,by,1,1,BRC);sp(inner,by,1,1,BRC);break;case 'angled':sp(outer,by,1,1,BRC);sp(ex+1,by,1,1,BRC);sp(inner,by+1,1,1,BRC);break;
-        case 'heavy':sp(left?ex-1:ex,by,4,1,BRC);sp(ex,by+1,3,1,BRC);break;case 'thin':sp(ex,by,3,1,mixHex(L.hairC,sb,.5));break;default:sp(ex,by,3,1,BRC)}};
-    if(!NF){eye(lx,true);eye(rx,false);if(!zm){brow(lx,true);brow(rx,false)}else{sp(lx,ey-3,3,1,SK.DD);sp(rx,ey-3,3,1,SK.DD)}}
-    // nose
-    if(NF){}else if(zm&&FC.noNose<.25){sp(X+6,ey+2,2,3,'#1a0606');sp(X+5,ey+4,1,1,'#3a0a08');sp(X+8,ey+4,1,1,'#3a0a08')}
-    else switch(FC.nose){
-      case 'broad':sp(X+8,ey+1,1,3,SK.D);sp(X+5,ey+4,1,1,SK.DD);sp(X+8,ey+4,1,1,SK.DD);sp(X+6,ey+4,2,1,SK.D);sp(X+6,ey+3,2,1,SK.L);sp(X+5,ey+3,1,1,SK.D);break;
-      case 'long':sp(X+7,ey,1,4,SK.D);sp(X+6,ey+1,1,3,SK.L);sp(X+6,ey+4,2,1,SK.L);sp(X+5,ey+5,1,1,SK.DD);sp(X+8,ey+5,1,1,SK.DD);sp(X+6,ey+5,2,1,SK.D);break;
-      case 'hooked':sp(X+8,ey+1,1,1,SK.L);sp(X+7,ey+1,1,3,SK.D);sp(X+8,ey+2,1,2,SK.D);sp(X+6,ey+4,2,1,SK.DD);sp(X+6,ey+3,1,1,SK.L);break;
-      case 'crooked':sp(X+7,ey+1,1,1,SK.D);sp(X+8,ey+2,1,1,SK.D);sp(X+7,ey+3,1,1,SK.D);sp(X+7,ey+2,1,1,SK.L);sp(X+6,ey+4,1,1,SK.DD);sp(X+8,ey+4,1,1,SK.DD);break;
-      default:sp(X+7,ey+3,1,1,SK.D);sp(X+6,ey+2,1,1,SK.L);sp(X+6,ey+4,1,1,SK.D);sp(X+8,ey+4,1,1,SK.D)}
-    if((AGE!=='young'||zm)&&!NF){sp(X+4,ey+4,1,2,SK.D);sp(X+9,ey+4,1,2,SK.D)}
-    // mouth
-    if(zm){sp(X+4,my-1,6,4,'#2a0806');for(let x=4;x<10;x++){if(rr()>.25)sp(X+x,my-1,1,1,'#c8c0a0');if(rr()>.4)sp(X+x,my+2,1,1,'#b8b090')}sp(X+6,my+3,1,4,'#5e1610');sp(X+7,my+3,1,2,'#4a100c');
-      if(FC.cheek<.3){sp(X+1,ey+3,3,4,'#2a0806');sp(X+2,ey+4,1,2,'#c8c0a0');sp(X+1,ey+3,3,1,'#5a1410')}
-      for(let k=0;k<5;k++)sp(X+1+Math.floor(rr()*12),Y+1+Math.floor(rr()*12),1+Math.floor(rr()*2),1,rr()<.5?SK.DD:'#5e1610');sp(X,Y+4,1,3,'#3a4a3a');sp(X+13,Y+5,1,3,'#3a4a3a');sp(X+3,Y+3,1,2,'#3a4a3a');
-      if(FC.skull<.22){sp(X+4,Y,6,3,'#d8d0b8');sp(X+5,Y,3,1,'#f0e8d0');sp(X+3,Y+3,8,1,'#5a1410');sp(X+4,Y+1,1,1,'#3a0a08')}}
-    else if(!NF){const fm=fem?'full':FC.mouth;switch(fm){
-      case 'wide':sp(X+4,my,6,1,LIPD);sp(X+4,my+1,1,1,SK.D);sp(X+9,my+1,1,1,SK.D);sp(X+5,my+1,4,1,SK.L);break;
-      case 'full':sp(X+5,my,4,1,LIPD);sp(X+5,my+1,4,1,LIP);sp(X+6,my+1,1,1,hex2(LIP,16));sp(X+5,my-1,4,1,mixHex(LIP,sb,.5));break;
-      case 'frown':sp(X+5,my,4,1,LIPD);sp(X+4,my+1,1,1,LIPD);sp(X+9,my+1,1,1,LIPD);break;
-      case 'smirk':sp(X+5,my,4,1,LIPD);sp(X+9,my-1,1,1,LIPD);sp(X+8,my+1,1,1,SK.D);break;
-      default:sp(X+5,my,4,1,LIPD);sp(X+5,my+1,4,1,SK.L)}
-      if(FC.cleft&&!fem)sp(X+7,Y+14,1,1,SK.DD);if(FC.mole)sp(X+FC.mole[0],Y+FC.mole[1],1,1,'#3a2418');
-      if(AGE==='old'){for(let x=3;x<11;x++)if(x%3)sp(X+x,Y+3,1,1,SK.D);for(let x=4;x<10;x++)if(x%2)sp(X+x,Y+5,1,1,SK.D);sp(lx-1,ey,1,2,SK.D);sp(rx+3,ey,1,2,SK.D);sp(X+1,Y+12,1,2,SK.D);sp(X+12,Y+12,1,2,SK.D);sp(X+3,ey+2,1,1,SK.D);sp(X+10,ey+2,1,1,SK.D)}}
-    if(brim)sp(X,Y,14,7,'rgba(10,6,4,.3)');
-    // marks
-    if(!NF&&marks.has('freckles'))for(const [a,b] of [[3,9],[4,10],[9,10],[10,9],[5,9],[8,9],[2,10],[11,10],[6,9],[7,10],[3,11],[10,11]])sp(X+a,Y+b,1,1,mixHex(sb,'#6a3a20',.45));
-    if(!NF&&marks.has('dirt')||!zm){const dc=marks.has('dirt')?GRIME:mixHex(sb,'#3a3020',.3);for(const [a,b] of F.dirt.slice(0,marks.has('dirt')?4:2))sp(X+1+Math.floor(a*11),Y+2+Math.floor(b*11),1+(a>.5?1:0),1+(b>.6?1:0),dc)}
-    if(!NF&&marks.has('bruise')){const bc=mixHex(sb,'#4a2a50',.45);sp(rx-1,ey-2,5,1,bc);sp(rx+3,ey-1,1,3,bc);sp(rx-1,ey+1,5,2,mixHex(sb,'#5a4a30',.35))}
-    if(!NF&&marks.has('scar')){const sc=mixHex(sb,'#e8c0b0',.45);for(let i=0;i<7;i++)sp(X+8+Math.floor(i*.6),ey+1+i,1,1,sc);sp(X+9,ey+3,1,1,SK.DD);sp(X+10,ey+6,1,1,SK.DD)}
-    if(!NF&&marks.has('eyescar')){const sc=mixHex(sb,'#e8c0b0',.5);for(let y=ey-5;y<ey+5;y++)if(y!==ey)sp(lx+1,y,1,1,sc);sp(lx+1,ey,1,1,'#b8b0a0');sp(lx+2,ey-4,1,1,sc)}
-    if(marks.has('burn')){const bp=[mixHex(sb,'#a04a3a',.45),mixHex(sb,'#e0a090',.4),mixHex(sb,'#5a2a20',.42)];for(let y=ey-2;y<Y+14;y++)for(let x=8;x<14;x++){if(y>ey+4&&x<9)continue;if(th(x+seed0%11,y)<.78)sp(X+x,y,1,1,bp[Math.floor(th(x,y+3)*3)])}}
-    if(!NF&&marks.has('stitches')){sp(X+3,Y+2,8,1,mixHex(sb,'#5a1a14',.5));for(const x of [4,6,8,10]){sp(X+x,Y+1,1,1,'#2a1a14');sp(X+x,Y+3,1,1,'#2a1a14')}}
-    if(!fem&&!zm&&!wrap){const stub=mixHex(sb,'#2a2018',.32);
-      if(L.facial==='stubble'&&!NF){for(const [r,x0,w] of hr)if(r>=11)for(let x=x0;x<x0+w;x++)if((x+r)%2===0)sp(X+x,Y+r,1,1,stub);for(let x=4;x<10;x++)if(x%2)sp(X+x,my-1,1,1,stub);sp(X,ey+5,1,2,stub);sp(X+13,ey+5,1,2,stub)}
-      else if(L.facial==='beard'){const br=[[10,0,2],[10,12,2],[11,0,14],[12,0,14],[13,1,12],[14,1,12],[15,2,10],[16,3,8],[17,5,4]];fillRows(br.map(([a,b,c])=>[Y+a,X+b,c]),HC,.2);sp(X+5,my,4,1,'#3a2018');sp(X+4,my-1,6,1,HC.D);for(let k=0;k<6;k++)sp(X+2+Math.floor(fl()*10),Y+13+Math.floor(fl()*4),1,1,HC.L)}
-      else if(L.facial==='mustache'){sp(X+4,my-1,6,1,HC.B);sp(X+4,my,1,1,HC.D);sp(X+9,my,1,1,HC.D);sp(X+5,my-1,4,1,HC.L)}}
-    if(NF){}else if(L.eyewear==='glasses'){const fr2='#2a2420';for(const ex of [lx,rx]){sp(ex-1,ey-2,5,1,fr2);sp(ex-1,ey+2,5,1,fr2);sp(ex-1,ey-1,1,3,fr2);sp(ex+3,ey-1,1,3,fr2);sp(ex,ey-1,1,1,'#8aa0a8')}sp(lx+4,ey-1,rx-lx-4,1,fr2);if(zm){sp(rx+1,ey-2,1,5,'#c8d0d0');sp(rx,ey,3,1,'#c8d0d0')}}
-    else if(L.eyewear==='patch'){fillRows(box(lx-1,ey-2,5,5),{B:'#141210',L:'#2a2622',D:'#0a0908'});for(let x=0;x<14;x++)sp(X+x,ey-3-Math.floor(Math.abs(x-6)/4),1,1,'#141210')}}
-  else if(side){
-    // Ear is inset into the skull mass, with a quiet inner fold rather than a dangling outline.
-     sp(X+8,ey,1,3,SK.D);sp(X+9,ey+1,1,2,SK.B);if(FC.bigEars)sp(X+8,ey-1,1,4,SK.D);
-    if(gaunt||zm){sp(X+3,ey+4,3,1,SK.D);sp(X+4,ey+5,1,1,SK.DD);sp(X+1,Y+3,1,3,SK.D)}sp(X+4,Y+13,6,1,SK.D);
-    if(zm){const empty=FC.socket<.22||FC.socket>.9;if(empty){sp(X+1,ey-1,2,3,'#1a0606')}else{sp(X+1,ey,1,1,'#a8a898');sp(X+2,ey,1,1,'#c8c0a8');sp(X+1,ey-1,3,1,SK.DD)}sp(X+1,ey+1,3,1,BAG);
-      if(FC.noNose<.25)sp(X,ey+2,2,3,'#1a0606');else{sp(X-1,ey+2,1,3,SK.B);sp(X-1,ey+4,1,1,SK.D)}
-      sp(X,my-1,4,4,'#2a0806');sp(X,my-1,3,1,'#c8c0a0');sp(X+1,my+2,2,1,'#b8b090');sp(X+1,my+3,1,4,'#5e1610');if(FC.cheek<.3){sp(X+3,my-1,3,3,'#2a0806');sp(X+3,my-1,2,1,'#c8c0a0')}sp(X+2,Y+4,1,3,'#3a4a3a');if(FC.skull<.22){sp(X+4,Y,6,3,'#d8d0b8');sp(X+3,Y+3,7,1,'#5a1410')}}
-    else{if(!NF){sp(X+1,ey,1,1,IR);sp(X+2,ey,1,1,SCL);sp(X+1,ey-1,3,1,SK.DD);sp(X+1,ey+1,3,1,BAG);if(fem)sp(X,ey-1,1,1,'#1a1410');
-      const by=ey-3;if(FC.brows==='heavy')sp(X,by,4,2,BRC);else if(FC.brows==='thin')sp(X+1,by,3,1,mixHex(L.hairC,sb,.5));else if(FC.brows==='angled'){sp(X,by+1,1,1,BRC);sp(X+1,by,3,1,BRC)}else sp(X,by,4,1,BRC);
-      // Restrained profile nose: a short bridge and one-pixel tip at most.
-       if(FC.nose==='long'||FC.nose==='hooked')sp(X-1,ey+1,1,2,SK.B);else sp(X-1,ey+2,1,2,SK.B);sp(X,ey+4,1,1,SK.D)
-      sp(X,my,2,1,LIPD);if(fem||FC.mouth==='full')sp(X,my+1,2,1,LIP);if(AGE==='old'){sp(X+3,ey,1,2,SK.D);sp(X+1,Y+3,5,1,SK.D);sp(X+3,ey+4,1,2,SK.D)}}if(brim)sp(X-1,Y,10,6,'rgba(10,6,4,.3)');
-      if(!fem&&!wrap){const stub=mixHex(sb,'#2a2018',.32);if(L.facial==='beard'){fillRows([[Y+10,X+5,3],[Y+11,X,9],[Y+12,X,9],[Y+13,X,8],[Y+14,X+1,7],[Y+15,X+1,5],[Y+16,X+2,3]],HC,.18);sp(X,my,2,1,'#3a2018')}else if(L.facial==='mustache')sp(X-1,my-1,4,1,HC.B);else if(L.facial==='stubble'&&!NF){for(let y=Y+11;y<Y+15;y++)for(let x=0;x<8;x++)if((x+y)%2===0)sp(X+x,y,1,1,stub)}}}
-    if(marks.has('freckles'))for(const [a,b] of [[1,9],[2,10],[3,9],[4,10],[2,8]])sp(X+a,Y+b,1,1,mixHex(sb,'#6a3a20',.45));
-    if(marks.has('scar')){const sc=mixHex(sb,'#e8c0b0',.45);for(let i=0;i<6;i++)sp(X+4+(i>>1),ey+1+i,1,1,sc)}
-    if(marks.has('burn')){const bp=[mixHex(sb,'#a04a3a',.45),mixHex(sb,'#e0a090',.4),mixHex(sb,'#5a2a20',.42)];for(let y=ey-2;y<Y+13;y++)for(let x=3;x<9;x++)if(th(x+seed0%11,y)<.72)sp(X+x,y,1,1,bp[Math.floor(th(x,y+3)*3)])}
-    if(marks.has('dirt')||!zm)sp(X+3+Math.floor(F.dirt[0][0]*4),ey+3,2,1,marks.has('dirt')?GRIME:mixHex(sb,'#3a3020',.3));
-    if(L.eyewear==='glasses'){sp(X,ey-2,4,1,'#2a2420');sp(X,ey+2,4,1,'#2a2420');sp(X+3,ey-1,1,3,'#2a2420');sp(X+4,ey,5,1,'#2a2420')}else if(L.eyewear==='patch'){fillRows(box(X,ey-2,4,4),{B:'#141210',L:'#2a2622',D:'#0a0908'});sp(X+4,ey-3,9,1,'#141210')}}
-  else{const e2=FC.bigEars?2:1;if(!hood&&H!=='long'){sp(X-e2,ey-1,e2,5,SK.D);sp(X+14,ey-1,e2,5,SK.D)}if(L.eyewear==='patch')for(let x=0;x<14;x++)sp(X+x,ey-3,1,1,'#141210');if(L.eyewear==='glasses'){sp(X-1,ey,1,1,'#2a2420');sp(X+14,ey,1,1,'#2a2420')}}
-  // ---------------- integrated facial planes (human head renderer pass)
-  // Keep the face readable through connected light/shadow masses, not isolated marks.
-  if(!back&&!NF&&!zm){
+  // ---------------- NEW HUMAN HEAD RENDERER
+  // This is a fresh silhouette and plane construction. No legacy face features
+  // are stamped onto an oval; the front and profile have separate anatomy maps.
+  const hr=headRows(FC.shape,fem,gaunt,side);
+  FACE_A={X,Y,ey:Y+8,my:Y+14,sp:FC.sp,hr,mir:MIR,front,side,back,FC,sb};
+  const skinBase=SK.B,skinLight=SK.L,skinMid=SK.B,skinShade=SK.D,skinDeep=SK.DD;
+  if(!back){
+    // Skull mass and jaw: one continuous, deliberately shaped silhouette.
+    for(const [r,x0,w] of hr)sp(X+x0,Y+r,w,1,skinBase);
     if(front){
-      // Brow shelf and recessed eye sockets.
-      sp(X+2,ey-2,4,1,SK.D);sp(X+8,ey-2,4,1,SK.D);
-      sp(X+2,ey+1,1,2,SK.D);sp(X+11,ey+1,1,2,SK.D);
-      // Cheekbone planes taper toward the mouth; avoid a hard rectangular blush.
-      sp(X+1,ey+4,2,1,SK.L);sp(X+2,ey+5,2,1,SK.L);
-      sp(X+10,ey+4,2,1,SK.B);sp(X+10,ey+5,2,1,SK.D);
-      sp(X+3,my-2,2,1,SK.D);sp(X+9,my-2,2,1,SK.D);
-      // Nose bridge and tip are one connected plane.
-      sp(X+6,ey+1,1,2,SK.L);sp(X+7,ey+2,1,2,SK.D);
-      sp(X+6,ey+4,2,1,SK.B);
-      // Philtrum, lower lip and chin catch light separately.
-      sp(X+6,my-1,2,1,SK.D);sp(X+6,my+2,2,1,SK.L);
-      sp(X+5,Y+14,4,1,SK.D);sp(X+6,Y+15,2,1,SK.L);
-    }else if(side){
-      // Forehead flows into the brow, bridge, tip and upper lip.
-      sp(X+2,Y+2,4,1,SK.L);sp(X+1,Y+4,3,1,SK.B);
-      sp(X,ey-1,3,1,SK.D);sp(X,ey,2,1,SK.DD);
-      // Eye sits under the brow ridge rather than floating on the surface.
-      sp(X+1,ey-2,3,1,SK.D);sp(X+1,ey+2,2,1,SK.B);
-      // Cheekbone highlight and hollow beneath it create a single cheek plane.
-      sp(X+2,ey+4,3,1,SK.L);sp(X+4,ey+5,2,1,SK.B);
-      sp(X+3,ey+6,3,1,SK.D);sp(X+2,ey+7,3,1,SK.B);
-      // Nose tip is restrained; the underside turns into the philtrum.
-      sp(X-1,ey+3,1,1,SK.D);sp(X,ey+4,1,1,SK.DD);
-      sp(X,ey+5,1,1,SK.B);
-      // Mouth projects slightly; chin turns back into a readable jaw.
-      sp(X,my-1,2,1,SK.D);sp(X,my+1,2,1,LIP);
-      sp(X+1,my+2,2,1,SK.L);sp(X+3,my+3,3,1,SK.D);
-      sp(X+5,my+4,3,1,SK.DD);sp(X+7,my+5,3,1,SK.B);
-      // Ear is a small inset form, not an appendage.
-      sp(X+8,ey-1,2,1,SK.D);sp(X+8,ey,1,3,SK.B);
-      sp(X+9,ey+1,1,2,SK.DD);sp(X+8,ey+3,2,1,SK.D);
+      // Broad cranial vault, temple turn, cheek mass and a real adult jaw.
+      for(const [r,x0,w] of hr){
+        const y=Y+r;
+        if(r>=2&&r<=8){sp(X+x0,y,2,1,skinLight);sp(X+x0+w-2,y,2,1,skinShade)}
+        if(r>=9&&r<=13){sp(X+x0,y,1,1,skinMid);sp(X+x0+w-1,y,2,1,skinShade)}
+        if(r>=13){sp(X+x0+1,y,1,1,skinShade);sp(X+x0+w-2,y,1,1,skinDeep)}
+      }
+      // Brow shelf and recessed sockets, with cheekbones set above the jaw.
+      sp(X+2,Y+6,5,1,skinShade);sp(X+10,Y+6,5,1,skinDeep);
+      sp(X+3,Y+7,4,2,skinDeep);sp(X+11,Y+7,4,2,skinDeep);
+      sp(X+2,Y+10,3,1,skinLight);sp(X+13,Y+10,3,1,skinMid);
+      sp(X+3,Y+11,3,1,skinMid);sp(X+12,Y+11,3,1,skinShade);
+      // Nose bridge, alae and tip are connected to the central face plane.
+      sp(X+8,Y+7,2,4,skinLight);sp(X+9,Y+8,1,3,skinShade);
+      sp(X+7,Y+11,4,1,skinMid);sp(X+7,Y+12,1,1,skinDeep);sp(X+10,Y+12,1,1,skinDeep);
+      // Muzzle, mouth crease, lower lip and projecting chin.
+      sp(X+5,Y+13,3,1,skinShade);sp(X+10,Y+13,3,1,skinDeep);
+      sp(X+7,Y+14,4,1,LIPD);sp(X+8,Y+15,3,1,LIP);
+      sp(X+7,Y+16,5,1,skinLight);sp(X+7,Y+17,4,1,skinShade);
+      // Ears sit level with the eyes and tuck into the skull.
+      if(!hood&&H!=='long'){
+        sp(X-1,Y+7,2,5,skinBase);sp(X-1,Y+8,1,3,skinShade);
+        sp(X+17,Y+7,2,5,skinShade);sp(X+18,Y+8,1,3,skinDeep);
+        sp(X,Y+8,1,2,skinLight);sp(X+17,Y+8,1,2,skinMid);
+      }
+      if(!NF&&zm){
+        for(const ex of [X+4,X+11]){sp(ex,Y+7,3,2,'#160b09');sp(ex+1,Y+7,1,1,'#b8b0a0')}
+        sp(X+8,Y+11,2,2,'#1a0b08');sp(X+6,Y+14,6,3,'#250a08');
+        for(let k=0;k<8;k++)sp(X+2+Math.floor(rr()*14),Y+3+Math.floor(rr()*13),1,1,rr()<.5?'#4a1713':'#8a3020');
+      }
+    }else{
+      // Profile: forehead rolls into a projecting brow, a distinct bridge,
+      // protruding nose tip, lips, chin and a strong jaw returning to the neck.
+      for(const [r,x0,w] of hr){
+        const y=Y+r;
+        if(r<7){sp(X+x0,y,2,1,skinLight);sp(X+x0+w-1,y,2,1,skinShade)}
+        if(r>=7&&r<=12){sp(X+x0,y,1,1,skinLight);sp(X+x0+w-1,y,2,1,skinDeep)}
+        if(r>=13){sp(X+x0+1,y,1,1,skinMid);sp(X+x0+w-2,y,2,1,skinShade)}
+      }
+      // Brow ridge and eye socket are recessed beneath the forehead.
+      sp(X+1,Y+6,5,1,skinShade);sp(X+1,Y+7,4,2,skinDeep);
+      // Cheekbone and hollow; these planes lead into the jaw, not a mask.
+      sp(X+2,Y+10,4,1,skinLight);sp(X+4,Y+11,3,1,skinMid);
+      sp(X+5,Y+12,3,1,skinShade);sp(X+4,Y+13,4,1,skinDeep);
+      // Bridge, nose tip and nostril.
+      sp(X,Y+8,2,3,skinLight);sp(X-1,Y+9,2,1,skinBase);
+      sp(X-2,Y+10,2,1,skinShade);sp(X-1,Y+11,2,1,skinDeep);
+      // Upper lip projects; lower lip and chin turn back toward the jaw.
+      sp(X,Y+12,2,1,skinShade);sp(X,Y+13,2,1,LIPD);
+      sp(X+1,Y+14,2,1,LIP);sp(X+2,Y+15,3,1,skinLight);
+      sp(X+4,Y+16,4,1,skinShade);sp(X+6,Y+17,4,1,skinDeep);
+      // Ear sits behind the cheek plane.
+      if(!hood&&H!=='long'){
+        sp(X+9,Y+7,3,5,skinBase);sp(X+10,Y+8,1,3,skinShade);
+        sp(X+11,Y+9,1,2,skinDeep);sp(X+10,Y+10,2,1,skinLight);
+      }
+      if(!NF&&zm){
+        sp(X+1,Y+7,3,2,'#160b09');sp(X,Y+10,2,3,'#1a0b08');
+        sp(X-1,Y+13,5,3,'#250a08');for(let k=0;k<8;k++)sp(X+Math.floor(rr()*12),Y+3+Math.floor(rr()*13),1,1,'#5a1713');
+      }
     }
+  }else{
+    // Back-of-head mass, kept separate from the face silhouettes.
+    for(const [r,x0,w] of hr)sp(X+x0,Y+r,w,1,skinBase);
+    for(const [r,x0,w] of hr)if(r>=2){sp(X+x0,Y+r,1,1,skinLight);sp(X+x0+w-1,Y+r,1,1,skinShade)}
   }
+  // Neck attachment is broad enough to support the jaw rather than a narrow peg.
+  if(!back){scx.globalCompositeOperation='destination-over';sp(X+5,Y+17,7,5,skinShade);sp(X+6,Y+17,4,3,skinBase);scx.globalCompositeOperation='source-over'}
   // ---------------- hair
   if(!hood&&H!=='bald'){const C=HC,sheen=hex2(AGE==='old'?mixHex(L.hairC,'#a8a8a0',.42):L.hairC,34),buzzC=mixHex(sb,L.hairC,.6);
     const cap=(extra)=>{fillRows([[Y-2,X+3,8],[Y-1,X+1,12],[Y,X,14],[Y+1,X,14],[Y+2,X,14],...(extra||[])],C,.15);sp(X+3,Y-1,3,1,C.L);sp(X+2,Y,3,1,C.L);sp(X+4,Y-1,1,1,sheen);sp(X+3,Y,1,1,sheen);for(const x of [3,6,9,12])sp(X+x,Y+1,1,2,C.D);sp(X+11,Y,2,2,C.D)};
