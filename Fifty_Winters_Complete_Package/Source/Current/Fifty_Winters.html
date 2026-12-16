@@ -2033,9 +2033,12 @@ function paintChar(L,d,f,ZX,st){
   if(!back){
     const headX=side?X-2:X-3;
     scx.clearRect(headX,Y,20,20);
-    scx.drawImage(HEAD_ART[side?1:0],headX,Y,20,20);
+    scx.save();
+    if(MIR){scx.translate(CW,0);scx.scale(-1,1);scx.drawImage(HEAD_ART[1],CW-headX-20,Y,20,20)}
+    else scx.drawImage(HEAD_ART[side?1:0],headX,Y,20,20);
     // Keep the sprite within the established subdued palette without tinting transparent pixels.
-    scx.save();scx.globalCompositeOperation='source-atop';scx.fillStyle='rgba(12,9,7,.12)';scx.fillRect(headX,Y,20,20);scx.restore();
+    scx.globalCompositeOperation='source-atop';scx.fillStyle='rgba(12,9,7,.12)';
+    scx.fillRect(MIR?CW-headX-20:headX,Y,20,20);scx.restore();
   }else{
     const hr=FACE_A.hr;
     for(const [r,x0,w] of hr)sp(X+x0,Y+r,w,1,SK.B);
