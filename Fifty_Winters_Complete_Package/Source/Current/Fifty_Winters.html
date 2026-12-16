@@ -1920,9 +1920,26 @@ function headRows(shape,fem,gaunt,side){
   };
   const rows=(profiles[shape]||profiles.weathered)[side?'side':'front'];
   return rows.map(([r,x,w])=>{
-    if(!side&&fem&&r>=12&&w>4){x++;w-=2}
-    if(!side&&gaunt&&r>=9&&r<=12&&w>=12){x++;w-=2}
-    if(side&&gaunt&&r>=10&&r<=13){x++;w=Math.max(5,w-1)}
+    // The lower jaw must carry the skull. The previous taper pinched it into
+    // a tiny point, and the profile retreated the face edge toward the neck.
+    if(!side&&r>=10){
+      const jaw=shape==='broad'||shape==='square'?11:shape==='round'||shape==='soft'?10:9;
+      if(r<=13){x=Math.min(x,2);w=Math.max(w,jaw)}
+      else if(r===14){x=Math.min(x,3);w=Math.max(w,7)}
+      else if(r===15){x=Math.min(x,4);w=Math.max(w,6)}
+      else {x=Math.min(x,5);w=Math.max(w,4)}
+    }
+    if(side&&r>=9){
+      // x is the front edge in profile. Keep the chin forward; taper the rear
+      // of the jaw instead of pulling the whole lower face back into the neck.
+      const jaw=shape==='broad'||shape==='square'?10:shape==='round'||shape==='soft'?9:8;
+      if(r<=12){x=Math.min(x,1);w=Math.max(w,jaw)}
+      else if(r<=14){x=Math.min(x,1);w=Math.max(w,7)}
+      else if(r===15){x=Math.min(x,2);w=Math.max(w,6)}
+      else {x=Math.min(x,3);w=Math.max(w,4)}
+    }
+    if(!side&&fem&&r>=12&&w>4){x++;w-=1}
+    if(!side&&gaunt&&r>=9&&r<=12&&w>=12){x++;w-=1}
     return[r,x,w]
   })
 }
