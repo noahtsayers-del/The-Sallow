@@ -3530,8 +3530,8 @@ if(new URLSearchParams(location.search).has('headtest')){
     const card=document.createElement('article'),title=document.createElement('h2'),detail=document.createElement('p'),canvas=document.createElement('canvas');
     title.textContent=variant.name+' · '+dir.label;detail.textContent=variant.detail;canvas.width=384;canvas.height=448;
     const g=canvas.getContext('2d');g.imageSmoothingEnabled=false;
-    try{const look={...variant.look,headC:'#2e2218',gear:[],gloves:'none',bandolier:false,pack:0,lantern:0,plates:0};const sprite=HY.make(look,dir.id,0,null,{});g.drawImage(sprite,12,0,72,88,0,0,384,448)}
-    catch(error){g.fillStyle='#9d4936';g.fillText('RENDER ERROR',12,24);console.error('Head gallery render failed',variant.name,dir.label,error)}
+    try{const look={...variant.look,headC:'#2e2218',gear:[],gloves:'none',bandolier:false,pack:0,lantern:0,plates:0};const sprite=HY.make(look,dir.id,0,null,{});g.drawImage(sprite,12,0,72,88,0,0,384,448);canvas.dataset.rendered='true'}
+    catch(error){canvas.dataset.rendered='false';g.fillStyle='#9d4936';g.fillText('RENDER ERROR',12,24);console.error('Head gallery render failed',variant.name,dir.label,error)}
     card.append(title,detail,canvas);grid.appendChild(card);
   }
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&root.isConnected)root.remove()});
