@@ -3506,7 +3506,33 @@ let invSig='';
 function frame(t){const dt=Math.min(.05,(t-last)/1000);last=t;try{if(running){if(hitStop>0)hitStop-=dt;else update(dt)}render();backgroundPaint(running?3:10);if(invOpen&&dragFrom==null){const sg=JSON.stringify([INV,W.map(w=>[w.id,w.loaded,Math.round(w.cond||0),w.dur,w.owned]),P.arrows]);if(sg!==invSig){invSig=sg;invDirty=1}renderInv()}if(!cc.hidden)drawPreview(dt)}catch(e){console.error(e)}requestAnimationFrame(frame)}
 mouse.sx=innerWidth*.7;mouse.sy=innerHeight/2;
 window.__game={get LOOK(){return LOOK},randLook,P,Z,W,G,containers,doorOpen,map,idx,T,get stash(){return stash},interact,update,findPath,makeNoise,buildings,los,render};
+
 requestAnimationFrame(frame);
+
+// Developer-only production-renderer head gallery. Open with ?headtest=1.
+if(new URLSearchParams(location.search).has('headtest')){
+  const variants=[
+    {name:'YOUNG / ANGULAR',detail:'Young adult · lean · clean-shaven',look:{sex:'m',age:'young',build:'gaunt',fshape:'angular',feyes:'normal',fbrows:'thin',fnose:'small',fmouth:'thin',hair:'short',hairC:'#30251d',facial:'none',skin:1,eyes:'#4a5a52',head:'none',top:'shirt',topC:'#594137',shirtC:'#786653',bottom:'pants',bottomC:'#35312b',boots:'#1e1812',scarf:null,eyewear:'none',marks:[],seed:101}},
+    {name:'WEATHERED / AVERAGE',detail:'Middle-aged · lean · stubble',look:{sex:'m',age:'adult',build:'gaunt',fshape:'weathered',feyes:'hooded',fbrows:'heavy',fnose:'crooked',fmouth:'thin',hair:'messy',hairC:'#3a2a1c',facial:'stubble',skin:1,eyes:'#3e5a7a',head:'none',top:'shirt',topC:'#594137',shirtC:'#786653',bottom:'pants',bottomC:'#35312b',boots:'#1e1812',scarf:null,eyewear:'none',marks:['scar'],seed:1234}},
+    {name:'BROAD / HEAVY',detail:'Adult · sturdy · beard',look:{sex:'m',age:'adult',build:'sturdy',fshape:'broad',feyes:'narrow',fbrows:'heavy',fnose:'broad',fmouth:'full',hair:'short',hairC:'#211b17',facial:'beard',skin:2,eyes:'#5a4a2a',head:'none',top:'shirt',topC:'#594137',shirtC:'#786653',bottom:'pants',bottomC:'#35312b',boots:'#1e1812',scarf:null,eyewear:'none',marks:[],seed:2451}},
+    {name:'HOLLOW / AGED',detail:'Older adult · gaunt · bald',look:{sex:'m',age:'old',build:'gaunt',fshape:'hollow',feyes:'droopy',fbrows:'thin',fnose:'long',fmouth:'frown',hair:'bald',hairC:'#756c5b',facial:'stubble',skin:0,eyes:'#4a5048',head:'none',top:'shirt',topC:'#594137',shirtC:'#786653',bottom:'pants',bottomC:'#35312b',boots:'#1e1812',scarf:null,eyewear:'none',marks:['dirt'],seed:3872}},
+    {name:'FEMININE / SOFT',detail:'Adult · soft structure · tied hair',look:{sex:'f',age:'adult',build:'sturdy',fshape:'soft',feyes:'normal',fbrows:'arched',fnose:'small',fmouth:'full',hair:'tied',hairC:'#4b3024',facial:'none',skin:2,eyes:'#4b604d',head:'none',top:'shirt',topC:'#594137',shirtC:'#786653',bottom:'pants',bottomC:'#35312b',boots:'#1e1812',scarf:null,eyewear:'none',marks:[],seed:4983}}
+  ];
+  const directions=[{id:0,label:'FRONT'},{id:1,label:'PROFILE'},{id:3,label:'BACK'}];
+  const root=document.createElement('main');root.id='sallow-head-gallery';
+  root.innerHTML='<header><div class="eyebrow">THE SALLOW · DEVELOPER VIEW</div><h1>Human head renderer</h1><p>Production character sprites · unchanged game renderer · front / profile / back</p><div class="note">Diagnostic baseline. These are the current in-game heads, not the redesigned result.</div></header><section class="gallery"></section><footer>Use this view to judge skull silhouette, facial proportions, hairline, ears, nose projection and rear cranium. Close this tab or remove <code>?headtest=1</code> to return to the game.</footer>';
+  const style=document.createElement('style');
+  style.textContent="#sallow-head-gallery{position:fixed;inset:0;z-index:2147483000;overflow:auto;background:#11100e;color:#d6cbb6;padding:26px 34px 40px;font:14px/1.45 system-ui,sans-serif}#sallow-head-gallery *{box-sizing:border-box}#sallow-head-gallery header{max-width:1200px;margin:0 auto 22px}#sallow-head-gallery .eyebrow{color:#a34c37;font-size:11px;letter-spacing:.18em;font-weight:700}#sallow-head-gallery h1{font:38px Georgia,serif;font-weight:400;margin:5px 0}#sallow-head-gallery header p{color:#a79c89;margin:0 0 12px}#sallow-head-gallery .note{border-left:2px solid #9d4936;background:#211713;padding:9px 12px;color:#cbbba2;max-width:900px}#sallow-head-gallery .gallery{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}#sallow-head-gallery article{background:#1b1916;border:1px solid #40372c;padding:12px;min-width:0}#sallow-head-gallery article h2{font-size:12px;letter-spacing:.08em;margin:0;color:#e0d2ba}#sallow-head-gallery article p{font-size:11px;color:#9b907e;margin:2px 0 7px}#sallow-head-gallery canvas{display:block;width:100%;height:224px;object-fit:contain;background:radial-gradient(ellipse at 50% 48%,#29231c,#151310 72%);image-rendering:pixelated}#sallow-head-gallery footer{max-width:1200px;margin:20px auto;color:#8e8373;font-size:12px}@media(max-width:850px){#sallow-head-gallery .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#sallow-head-gallery{padding:16px}#sallow-head-gallery .gallery{grid-template-columns:1fr}}";
+  document.head.appendChild(style);document.body.appendChild(root);
+  const grid=root.querySelector('.gallery');
+  for(const variant of variants)for(const dir of directions){
+    const card=document.createElement('article'),title=document.createElement('h2'),detail=document.createElement('p'),canvas=document.createElement('canvas');
+    title.textContent=variant.name+' · '+dir.label;detail.textContent=variant.detail;canvas.width=384;canvas.height=448;
+    const g=canvas.getContext('2d');g.imageSmoothingEnabled=false;
+    try{const look={...DEFAULT_LOOK,...variant.look};const sprite=HY.make(look,dir.id,0,null,{});g.drawImage(sprite,12,0,72,88,0,0,384,448)}
+    catch(error){g.fillStyle='#9d4936';g.fillText('RENDER ERROR',12,24);console.error('Head gallery render failed',variant.name,dir.label,error)}
+    card.append(title,detail,canvas);grid.appendChild(card);
+  }
 }
 </script>
 </body>
