@@ -504,10 +504,10 @@ const FACIAL=['none','stubble','beard','mustache'];
 const HEADS=['none','fedora','widebrim','bowler','flatcap','beanie','hood','bandana','goggles','facewrap'];
 const TOPS=['duster','greatcoat','cloak','jacket','scrap','poncho','cardigan','sweater','vest','suspenders','overalls','shirt','tank','dress'];
 const BOTTOMS=['pants','breeches','knickers','ragged','skirt'];
-const FACE_SHAPES=['oval','round','square','long','narrow'],FACE_EYES=['normal','narrow','wide','droopy','hooded'],FACE_BROWS=['flat','arched','angled','heavy','thin'],FACE_NOSES=['small','broad','long','hooked','crooked'],FACE_MOUTHS=['thin','wide','full','frown','smirk'];
+const FACE_SHAPES=['weathered','broad','hollow','angular','soft','round','square','long'],FACE_EYES=['normal','narrow','wide','droopy','hooded'],FACE_BROWS=['flat','arched','angled','heavy','thin'],FACE_NOSES=['small','broad','long','hooked','crooked'],FACE_MOUTHS=['thin','wide','full','frown','smirk'];
 const EYESC=['#3a2a1c','#5a4a2a','#3e5a7a','#4a6a4a','#6a6a66','#7a5a2a'],AGES=['young','adult','old'],GEAR=['canteen','dogtags','rope','watch'],BUILDS=['gaunt','sturdy'],EYEWEAR=['none','glasses','patch'],GLOVES=['none','fingerless','work'],MARKS=['scar','eyescar','burn','freckles','bruise','stitches','dirt'];
-const LABEL={fedora:'Fedora',cardigan:'Cardigan',suspenders:'Shirt & braces',breeches:'Breeches & puttees',knickers:'Knickers & socks',pants:'Trousers',skirt:'Long skirt',jacket:'Work jacket',vest:'Waistcoat',shirt:'Work shirt',duster:'Duster coat',poncho:'Poncho',dress:'Dress',beanie:'Watch cap',glasses:'Round spectacles',dogtags:'ID discs',watch:'Pocket watch',canteen:'Army canteen',rope:'Coiled rope',bandana:'Bandana',hood:'Hood',pipeshot:'Pipe shotgun',eoka:'Spark pistol',piperifle:'Pipe rifle',short:'Short',messy:'Messy',buzz:'Buzzed',bald:'Bald',long:'Long',ponytail:'Ponytail',bun:'Bun',braid:'Braid',none:'None',stubble:'Stubble',beard:'Beard',mustache:'Mustache',widebrim:'Wide-brim hat',bowler:'Bowler',flatcap:'Newsboy cap',goggles:'Driving goggles',facewrap:'Face wrap',greatcoat:'Greatcoat',cloak:'Cloak',scrap:'Scrap leather',sweater:'Sweater',overalls:'Overalls',tank:'Undershirt',cargo:'Breeches',ragged:'Torn pants',gaunt:'Gaunt',oval:'Oval',round:'Round',square:'Square',narrow:'Narrow',normal:'Normal',droopy:'Droopy',hooded:'Hooded',flat:'Flat',arched:'Arched',angled:'Angled',heavy:'Heavy',thin:'Thin',small:'Small',broad:'Broad',hooked:'Hooked',crooked:'Crooked',full:'Full',frown:'Frown',smirk:'Smirk',wide:'Wide',young:'Young',adult:'Adult',old:'Old',canteen:'Canteen',knife:'Hunting knife',hatchet:'Hatchet',hammer:'Claw hammer',bat:'Baseball bat',rebar:'Rebar club',bow:'Short bow',dogtags:'Dog tags',rope:'Rope coil',watch:'Wristwatch',sturdy:'Sturdy',glasses:'Glasses',patch:'Eye patch',fingerless:'Fingerless',work:'Work gloves',scar:'Cheek scar',eyescar:'Eye scar',burn:'Burn',freckles:'Freckles',bruise:'Bruise',stitches:'Stitches',dirt:'Grime',yes:'Yes',no:'No',beanie:'Beanie',cap:'Cap',hood:'Hood',bandana:'Bandana',duster:'Duster',jacket:'Jacket',poncho:'Poncho',hoodie:'Hoodie',vest:'Vest',shirt:'Shirt',dress:'Dress',pants:'Pants',shorts:'Shorts',skirt:'Skirt',m:'Male',f:'Female'};
-const DEFAULT_LOOK={sex:'m',build:'gaunt',skin:1,hair:'messy',hairC:'#3a2a1c',facial:'stubble',head:'widebrim',headC:'#2e2218',top:'duster',topC:'#6a4a30',shirtC:'#8a7a62',bottom:'pants',bottomC:'#3a3028',boots:'#1e1812',scarf:'#6e2a1e',eyewear:'none',gloves:'fingerless',bandolier:false,marks:['scar','dirt'],seed:1234,eyes:'#3e5a7a',age:'adult',gear:['canteen'],smelee:'knife',sside:'bow',fshape:'long',feyes:'hooded',fbrows:'heavy',fnose:'crooked',fmouth:'thin'};
+const LABEL={fedora:'Fedora',cardigan:'Cardigan',suspenders:'Shirt & braces',breeches:'Breeches & puttees',knickers:'Knickers & socks',pants:'Trousers',skirt:'Long skirt',jacket:'Work jacket',vest:'Waistcoat',shirt:'Work shirt',duster:'Duster coat',poncho:'Poncho',dress:'Dress',beanie:'Watch cap',glasses:'Round spectacles',dogtags:'ID discs',watch:'Pocket watch',canteen:'Army canteen',rope:'Coiled rope',bandana:'Bandana',hood:'Hood',pipeshot:'Pipe shotgun',eoka:'Spark pistol',piperifle:'Pipe rifle',short:'Short',messy:'Messy',buzz:'Buzzed',bald:'Bald',long:'Long',ponytail:'Ponytail',bun:'Bun',braid:'Braid',none:'None',stubble:'Stubble',beard:'Beard',mustache:'Mustache',widebrim:'Wide-brim hat',bowler:'Bowler',flatcap:'Newsboy cap',goggles:'Driving goggles',facewrap:'Face wrap',greatcoat:'Greatcoat',cloak:'Cloak',scrap:'Scrap leather',sweater:'Sweater',overalls:'Overalls',tank:'Undershirt',cargo:'Breeches',ragged:'Torn pants',gaunt:'Gaunt',oval:'Oval',weathered:'Weathered',broad:'Broad',hollow:'Hollow-cheeked',angular:'Angular',soft:'Soft',round:'Round',square:'Square',narrow:'Narrow',normal:'Normal',droopy:'Droopy',hooded:'Hooded',flat:'Flat',arched:'Arched',angled:'Angled',heavy:'Heavy',thin:'Thin',small:'Small',broad:'Broad',hooked:'Hooked',crooked:'Crooked',full:'Full',frown:'Frown',smirk:'Smirk',wide:'Wide',young:'Young',adult:'Adult',old:'Old',canteen:'Canteen',knife:'Hunting knife',hatchet:'Hatchet',hammer:'Claw hammer',bat:'Baseball bat',rebar:'Rebar club',bow:'Short bow',dogtags:'Dog tags',rope:'Rope coil',watch:'Wristwatch',sturdy:'Sturdy',glasses:'Glasses',patch:'Eye patch',fingerless:'Fingerless',work:'Work gloves',scar:'Cheek scar',eyescar:'Eye scar',burn:'Burn',freckles:'Freckles',bruise:'Bruise',stitches:'Stitches',dirt:'Grime',yes:'Yes',no:'No',beanie:'Beanie',cap:'Cap',hood:'Hood',bandana:'Bandana',duster:'Duster',jacket:'Jacket',poncho:'Poncho',hoodie:'Hoodie',vest:'Vest',shirt:'Shirt',dress:'Dress',pants:'Pants',shorts:'Shorts',skirt:'Skirt',m:'Male',f:'Female'};
+const DEFAULT_LOOK={sex:'m',build:'gaunt',skin:1,hair:'messy',hairC:'#3a2a1c',facial:'stubble',head:'widebrim',headC:'#2e2218',top:'duster',topC:'#6a4a30',shirtC:'#8a7a62',bottom:'pants',bottomC:'#3a3028',boots:'#1e1812',scarf:'#6e2a1e',eyewear:'none',gloves:'fingerless',bandolier:false,marks:['scar','dirt'],seed:1234,eyes:'#3e5a7a',age:'adult',gear:['canteen'],smelee:'knife',sside:'bow',fshape:'weathered',feyes:'hooded',fbrows:'heavy',fnose:'crooked',fmouth:'thin'};
 const mixHex=(a,b,t)=>{const A=parseInt(a.slice(1),16),B=parseInt(b.slice(1),16),m=s=>Math.round(((A>>s)&255)*(1-t)+((B>>s)&255)*t);return '#'+[16,8,0].map(s=>m(s).toString(16).padStart(2,'0')).join('')};
 const pickR=a=>a[Math.floor(Math.random()*a.length)];
 const wpick=pairs=>{let t=Math.random()*pairs.reduce((s,p)=>s+p[1],0);for(const [v,w] of pairs){if((t-=w)<=0)return v}return pairs[0][0]};
@@ -1878,11 +1878,17 @@ const box=(x,y,w,h)=>{const o=[];for(let i=0;i<h;i++)o.push([y+i,x,w]);return o}
 const rowsRange=(y0,y1,x,w)=>box(x,y0,w,y1-y0+1);
 function faceOf(L,seed){const r=seeded(((L.seed||seed||1)^0x2c9277)>>>0),pk=a=>a[Math.floor(r()*a.length)];
   const f={shape:pk(FACE_SHAPES),eyes:pk(FACE_EYES),brows:pk(FACE_BROWS),nose:pk(FACE_NOSES),mouth:pk(FACE_MOUTHS),bigEars:r()<.3,sp:r()<.35?1:0,mole:r()<.3?[2+Math.floor(r()*10),8+Math.floor(r()*5)]:null,cleft:r()<.25,socket:r(),noNose:r(),cheek:r(),skull:r(),bite:r()};
-  if(L.fshape)f.shape=L.fshape;if(L.feyes)f.eyes=L.feyes;if(L.fbrows)f.brows=L.fbrows;if(L.fnose)f.nose=L.fnose;if(L.fmouth)f.mouth=L.fmouth;return f}
+  if(L.fshape)f.shape=({oval:'weathered',narrow:'angular'})[L.fshape]||L.fshape;if(L.feyes)f.eyes=L.feyes;if(L.fbrows)f.brows=L.fbrows;if(L.fnose)f.nose=L.fnose;if(L.fmouth)f.mouth=L.fmouth;return f}
 function headRows(shape,fem,gaunt,side){
+  shape=({oval:'weathered',narrow:'angular'})[shape]||shape;
   let R0;
   if(side)R0=[[0,4,7],[1,2,10],[2,1,12],[3,1,13],[4,0,14],[5,0,14],[6,1,13],[7,1,13],[8,0,14],[9,0,14],[10,1,13],[11,1,12],[12,2,10],[13,2,8],[14,3,5]];
   else{const m={oval:[[0,4,6],[1,2,10],[2,1,12],[3,0,14],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,1,12],[11,1,12],[12,2,10],[13,3,8],[14,5,4]],
+    weathered:[[0,4,6],[1,2,10],[2,1,12],[3,1,12],[4,1,12],[5,1,12],[6,1,12],[7,1,12],[8,1,12],[9,1,12],[10,2,10],[11,2,10],[12,3,8],[13,4,6],[14,5,4]],
+    broad:[[0,3,8],[1,1,12],[2,0,14],[3,0,14],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,0,14],[11,0,14],[12,0,14],[13,1,12],[14,2,10]],
+    hollow:[[0,4,6],[1,2,10],[2,1,12],[3,1,12],[4,1,12],[5,1,12],[6,1,12],[7,1,12],[8,1,12],[9,1,12],[10,2,10],[11,2,10],[12,3,8],[13,4,6],[14,5,4]],
+    angular:[[0,4,6],[1,3,8],[2,2,10],[3,1,12],[4,1,12],[5,1,12],[6,1,12],[7,1,12],[8,1,12],[9,1,12],[10,2,10],[11,2,10],[12,3,8],[13,4,6],[14,5,4]],
+    soft:[[0,4,6],[1,2,10],[2,1,12],[3,0,14],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,0,14],[11,1,12],[12,1,12],[13,2,10],[14,4,6]],
     round:[[0,4,6],[1,2,10],[2,1,12],[3,0,14],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,0,14],[11,1,12],[12,1,12],[13,2,10],[14,4,6]],
     square:[[0,3,8],[1,1,12],[2,0,14],[3,0,14],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,0,14],[11,0,14],[12,0,14],[13,1,12],[14,3,8]],
     long:[[0,4,6],[1,2,10],[2,1,12],[3,1,12],[4,1,12],[5,1,12],[6,1,12],[7,1,12],[8,1,12],[9,1,12],[10,1,12],[11,1,12],[12,2,10],[13,3,8],[14,4,6]],
@@ -2589,7 +2595,7 @@ function paint(L,S){
   // ---- background: black-brown with a low lantern glow
   for(let y=0;y<PH;y++)for(let x=0;x<PW;x++){const d=Math.hypot((x-20)/52,(y-62)/62),v=cl(1-d,0,1);const c=mx([9,7,7],[46,32,22],v*v*.9);const g=dth(x,y)*5;const i=(y*PW+x)*4;D[i]=c[0]+g;D[i+1]=c[1]+g;D[i+2]=c[2]+g;D[i+3]=255}
   // ---- head geometry
-  const SHP={oval:[15,15.3,12.2,6.5,0],round:[16,16.6,14.6,8.5,-2],square:[15.2,15.6,15,10,0],long:[14,14.2,12,6,4],narrow:[13,13.4,10.6,5.2,1]}[F.shape]||[15,15.3,12.2,6.5,0];
+  const SHP={weathered:[14.6,15.2,11.6,5.8,1],broad:[16.5,17,16,11,0],hollow:[15,15.4,11.2,5.1,2],angular:[13.8,14.5,11.4,5.2,1],soft:[15.8,16.5,14.2,8,-1],round:[16,16.6,14.6,8.5,-2],square:[15.2,15.6,15,10,0],long:[14,14.2,12,6,4]}[F.shape]||[14.6,15.2,11.6,5.8,1];
   let [hw0,hwC,hwJ,hwK,dl]=SHP;if(fem){hwJ-=1;hwK-=.6;hw0-=.3}if(!gaunt){hw0+=.6;hwC+=.9;hwJ+=1.2;hwK+=.6}else{hwJ-=.4}
   const cx=34,yT=11,yB=28,yE=32+(young?1:0),yN=yE+9+(dl>2?1:0),yM=yN+5+(dl>2?1:0),yC=yM+7+(dl>0?Math.round(dl/2):dl<0?-1:0);
   const hw=y=>{if(y<yT)return 0;if(y<yT+9){const t=(y-yT+.5)/9;return hw0*Math.sqrt(Math.max(0,1-(1-t)*(1-t)))}
@@ -2675,6 +2681,25 @@ function paint(L,S){
   const tired=.28+(gaunt?.14:0)+(old?.1:0)+inj*.35;
   const faceLum=(x,y)=>{const w=hw(y),nx=(x+.5-cx)/w,yc=(yT+yC)/2,v=(y-yc)/((yC-yT)/2);
     let ny=v*.55+(y>yM?(y-yM)/(yC-yM+1)*.6:0)+(y<yT+6?-.4:0);let l=.1+.92*lit(nx*1.15,ny,Math.sqrt(Math.max(.02,1-nx*nx)));
+    // Individual bone structures: cheek planes, temples, brow shelf and jaw weight.
+    const cheekY=yE+8, jawY=yM+4;
+    if(F.shape==='weathered'||F.shape==='hollow'){
+      l+=.17*g(x,y,cx-10,cheekY-1,3.2,2.1)+.17*g(x,y,cx+10,cheekY-1,3.2,2.1);
+      l-=.23*g(x,y,cx-9,cheekY+3,3.1,2.8)+.23*g(x,y,cx+9,cheekY+3,3.1,2.8);
+      l-=.12*g(x,y,cx-12,yE+1,2.4,4)+.12*g(x,y,cx+12,yE+1,2.4,4);
+    } else if(F.shape==='broad'||F.shape==='square'){
+      l+=.12*g(x,y,cx-11,cheekY,3.8,3)+.12*g(x,y,cx+11,cheekY,3.8,3);
+      l-=.16*g(x,y,cx-12,jawY,2.8,2)+.16*g(x,y,cx+12,jawY,2.8,2);
+      l+=.08*g(x,y,cx,jawY+1,6,2.2);
+    } else if(F.shape==='angular'){
+      l+=.2*g(x,y,cx-9,cheekY-2,2.5,2)+.2*g(x,y,cx+9,cheekY-2,2.5,2);
+      l-=.19*g(x,y,cx-8,cheekY+3,2.8,3)+.19*g(x,y,cx+8,cheekY+3,2.8,3);
+      l-=.1*g(x,y,cx-11,yE+2,2,4)+.1*g(x,y,cx+11,yE+2,2,4);
+    } else if(F.shape==='soft'||F.shape==='round'){
+      l+=.1*g(x,y,cx-10,cheekY+1,4.2,3.8)+.1*g(x,y,cx+10,cheekY+1,4.2,3.8);
+      l-=.08*g(x,y,cx-12,jawY,2.5,2.5)+.08*g(x,y,cx+12,jawY,2.5,2.5);
+    }
+    l-=.12*g(x,y,cx-5,yB+1,3.8,1.6)+.12*g(x,y,cx+5,yB+1,3.8,1.6);
     for(const [ex2,ey2] of [eyL,eyR]){l-=tired*1.1*g(x,y,ex2+.5,ey2+.3,4.6,3.4);l+=.11*g(x,y,ex2+.5,yB-1.5,5,1.6)}
     for(const s of [-1,1]){l+=.1*g(x,y,cx+s*10,yE+6,3,2.2);l-=(gaunt?.3:.08)*g(x,y,cx+s*10,yE+11,2.6,3.5);if(gaunt)l-=.12*g(x,y,cx+s*13.5,yB-1,2,4)}
     // nose ridge: lit on the left, shadow on the right, dark beneath
