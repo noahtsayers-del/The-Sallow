@@ -2060,6 +2060,7 @@ function paintChar(L,d,f,ZX,st){
   const hr=headRows(FC.shape,fem,gaunt,side);
   FACE_A={X,Y,ey:Y+8,my:Y+14,sp:FC.sp,hr,mir:MIR,front,side,back,FC,sb};
   const skinBase=SK.B,skinLight=SK.L,skinMid=SK.B,skinShade=SK.D,skinDeep=SK.DD;
+  const LIP=mixHex('#8a3c36',sb,fem?.35:.55),LIPD=mixHex('#4a1c18',sb,.38);
   if(!back){
     // Skull mass and jaw: one continuous, deliberately shaped silhouette.
     for(const [r,x0,w] of hr)sp(X+x0,Y+r,w,1,skinBase);
