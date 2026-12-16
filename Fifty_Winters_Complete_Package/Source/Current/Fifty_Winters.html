@@ -504,7 +504,7 @@ const FACIAL=['none','stubble','beard','mustache'];
 const HEADS=['none','fedora','widebrim','bowler','flatcap','beanie','hood','bandana','goggles','facewrap'];
 const TOPS=['duster','greatcoat','cloak','jacket','scrap','poncho','cardigan','sweater','vest','suspenders','overalls','shirt','tank','dress'];
 const BOTTOMS=['pants','breeches','knickers','ragged','skirt'];
-const FACE_SHAPES=['weathered','broad','hollow','angular','soft','round','square','long'],FACE_EYES=['normal','narrow','wide','droopy','hooded'],FACE_BROWS=['flat','arched','angled','heavy','thin'],FACE_NOSES=['small','broad','long','hooked','crooked'],FACE_MOUTHS=['thin','wide','full','frown','smirk'];
+const FACE_SHAPES=['weathered'],FACE_EYES=['normal','narrow','wide','droopy','hooded'],FACE_BROWS=['flat','arched','angled','heavy','thin'],FACE_NOSES=['small','broad','long','hooked','crooked'],FACE_MOUTHS=['thin','wide','full','frown','smirk'];
 const EYESC=['#3a2a1c','#5a4a2a','#3e5a7a','#4a6a4a','#6a6a66','#7a5a2a'],AGES=['young','adult','old'],GEAR=['canteen','dogtags','rope','watch'],BUILDS=['gaunt','sturdy'],EYEWEAR=['none','glasses','patch'],GLOVES=['none','fingerless','work'],MARKS=['scar','eyescar','burn','freckles','bruise','stitches','dirt'];
 const LABEL={fedora:'Fedora',cardigan:'Cardigan',suspenders:'Shirt & braces',breeches:'Breeches & puttees',knickers:'Knickers & socks',pants:'Trousers',skirt:'Long skirt',jacket:'Work jacket',vest:'Waistcoat',shirt:'Work shirt',duster:'Duster coat',poncho:'Poncho',dress:'Dress',beanie:'Watch cap',glasses:'Round spectacles',dogtags:'ID discs',watch:'Pocket watch',canteen:'Army canteen',rope:'Coiled rope',bandana:'Bandana',hood:'Hood',pipeshot:'Pipe shotgun',eoka:'Spark pistol',piperifle:'Pipe rifle',short:'Short',messy:'Messy',buzz:'Buzzed',bald:'Bald',long:'Long',ponytail:'Ponytail',bun:'Bun',braid:'Braid',none:'None',stubble:'Stubble',beard:'Beard',mustache:'Mustache',widebrim:'Wide-brim hat',bowler:'Bowler',flatcap:'Newsboy cap',goggles:'Driving goggles',facewrap:'Face wrap',greatcoat:'Greatcoat',cloak:'Cloak',scrap:'Scrap leather',sweater:'Sweater',overalls:'Overalls',tank:'Undershirt',cargo:'Breeches',ragged:'Torn pants',gaunt:'Gaunt',oval:'Oval',weathered:'Weathered',broad:'Broad',hollow:'Hollow-cheeked',angular:'Angular',soft:'Soft',round:'Round',square:'Square',narrow:'Narrow',normal:'Normal',droopy:'Droopy',hooded:'Hooded',flat:'Flat',arched:'Arched',angled:'Angled',heavy:'Heavy',thin:'Thin',small:'Small',broad:'Broad',hooked:'Hooked',crooked:'Crooked',full:'Full',frown:'Frown',smirk:'Smirk',wide:'Wide',young:'Young',adult:'Adult',old:'Old',canteen:'Canteen',knife:'Hunting knife',hatchet:'Hatchet',hammer:'Claw hammer',bat:'Baseball bat',rebar:'Rebar club',bow:'Short bow',dogtags:'Dog tags',rope:'Rope coil',watch:'Wristwatch',sturdy:'Sturdy',glasses:'Glasses',patch:'Eye patch',fingerless:'Fingerless',work:'Work gloves',scar:'Cheek scar',eyescar:'Eye scar',burn:'Burn',freckles:'Freckles',bruise:'Bruise',stitches:'Stitches',dirt:'Grime',yes:'Yes',no:'No',beanie:'Beanie',cap:'Cap',hood:'Hood',bandana:'Bandana',duster:'Duster',jacket:'Jacket',poncho:'Poncho',hoodie:'Hoodie',vest:'Vest',shirt:'Shirt',dress:'Dress',pants:'Pants',shorts:'Shorts',skirt:'Skirt',m:'Male',f:'Female'};
 const DEFAULT_LOOK={sex:'m',build:'gaunt',skin:1,hair:'messy',hairC:'#3a2a1c',facial:'stubble',head:'widebrim',headC:'#2e2218',top:'duster',topC:'#6a4a30',shirtC:'#8a7a62',bottom:'pants',bottomC:'#3a3028',boots:'#1e1812',scarf:'#6e2a1e',eyewear:'none',gloves:'fingerless',bandolier:false,marks:['scar','dirt'],seed:1234,eyes:'#3e5a7a',age:'adult',gear:['canteen'],smelee:'knife',sside:'bow',fshape:'weathered',feyes:'hooded',fbrows:'heavy',fnose:'crooked',fmouth:'thin'};
@@ -1723,13 +1723,13 @@ function pause(){running=false;if(invOpen)toggleInv(false);diceEl.style.visibili
   document.getElementById('lede').textContent=`Day ${day}. Carrying ${P.scrap} scrap, ${stash}/${GOAL} in the stash.`;goBtn.textContent='Resume';relook.hidden=false;ov.hidden=false}
 function resume(){ov.hidden=true;running=true;diceEl.style.visibility='';if(AC&&AC.state==='suspended')AC.resume()}
 const cc=document.getElementById('cc'),optsEl=document.getElementById('opts'),pv=document.getElementById('pv'),pvx=pv.getContext('2d'),relook=document.getElementById('relook');
-const OPTS=[['Starting melee weapon','smelee','chips',START_MELEE,()=>!started],['Body','sex','chips',['m','f']],['Build','build','chips',BUILDS],['Skin','skin','swIdx',SKINS],['Age','age','chips',AGES],['Face shape','fshape','chips',FACE_SHAPES],['Eyes','feyes','chips',FACE_EYES],['Eye color','eyes','sw',EYESC],['Brows','fbrows','chips',FACE_BROWS],['Nose','fnose','chips',FACE_NOSES],['Mouth','fmouth','chips',FACE_MOUTHS,L=>L.sex==='m'],['Face marks (pick any)','marks','multi',MARKS],['Hair','hair','chips',HAIRS],['Hair color','hairC','sw',HAIRC],['Facial hair','facial','chips',FACIAL,L=>L.sex==='m'],['Eyewear','eyewear','chips',EYEWEAR],
+const OPTS=[['Starting melee weapon','smelee','chips',START_MELEE,()=>!started],['Body','sex','chips',['m','f']],['Build','build','chips',BUILDS],['Skin','skin','swIdx',SKINS],['Age','age','chips',AGES],['Eyes','feyes','chips',FACE_EYES],['Eye color','eyes','sw',EYESC],['Brows','fbrows','chips',FACE_BROWS],['Nose','fnose','chips',FACE_NOSES],['Mouth','fmouth','chips',FACE_MOUTHS,L=>L.sex==='m'],['Face marks (pick any)','marks','multi',MARKS],['Hair','hair','chips',HAIRS],['Hair color','hairC','sw',HAIRC],['Facial hair','facial','chips',FACIAL,L=>L.sex==='m'],['Eyewear','eyewear','chips',EYEWEAR],
   ['Headwear','head','chips',HEADS],['Headwear color','headC','sw',HEADC,L=>L.head!=='none'],['Top','top','chips',TOPS,null,(v,L)=>v!=='dress'||L.sex==='f'],['Top color','topC','sw',CLOTHC],
   ['Shirt underneath','shirtC','sw',SHIRTC,L=>['duster','vest','poncho','overalls','cloak','scrap','cardigan','suspenders'].includes(L.top)],['Bottoms','bottom','chips',BOTTOMS,L=>L.top!=='dress'&&L.top!=='overalls'],['Bottoms color','bottomC','sw',BOTC,L=>L.top!=='dress'&&L.top!=='overalls'],
   ['Boots','boots','sw',BOOTC],['Gloves','gloves','chips',GLOVES],['Scarf','scarf','swNone',SCARFC],['Bandolier','bandolier','bool',['no','yes']],['Gear (pick any)','gear','multi',GEAR]];
 const OPT_GROUPS=[
   ['The basics','Who you are, and what you carry into Warwick.',['smelee','sex','build','skin','age']],
-  ['Face','The details that make the face yours.',['fshape','feyes','eyes','fbrows','fnose','fmouth','marks']],
+  ['Face','The details that make the face yours.',['feyes','eyes','fbrows','fnose','fmouth','marks']],
   ['Hair & headwear','Hair, facial hair, and what you wear against the weather.',['hair','hairC','facial','eyewear','head','headC']],
   ['Clothing','Practical layers, worn colors, and working clothes.',['top','topC','shirtC','bottom','bottomC','boots','gloves','scarf','bandolier']],
   ['Personal effects','Small things worth keeping close.',['gear']]
@@ -1880,70 +1880,25 @@ function faceOf(L,seed){const r=seeded(((L.seed||seed||1)^0x2c9277)>>>0),pk=a=>a
   const f={shape:pk(FACE_SHAPES),eyes:pk(FACE_EYES),brows:pk(FACE_BROWS),nose:pk(FACE_NOSES),mouth:pk(FACE_MOUTHS),bigEars:r()<.3,sp:r()<.35?1:0,mole:r()<.3?[2+Math.floor(r()*10),8+Math.floor(r()*5)]:null,cleft:r()<.25,socket:r(),noNose:r(),cheek:r(),skull:r(),bite:r()};
   if(L.fshape)f.shape=({oval:'weathered',narrow:'angular'})[L.fshape]||L.fshape;if(L.feyes)f.eyes=L.feyes;if(L.fbrows)f.brows=L.fbrows;if(L.fnose)f.nose=L.fnose;if(L.fmouth)f.mouth=L.fmouth;return f}
 function headRows(shape,fem,gaunt,side){
-  shape=({oval:'weathered',narrow:'angular'})[shape]||shape;
-  // A skull is not an oval: the brow, cheek, jaw and chin each change the contour.
-  // Front and profile are authored independently so the profile has a real forehead,
-  // facial plane, chin and rear cranium rather than a rounded rectangle.
-  const profiles={
-    weathered:{
-      // One deliberately authored adult head: full cheek structure, a broad
-      // lower face, and a chin that remains forward in profile.
-      front:[[0,5,5],[1,3,9],[2,2,11],[3,1,13],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,1,12],[11,1,12],[12,2,10],[13,3,8],[14,4,7],[15,5,5],[16,6,3]],
-      side:[[0,5,5],[1,3,9],[2,2,11],[3,1,13],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,1,13],[9,1,12],[10,1,12],[11,1,11],[12,1,10],[13,1,9],[14,1,8],[15,2,7],[16,3,5]]
-    },
-    broad:{
-      front:[[0,4,7],[1,2,11],[2,1,13],[3,0,14],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,0,14],[11,1,13],[12,1,13],[13,2,11],[14,3,9],[15,4,7],[16,6,3]],
-      side:[[0,4,7],[1,2,11],[2,1,13],[3,0,14],[4,0,15],[5,0,15],[6,0,14],[7,0,14],[8,1,13],[9,1,12],[10,1,12],[11,2,11],[12,3,10],[13,4,9],[14,5,8],[15,6,6],[16,8,3]]
-    },
-    hollow:{
-      front:[[0,5,5],[1,3,9],[2,2,11],[3,2,11],[4,1,13],[5,1,13],[6,1,13],[7,1,13],[8,1,13],[9,1,13],[10,2,11],[11,2,11],[12,3,9],[13,4,7],[14,5,5],[15,6,3],[16,7,1]],
-      side:[[0,6,4],[1,4,8],[2,2,11],[3,1,13],[4,0,14],[5,0,14],[6,0,14],[7,1,13],[8,2,11],[9,2,10],[10,3,9],[11,4,8],[12,5,7],[13,6,6],[14,7,5],[15,8,4],[16,9,2]]
-    },
-    angular:{
-      front:[[0,5,5],[1,4,7],[2,2,11],[3,1,13],[4,1,13],[5,1,13],[6,1,13],[7,1,13],[8,1,13],[9,1,13],[10,2,11],[11,2,11],[12,3,9],[13,4,7],[14,5,5],[15,6,3],[16,7,1]],
-      side:[[0,6,4],[1,4,8],[2,2,11],[3,1,13],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,1,13],[9,2,11],[10,3,10],[11,4,9],[12,5,8],[13,6,7],[14,7,6],[15,8,4],[16,9,2]]
-    },
-    soft:{
-      front:[[0,5,5],[1,3,9],[2,2,11],[3,1,13],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,0,14],[11,1,13],[12,2,11],[13,3,9],[14,4,7],[15,5,5],[16,7,2]],
-      side:[[0,5,6],[1,3,10],[2,1,13],[3,0,14],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,1,13],[10,1,13],[11,2,12],[12,3,11],[13,4,9],[14,5,8],[15,6,6],[16,8,3]]
-    },
-    round:{
-      front:[[0,5,5],[1,3,9],[2,1,13],[3,0,14],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,0,14],[11,0,14],[12,1,13],[13,2,11],[14,3,9],[15,5,5],[16,7,2]],
-      side:[[0,5,6],[1,3,10],[2,1,13],[3,0,14],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,0,14],[11,1,13],[12,2,12],[13,3,10],[14,4,9],[15,6,6],[16,8,3]]
-    },
-    square:{
-      front:[[0,4,7],[1,2,11],[2,1,13],[3,0,14],[4,0,14],[5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],[10,0,14],[11,0,14],[12,0,14],[13,1,13],[14,2,11],[15,4,7],[16,6,3]],
-      side:[[0,4,7],[1,2,11],[2,1,13],[3,0,14],[4,0,15],[5,0,15],[6,0,15],[7,0,15],[8,0,15],[9,0,14],[10,0,14],[11,1,13],[12,2,12],[13,3,11],[14,4,9],[15,6,6],[16,8,3]]
-    },
-    long:{
-      front:[[0,5,5],[1,3,9],[2,2,11],[3,1,13],[4,1,13],[5,1,13],[6,1,13],[7,1,13],[8,1,13],[9,1,13],[10,1,13],[11,1,13],[12,2,11],[13,3,9],[14,4,7],[15,5,5],[16,7,2]],
-      side:[[0,6,4],[1,4,8],[2,2,11],[3,1,13],[4,1,13],[5,1,13],[6,1,13],[7,1,13],[8,1,13],[9,1,13],[10,2,12],[11,2,11],[12,3,10],[13,4,9],[14,5,8],[15,6,6],[16,8,3]]
-    }
-  };
-  const rows=(profiles[shape]||profiles.weathered)[side?'side':'front'];
-  return rows.map(([r,x,w])=>{
-    // The lower jaw must carry the skull. The previous taper pinched it into
-    // a tiny point, and the profile retreated the face edge toward the neck.
-    if(!side&&r>=10){
-      const jaw=shape==='broad'||shape==='square'?11:shape==='round'||shape==='soft'?10:9;
-      if(r<=13){x=Math.min(x,2);w=Math.max(w,jaw)}
-      else if(r===14){x=Math.min(x,3);w=Math.max(w,7)}
-      else if(r===15){x=Math.min(x,4);w=Math.max(w,6)}
-      else {x=Math.min(x,5);w=Math.max(w,4)}
-    }
-    if(side&&r>=9){
-      // x is the front edge in profile. Keep the chin forward; taper the rear
-      // of the jaw instead of pulling the whole lower face back into the neck.
-      const jaw=shape==='broad'||shape==='square'?10:shape==='round'||shape==='soft'?9:8;
-      if(r<=12){x=Math.min(x,1);w=Math.max(w,jaw)}
-      else if(r<=14){x=Math.min(x,1);w=Math.max(w,7)}
-      else if(r===15){x=Math.min(x,2);w=Math.max(w,6)}
-      else {x=Math.min(x,3);w=Math.max(w,4)}
-    }
-    if(!side&&fem&&r>=12&&w>4){x++;w-=1}
-    if(!side&&gaunt&&r>=9&&r<=12&&w>=12){x++;w-=1}
-    return[r,x,w]
-  })
+  // The first authored head design: one consistent adult skull, not a menu
+  // of stretched versions of the old oval. Front and profile contours are
+  // drawn as separate anatomical views with temple, cheek, jaw and chin mass.
+  const front=[
+    [0,5,5],[1,3,9],[2,2,11],[3,1,13],[4,0,14],
+    [5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],
+    [10,1,12],[11,1,12],[12,2,10],[13,3,8],
+    [14,4,7],[15,5,5],[16,6,3]
+  ];
+  const profile=[
+    [0,5,5],[1,3,9],[2,2,11],[3,1,13],[4,0,14],
+    [5,0,14],[6,0,14],[7,0,14],[8,1,13],[9,1,12],
+    [10,1,12],[11,1,11],[12,1,10],[13,1,9],
+    [14,1,8],[15,2,7],[16,3,5]
+  ];
+  const rows=(side?profile:front).map(([r,x,w])=>[r,x,w]);
+  if(!side&&fem)for(const row of rows)if(row[0]>=12&&row[1]+row[2]>7){row[1]++;row[2]--}
+  if(!side&&gaunt)for(const row of rows)if(row[0]>=9&&row[0]<=12&&row[2]>10){row[1]++;row[2]--}
+  return rows;
 }
 function paintChar(L,d,f,ZX,st){
   scx.clearRect(0,0,CW,CH);MIR=d===2;
