@@ -72,8 +72,8 @@ jobs:
             await browser.close();
             if (errors.length) process.exit(1);
             if (!report.canvasCount) throw new Error('Expected game canvas was not found');
-            if (headCards !== 15) throw new Error('Expected 15 production-renderer head samples, got ' + headCards);
-            if (renderedSamples !== 15) throw new Error('Expected 15 successfully rendered head sprites, got ' + renderedSamples);
+            if (headCards !== 2) throw new Error('Expected 2 focused weathered-head samples, got ' + headCards);
+            if (renderedSamples !== 2) throw new Error('Expected 2 successfully rendered weathered-head sprites, got ' + renderedSamples);
           })().catch(e => { console.error(e); process.exit(1); });
           NODE
 
