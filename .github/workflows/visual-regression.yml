@@ -29,8 +29,9 @@ jobs:
 
       - name: Start The Sallow
         run: |
-          python3 -m http.server 4173 --directory .
+          nohup python3 -m http.server 4173 --directory . >/tmp/sallow-http.log 2>&1 &
           echo $! > /tmp/sallow-http.pid
+          for i in {1..20}; do curl -fsS http://127.0.0.1:4173/ >/dev/null && break; sleep 1; done
         shell: bash
 
       - name: Capture browser output
