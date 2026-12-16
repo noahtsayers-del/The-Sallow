@@ -2032,9 +2032,10 @@ function paintChar(L,d,f,ZX,st){
   FACE_A={X,Y,ey:Y+8,my:Y+14,sp:FC.sp,hr:headRows(FC.shape,fem,gaunt,side),mir:MIR,front,side,back,FC,sb};
   if(!back){
     const headX=side?X-2:X-3;
+    scx.clearRect(headX,Y,20,20);
     scx.drawImage(HEAD_ART[side?1:0],headX,Y,20,20);
-    // Keep the sprite within the established subdued palette of The Sallow.
-    scx.fillStyle='rgba(12,9,7,.12)';scx.fillRect(headX,Y,20,20);
+    // Keep the sprite within the established subdued palette without tinting transparent pixels.
+    scx.save();scx.globalCompositeOperation='source-atop';scx.fillStyle='rgba(12,9,7,.12)';scx.fillRect(headX,Y,20,20);scx.restore();
   }else{
     const hr=FACE_A.hr;
     for(const [r,x0,w] of hr)sp(X+x0,Y+r,w,1,SK.B);
