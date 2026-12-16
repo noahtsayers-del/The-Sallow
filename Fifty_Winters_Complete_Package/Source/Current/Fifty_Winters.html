@@ -1880,24 +1880,25 @@ function faceOf(L,seed){const r=seeded(((L.seed||seed||1)^0x2c9277)>>>0),pk=a=>a
   const f={shape:pk(FACE_SHAPES),eyes:pk(FACE_EYES),brows:pk(FACE_BROWS),nose:pk(FACE_NOSES),mouth:pk(FACE_MOUTHS),bigEars:r()<.3,sp:r()<.35?1:0,mole:r()<.3?[2+Math.floor(r()*10),8+Math.floor(r()*5)]:null,cleft:r()<.25,socket:r(),noNose:r(),cheek:r(),skull:r(),bite:r()};
   if(L.fshape)f.shape=({oval:'weathered',narrow:'angular'})[L.fshape]||L.fshape;if(L.feyes)f.eyes=L.feyes;if(L.fbrows)f.brows=L.fbrows;if(L.fnose)f.nose=L.fnose;if(L.fmouth)f.mouth=L.fmouth;return f}
 function headRows(shape,fem,gaunt,side){
-  // The first authored head design: one consistent adult skull, not a menu
-  // of stretched versions of the old oval. Front and profile contours are
-  // drawn as separate anatomical views with temple, cheek, jaw and chin mass.
+  // Rebuilt adult skull contours. The front view has a broad cranial vault,
+  // real temple narrowing, cheek width, a weight-bearing jaw and a flat chin.
+  // The profile is a separate silhouette: forehead, brow, nose plane, mouth,
+  // forward chin and a rounded rear cranium are not squeezed into an oval.
   const front=[
-    [0,5,5],[1,3,9],[2,2,11],[3,1,13],[4,0,14],
-    [5,0,14],[6,0,14],[7,0,14],[8,0,14],[9,0,14],
-    [10,1,12],[11,1,12],[12,2,10],[13,3,8],
-    [14,4,7],[15,5,5],[16,6,3]
+    [0,5,6],[1,3,10],[2,2,12],[3,1,14],[4,0,16],
+    [5,0,16],[6,0,16],[7,0,16],[8,0,16],[9,0,16],
+    [10,1,14],[11,1,14],[12,2,12],[13,3,10],
+    [14,4,8],[15,5,7],[16,6,5],[17,7,3]
   ];
   const profile=[
-    [0,5,5],[1,3,9],[2,2,11],[3,1,13],[4,0,14],
-    [5,0,14],[6,0,14],[7,0,14],[8,1,13],[9,1,12],
-    [10,1,12],[11,1,11],[12,1,10],[13,1,9],
-    [14,1,8],[15,2,7],[16,3,5]
+    [0,6,6],[1,4,10],[2,2,13],[3,1,15],[4,0,16],
+    [5,0,16],[6,0,16],[7,0,16],[8,1,15],[9,1,14],
+    [10,1,14],[11,1,13],[12,1,12],[13,1,11],
+    [14,1,10],[15,2,9],[16,3,8],[17,4,6]
   ];
   const rows=(side?profile:front).map(([r,x,w])=>[r,x,w]);
-  if(!side&&fem)for(const row of rows)if(row[0]>=12&&row[1]+row[2]>7){row[1]++;row[2]--}
-  if(!side&&gaunt)for(const row of rows)if(row[0]>=9&&row[0]<=12&&row[2]>10){row[1]++;row[2]--}
+  if(!side&&fem)for(const row of rows)if(row[0]>=13&&row[1]+row[2]>8){row[1]++;row[2]--}
+  if(!side&&gaunt)for(const row of rows)if(row[0]>=10&&row[0]<=13&&row[2]>11){row[1]++;row[2]--}
   return rows;
 }
 function paintChar(L,d,f,ZX,st){
@@ -2317,21 +2318,61 @@ function make(L,d,f,ZX,st){
       if(L.eyewear==='glasses'){const fr=[34,28,24];for(const ex of [lx,rx]){const x0=ex*2-1,y0=ey2-3;for(let x=x0;x<=x0+7;x++){put(x,y0,fr);put(x,y0+6,fr)}for(let y=y0;y<=y0+6;y++){put(x0,y,fr);put(x0+7,y,fr)}put(x0+1,y0+1,[200,214,214],.7)}for(let x=lx*2+7;x<rx*2-1;x++)put(x,ey2-2,fr)}
       if(L.eyewear==='patch'){const x0=lx*2+2.5,y0=ey2;for(let yy=-4;yy<=4;yy++)for(let xx=-5;xx<=5;xx++){const dd=Math.hypot(xx/4.6,yy/3.8);if(dd<1)put(x0+xx,y0+yy,dd>.8?[14,12,10]:sc([42,34,28],1-dd*.3+(xx<0&&yy<0?.2:0)))}for(let x=0;x<28;x++)put(X*2+x,ey2-6-Math.floor(Math.abs(x-x0+X*2)/8),[20,16,12])}}
     else if(A.side){const ey2=ey*2+1,my2=my*2+1,X2=X*2;
-      // nose ridge back onto the profile
-      const tipX=X2-(F.nose==='long'||F.nose==='hooked'?4:F.nose==='small'?2:3),nt=ey2+(F.nose==='long'?8:7);
-      const skinAt=get(X2+5,ey2+5);
-      for(let y=ey2+1;y<=nt;y++){const t=(y-ey2-1)/(nt-ey2-1),xf=X2+1-(X2+1-tipX)*t;for(let x=Math.floor(xf);x<=X2+1;x++){const o=((y)*W2+(A.mir?W2-1-x:x))*4;U8[o+3]=255;put(x,y,x<=xf+.6?mixc(skinAt,[255,240,220],.12):skinAt)}}
-      put(tipX+1,nt+1,mixc(skinAt,[20,10,8],.5));put(tipX+2,nt,sc(skinAt,.75));
-      // eye in profile
-      for(let yy=-2;yy<=2;yy++)for(let xx=-1;xx<=5;xx++){const dd=Math.hypot((xx-2)/4,yy/2.6);if(dd<1)put(X2+2+xx,ey2+yy,shade(SK[1]),.25*(1-dd))}
-      put(X2+2,ey2,shade(PUP));put(X2+3,ey2,shade(sc(IRc,.9)));put(X2+4,ey2,shade(SCL));put(X2+2,ey2+1,shade(sc(IRc,.8)));put(X2+3,ey2+1,shade(SCL));put(X2+3,ey2-1,SHINE,.7);
-      for(let x=X2+1;x<=X2+5;x++)put(x,ey2-1-(x>X2+4?0:0),LID);put(X2+1,ey2-1,LID);for(let x=X2+2;x<=X2+4;x++)put(x,ey2+2,SK[2],.6);if(fem){put(X2,ey2-2,LID);put(X2+1,ey2-2,LID,.7)}
-      const by=(ey-3)*2+1;for(let x=X2;x<=X2+6;x++){put(x,by+(F.brows==='angled'&&x<X2+2?1:0),shade(BRC));if(F.brows==='heavy'||x<X2+4)put(x,by+1,shade(sc(BRC,.75)))}
-      if(!wrap&&!beard){const LPd=mixc(SK[1],[60,24,22],.35);for(let x=X2-1;x<=X2+3;x++)put(x,my2,LPd);put(X2,my2-1,mixc(SK[3],[130,62,58],fem?.3:.12),.6);if(fem||F.mouth==='full')put(X2,my2+1,mixc(SK[3],[130,62,58],.3),.6)}
-      if(must)for(let x=X2-1;x<=X2+4;x++)put(x,my2-1,hairC);
-      if(!fem&&L.facial==='stubble'&&!wrap)for(let y=ey2+6;y<my2+8;y++)for(let x=X2-1;x<X2+12;x++)if(hs(x,y)<.28&&!(Math.abs(y-my2)<1.5&&x<X2+4))put(x,y,mixc(sc(hairC,.7),SK[2],.45),.6);
-      if(old){for(let k=0;k<3;k++)put(X2+7,ey2-1+k,SK[2],.6);for(let k=0;k<4;k++)put(X2+3+k*.3,nt+1+k,SK[2],.5)}
-      if(L.eyewear==='glasses'){const fr=[34,28,24];for(let x=X2;x<=X2+5;x++){put(x,ey2-3,fr);put(x,ey2+3,fr)}for(let y=ey2-3;y<=ey2+3;y++)put(X2,y,fr);for(let x=X2+5;x<=X2+16;x++)put(x,ey2-1,fr)}}
+      // A real side plane, built from brow to bridge, projecting nose, lips,
+      // forward chin and a substantial jaw. The nose is part of the silhouette.
+      const tipX=X2-(F.nose==='long'||F.nose==='hooked'?5:F.nose==='small'?3:4);
+      const bridgeEnd=ey2+(F.nose==='long'?9:8),skinAt=get(X2+6,ey2+5);
+      for(let y=ey2-2;y<=bridgeEnd;y++){
+        const t=Math.max(0,Math.min(1,(y-ey2+2)/(bridgeEnd-ey2+2)));
+        const xf=X2+1-(X2+1-tipX)*t;
+        for(let x=Math.floor(xf);x<=X2+1;x++){
+          const o=(y*W2+(A.mir?W2-1-x:x))*4;U8[o+3]=255;
+          put(x,y,x<=xf+.5?mixc(skinAt,[255,238,213],.16):mixc(skinAt,SK[2],.12));
+        }
+      }
+      // Nose tip, nostril and underside. The tip projects forward, not down.
+      put(tipX,bridgeEnd, mixc(skinAt,[255,239,216],.24));
+      put(tipX+1,bridgeEnd+1,mixc(skinAt,[20,12,10],.58));
+      put(tipX+2,bridgeEnd,sc(skinAt,.72));
+      // Brow ridge and recessed eye socket.
+      for(let xx=0;xx<7;xx++)put(X2+xx,ey2-4+(xx<2?1:0),shade(sc(BRC,.9)));
+      for(let yy=-2;yy<=3;yy++)for(let xx=0;xx<=6;xx++){
+        const dd=Math.hypot((xx-3)/4.8,yy/3.4);
+        if(dd<1)put(X2+xx,ey2+yy,shade(SK[1]),.28*(1-dd));
+      }
+      put(X2+2,ey2,shade(PUP));put(X2+3,ey2,shade(sc(IRc,.9)));
+      put(X2+4,ey2,shade(SCL));put(X2+2,ey2+1,shade(sc(IRc,.8)));
+      put(X2+3,ey2+1,shade(SCL));put(X2+3,ey2-1,SHINE,.55);
+      for(let x=X2+1;x<=X2+5;x++)put(x,ey2-2,LID);
+      for(let x=X2+2;x<=X2+5;x++)put(x,ey2+3,SK[2],.65);
+      // Cheekbone catches the light; hollow beneath it turns into jaw mass.
+      for(let x=0;x<7;x++)put(X2+2+x,ey2+6+Math.floor(x/4),SK[5],x<3?.5:.25);
+      for(let x=0;x<8;x++)put(X2+3+x,ey2+9+Math.floor(x/3),SK[2],.42);
+      // Upper lip, lower lip, chin pad and a jaw that comes forward.
+      if(!wrap&&!beard){
+        const lip=mixc(SK[3],[130,62,58],fem?.3:.12),lipDark=mixc(SK[1],[54,23,20],.4);
+        for(let x=tipX+1;x<=X2+4;x++)put(x,my2-1,lipDark,.9);
+        put(tipX+2,my2-2,lip,.55);put(tipX+3,my2+1,lip,.72);
+      }
+      put(X2+1,my2+3,SK[5],.55);put(X2+3,my2+5,SK[2],.65);
+      put(X2+5,my2+7,SK[2],.7);put(X2+7,my2+8,SK[1],.6);
+      // Jaw underside and chin front plane.
+      for(let x=X2+4;x<=X2+12;x++)put(x,my2+9+Math.floor((x-X2-4)/4),SK[0],.42);
+      for(let x=X2+7;x<=X2+13;x++)put(x,my2+11,SK[2],.48);
+      if(must)for(let x=tipX+1;x<=X2+5;x++)put(x,my2-2,hairC);
+      if(!fem&&L.facial==='stubble'&&!wrap)
+        for(let y=ey2+7;y<my2+11;y++)for(let x=X2+1;x<X2+13;x++)
+          if(hs(x,y)<.24)put(x,y,mixc(sc(hairC,.7),SK[2],.45),.62);
+      if(old){
+        for(let k=0;k<4;k++)put(X2+7,ey2+k,SK[2],.55);
+        for(let k=0;k<5;k++)put(X2+4+k,bridgeEnd+2+k,SK[2],.45);
+      }
+      if(L.eyewear==='glasses'){
+        const fr=[34,28,24];for(let x=X2;x<=X2+6;x++){put(x,ey2-3,fr);put(x,ey2+3,fr)}
+        for(let y=ey2-3;y<=ey2+3;y++)put(X2,y,fr);
+        for(let x=X2+6;x<=X2+17;x++)put(x,ey2-1,fr);
+      }
+    }
   }
   // ---- outline + cold rim, placed with the feet at (46,138)
   const M=new Uint8Array(OW*OH);for(let y=0;y<H2;y++)for(let x=0;x<W2;x++){const s=(y*W2+x)*4;if(!U8[s+3])continue;const o=((y+2)*OW+x+2)*4;D[o]=U8[s];D[o+1]=U8[s+1];D[o+2]=U8[s+2];D[o+3]=255;M[(y+2)*OW+x+2]=1}
