@@ -1905,6 +1905,7 @@ function headRows(shape,fem,gaunt,side){
     return [y,left,width];
   });
 }
+const HEAD_ART=(()=>{const make=b=>{const raw=atob(b),data=new Uint8ClampedArray(1600);for(let i=0;i<1600;i++)data[i]=raw.charCodeAt(i);const c=document.createElement('canvas');c.width=c.height=20;c.getContext('2d').putImageData(new ImageData(data,20,20),0,0);return c};return[make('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'),make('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')]})();
 function paintChar(L,d,f,ZX,st){
   scx.clearRect(0,0,CW,CH);MIR=d===2;
   const side=d===1||d===2,back=d===3,front=d===0,fem=L.sex==='f',zm=!!ZX,seed0=zm?ZX.seed:(L.seed||1234);
@@ -2025,35 +2026,21 @@ function paintChar(L,d,f,ZX,st){
   // ---------------- arms
   const bareArm=tank,sl=bareArm?SK:(top==='vest'||overalls||cloak||top==='scrap'?SH:TC),missR=zm&&ZX.oneArm,aw=gaunt&&bareArm?3:armW;
   const glove=L.gloves&&L.gloves!=='none'?RAMP(L.gloves==='work'?'#5a4028':'#3a2e24'):null;
-  const hand=(x,y)=>{if(glove){fillRows(box(x,y,4,5),glove);sp(x,y+1,4,1,glove.D);if(L.gloves==='fingerless'){sp(x,y+3,4,2,SK.B);sp(x+1,y+4,1,1,SK.D);sp(x+3,y+3,1,2,SK.D)}else{sp(x+1,y+4,1,1,glove.DD);sp(x+2,y+4,1,1,glove.DD)}}
-    else{sp(x,y,4,5,SK.B);sp(x,y,4,1,SK.L);sp(x+3,y,1,5,SK.D);sp(x,y+1,1,1,SK.D);sp(x+3,y+1,1,1,SK.DD);sp(x+1,y+2,2,1,SK.L);sp(x+1,y+4,1,1,SK.DD);sp(x+2,y+4,1,1,SK.D);sp(x,y+4,1,1,SK.D);if(gaunt){sp(x+1,y+1,1,1,SK.D);sp(x+2,y+1,1,1,SK.D)}}};
-  const armRows=(x,y0,h)=>{fillRows(box(x,y0,aw,h),sl,bareArm?0:.06);if(bareArm){sp(x,y0+8,aw,1,SK.D);sp(x+aw-1,y0,1,h,SK.D);sp(x,y0+2,1,6,SK.L)}};
-  if(!poncho&&!(cloak&&!side)){
-    if(!side){for(const i of [0,1]){if(i===1&&missR){fillRows(box(ax[1],23,4,6),sl);for(let x=0;x<4;x++)if(rr()<.7)sp(ax[1]+x,29,1,1+Math.floor(rr()*2),sl.D);sp(ax[1]+1,29,2,3,'#d8d0b8');sp(ax[1]+1,29,2,1,'#f0e8d0');sp(ax[1],31,4,1,'#5e1610');sp(ax[1]+1,32,2,3,'#4a100c');continue}
-        if(st&&st.hold&&(i===1||st.hold==='2'))continue;
-        const x=ax[i],dy=i===0?[0,1,-1][f]:-[0,1,-1][f];
-        if(zm&&st.reach&&front){armRows(x,23,8);fillRows(box(x-1+(i?1:0),31,5,6),{B:SK.B,L:SK.L,D:SK.D});sp(x+(i?4:-1),31,1,6,SK.D);for(const k of [0,2,4])sp(x-1+(i?1:0)+k,37,1,1,SK.DD);sp(x+(i?2:0),33,2,1,'#4a2a2a')}
-        else if(zm){armRows(x,23,13);sp(x,35,4,1,sl.D);sp(x,36,aw,10,SK.B);sp(x+(i?aw-1:0),36,1,10,i?SK.D:SK.L);sp(x,46,4,3,SK.D);for(const k of [0,2])sp(x+k,49,1,1,SK.DD);if(rr()<.5){sp(x+1,38,1,4,'#4a5a4a');sp(x+2,41,1,2,'#4a5a4a')}if(rr()<.4){sp(x,40,3,2,'#5a1410');sp(x+1,40,1,1,'#2a0806')}}
-        else{armRows(x,23,19+dy);if(!bareArm){sp(x+(i?3:0),23,1,19+dy,i?sl.D:sl.L);sp(x,40+dy,4,2,sl.D);sp(x+1,32+dy,2,1,sl.DD);sp(x+(i?0:3),33+dy,1,1,sl.D);sp(x,26,4,1,sl.D);sp(x+1,35+dy,1,1,sl.D);if(F.elbow&&!zm&&i===0)fillRows(box(x,31+dy,4,3),RAMP(mixHex(sl===SH?L.shirtC:L.topC,'#8a7a5a',.45)))}hand(x,42+dy);if(!glove||L.gloves==='fingerless')sp(i?x-1:x+4,42+dy,1,3,SK.B)}}}
-    else if(!(st&&st.hold)){const x=20+hx;
-      if(zm&&st.reach){fillRows(box(10+hx,26,11,4),sl,.06);sp(10+hx,26,11,1,sl.L);fillRows(box(4+hx,26,6,4),{B:SK.B,L:SK.L,D:SK.D});sp(3+hx,27,1,1,SK.D);sp(3+hx,29,1,1,SK.DD);sp(5+hx,29,1,1,SK.DD)}
-      else if(zm){armRows(x,23,13);sp(x,36,4,10,SK.B);sp(x+3,36,1,10,SK.D);sp(x,46,4,3,SK.D)}
-      else{const hs=[0,-3,3][f];armRows(x,23,10);armRows(x+(hs>>1),33,8);if(!bareArm){sp(x+(hs>>1),40,4,2,sl.D);sp(x+1,32,2,1,sl.DD)}hand(x+hs,42)}}}
-  else{const H=st&&st.hold;if(!side){if(H!=='2')hand(cloak?13:9,42);if(!missR&&!H)hand(cloak?27:31,42)}else if(!H)hand(15,42)}
-  if(cloak&&front){fillRows([[21,16,12],[22,12,6],[22,26,6],...rowsRange(23,61,9,9),...rowsRange(23,61,26,9)],TC,.08);sp(17,23,1,38,TC.DD);sp(26,23,1,38,TC.DD);for(const x of [11,14,29,32])sp(x,30,1,28,TC.D);for(let x=9;x<35;x++)if(th(x,61)<.45)clr(x,61);fillRows(box(20,22,4,2),RAMP('#c0a060'))}
-  if(cloak&&side){fillRows([[21,18,10],...rowsRange(22,61,16,13)],TC,.08);sp(16,22,1,40,TC.L);sp(22,26,1,32,TC.D);for(let x=16;x<29;x++)if(th(x,61)<.45)clr(x,61)}
-  // pocket watch: a chain looped from the waistcoat pocket
-  if((L.gear||[]).includes('watch')&&front&&!longTail&&!cloak&&!poncho){for(let k=0;k<6;k++)sp(17+k,36+Math.round(Math.sin(k/5*3.14)*2),1,1,'#c8b070');sp(16,35,2,2,'#d8c890');sp(16,35,1,1,'#f0e0b0')}
-  // ---------------- pack and scarf
-  if(back&&L.pack){fillRows(box(14,24,16,18),RAMP('#4a3f2e'),.07);fillRows(box(14,24,16,6),RAMP('#5a4c38'));sp(17,29,1,4,'#2a2016');sp(26,29,1,4,'#2a2016');sp(17,32,1,1,'#a08050');sp(26,32,1,1,'#a08050');fillRows(box(12,18,20,6),RAMP('#6a5a40'),.05);sp(15,18,1,6,'#3a2a1c');sp(28,18,1,6,'#3a2a1c');sp(12,20,20,1,'#7a6a4e');
-    fillRows(box(30,33,5,6),RAMP('#5a5a58'));sp(31,32,3,1,'#3a3a38');fillRows(box(16,35,6,6),RAMP('#3a3022'));sp(16,35,6,1,'#5a4c38')}
-  if(front&&L.pack&&!cloak){sp(TL+2,22,3,16,'#3a3022');sp(TL+TW-5,22,3,16,'#3a3022');sp(TL+2,22,1,16,'#4a3e2e');sp(TL+2,32,3,1,'#a08050');sp(TL+TW-5,32,3,1,'#a08050')}
-  if(L.scarf){const S=RAMP(L.scarf);if(front){fillRows(box(15,20,14,5),S,.12);sp(15,20,14,1,S.L);for(let x=15;x<29;x+=3)sp(x,22,1,2,S.D);fillRows(box(23,24,4,3),{B:S.D,L:S.B,D:S.DD});fillRows(box(23,27,4,10),S,.12);for(let x=23;x<27;x++)sp(x,37,1,1+(x%2),x%2?S.B:S.D)}
-    else if(back)fillRows(box(15,20,14,4),S,.12);else{fillRows(box(17,20,11,5),S,.12);fillRows(box(25,24,4,9),S,.12);sp(25,33,1,1,S.D);sp(27,33,1,2,S.D)}}
-  // ---------------- head
-  const X=front||back?15:16+hx,Y=4+hy,ey=Y+7,my=Y+13;
-  // the neck sits behind collars, scarves and the pack: paint it only into empty pixels (first drawn ends up on top)
-  const nw=gaunt?4:6;scx.globalCompositeOperation='destination-over';if(front&&gaunt){sp(20,Y+15,1,3,SK.B);sp(23,Y+15,1,3,SK.B)}sp(22-nw/2,Y+16,nw,1,SK.DD);sp(22-nw/2,Y+14,nw,5,SK.D);scx.globalCompositeOperation='source-over';
+  const hand=(x,y)=>{if(glove){fillRows(box(x,y,4,5),glove);sp(x,y+1,4,1,glove.D);if(L.gloves==='fingerless'){sp(x,y+3,4,2,SK.B);sp(x+1,y+4,1,1,SK.D);sp(x+3,y+3,1,2,SK.D)}else{sp(x+1,y+4,1,1,glove.DD);sp(x+2,y+4,1,  // ---------------- AUTHORED PRODUCTION HEAD SPRITES
+  // Front and profile are independent hand-authored pixel-art assets.
+  // They replace the old coordinate-built face; hair and headwear remain layered above.
+  FACE_A={X,Y,ey:Y+8,my:Y+14,sp:FC.sp,hr:headRows(FC.shape,fem,gaunt,side),mir:MIR,front,side,back,FC,sb};
+  if(!back){
+    const headX=side?X-2:X-3;
+    scx.drawImage(HEAD_ART[side?1:0],headX,Y,20,20);
+    // Keep the sprite within the established subdued palette of The Sallow.
+    scx.fillStyle='rgba(12,9,7,.12)';scx.fillRect(headX,Y,20,20);
+  }else{
+    const hr=FACE_A.hr;
+    for(const [r,x0,w] of hr)sp(X+x0,Y+r,w,1,SK.B);
+    for(const [r,x0,w] of hr)if(r>=2){sp(X+x0,Y+r,1,1,SK.L);sp(X+x0+w-1,Y+r,1,1,SK.D)}
+  }
+n-over';if(front&&gaunt){sp(20,Y+15,1,3,SK.B);sp(23,Y+15,1,3,SK.B)}sp(22-nw/2,Y+16,nw,1,SK.DD);sp(22-nw/2,Y+14,nw,5,SK.D);scx.globalCompositeOperation='source-over';
   // ---------------- NEW HUMAN HEAD RENDERER
   // This is a fresh silhouette and plane construction. No legacy face features
   // are stamped onto an oval; the front and profile have separate anatomy maps.
@@ -2230,7 +2217,7 @@ function make(L,d,f,ZX,st){
   const out=new ImageData(OW,OH),D=out.data;
   const put=(x,y,c,a=1)=>{x=Math.round(x);y=Math.round(y);if(A&&A.mir)x=W2-1-x;if(x<0||y<0||x>=W2||y>=H2)return;const o=(y*W2+x)*4;if(!U8[o+3])return;if(a>=1){U8[o]=c[0];U8[o+1]=c[1];U8[o+2]=c[2]}else{U8[o]+=(c[0]-U8[o])*a;U8[o+1]+=(c[1]-U8[o+1])*a;U8[o+2]+=(c[2]-U8[o+2])*a}};
   const get=(x,y)=>{x=Math.round(x);y=Math.round(y);if(A&&A.mir)x=W2-1-x;const o=(y*W2+x)*4;return[U8[o],U8[o+1],U8[o+2]]};
-  if(human&&A&&!A.back){
+  if(false&&human&&A&&!A.back){
     // AUTHOR-DRAWN HUMAN HEAD PASS
     // Clear the old stamped face and lay in a new, continuous skull/face map.
     // Coordinates are deliberately authored at the final 2x pixel-art scale.
