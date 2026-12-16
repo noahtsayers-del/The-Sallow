@@ -2241,7 +2241,13 @@ function make(L,d,f,ZX,st){
     const plane=blend(skin,[92,57,42],.28),shadow=blend(skin,[35,23,20],.42);
     const deep=blend(skin,[20,15,14],.62),lip=blend(skin,[145,68,62],fem?.34:.20);
     const eyeWhite=blend(skin,[225,214,195],.68),iris=hx2(L.eyes||'#53677a');
-    const px=(x,y,c,a=1)=>put(X2+x,Y2+y,c,a);
+    const px=(x,y,c,a=1)=>{
+      let xx=X2+x,yy=Y2+y;if(A.mir)xx=W2-1-xx;
+      if(xx<0||yy<0||xx>=W2||yy>=H2)return;
+      const o=(yy*W2+xx)*4;
+      if(!U8[o+3]){U8[o]=c[0];U8[o+1]=c[1];U8[o+2]=c[2];U8[o+3]=255}
+      else{U8[o]+=(c[0]-U8[o])*a;U8[o+1]+=(c[1]-U8[o+1])*a;U8[o+2]+=(c[2]-U8[o+2])*a}
+    };
     const rows=(list,c)=>{for(const [y,x,w] of list)for(let xx=x;xx<x+w;xx++)px(xx,y,c)};
     // Remove the old narrow-mask face plane while leaving hair and clothing alone.
     const clear=(x0,y0,w,h)=>{for(let y=y0;y<y0+h;y++)for(let x=x0;x<x0+w;x++){
@@ -2249,7 +2255,7 @@ function make(L,d,f,ZX,st){
       if(xx>=0&&xx<W2&&yy>=0&&yy<H2)U8[(yy*W2+xx)*4+3]=0;
     }};
     if(front){
-      clear(-2,5,39,38);
+      clear(-2,5,39,30);
       const skull=[
         [3,10,15],[4,6,23],[5,3,29],[6,1,33],[7,0,35],[8,0,36],
         [9,0,36],[10,0,36],[11,0,36],[12,0,36],[13,0,36],
@@ -2312,7 +2318,7 @@ function make(L,d,f,ZX,st){
         rows([[13,5,8],[14,4,10],[15,4,10],[16,4,10],[17,5,8],[18,6,6]],tone([30,24,20],1));
       }
     }else{
-      clear(-11,5,43,39);
+      clear(-11,5,43,30);
       // Profile is a different construction: full rear cranium, forehead,
       // projecting nose, muzzle, chin and jaw all share one coherent contour.
       const skull=[
