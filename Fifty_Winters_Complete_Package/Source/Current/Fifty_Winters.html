@@ -2124,6 +2124,44 @@ function paintChar(L,d,f,ZX,st){
     if(marks.has('dirt')||!zm)sp(X+3+Math.floor(F.dirt[0][0]*4),ey+3,2,1,marks.has('dirt')?GRIME:mixHex(sb,'#3a3020',.3));
     if(L.eyewear==='glasses'){sp(X,ey-2,4,1,'#2a2420');sp(X,ey+2,4,1,'#2a2420');sp(X+3,ey-1,1,3,'#2a2420');sp(X+4,ey,5,1,'#2a2420')}else if(L.eyewear==='patch'){fillRows(box(X,ey-2,4,4),{B:'#141210',L:'#2a2622',D:'#0a0908'});sp(X+4,ey-3,9,1,'#141210')}}
   else{const e2=FC.bigEars?2:1;if(!hood&&H!=='long'){sp(X-e2,ey-1,e2,5,SK.D);sp(X+14,ey-1,e2,5,SK.D)}if(L.eyewear==='patch')for(let x=0;x<14;x++)sp(X+x,ey-3,1,1,'#141210');if(L.eyewear==='glasses'){sp(X-1,ey,1,1,'#2a2420');sp(X+14,ey,1,1,'#2a2420')}}
+  // ---------------- integrated facial planes (human head renderer pass)
+  // Keep the face readable through connected light/shadow masses, not isolated marks.
+  if(!back&&!NF&&!zm){
+    if(front){
+      // Brow shelf and recessed eye sockets.
+      sp(X+2,ey-2,4,1,SK.D);sp(X+8,ey-2,4,1,SK.D);
+      sp(X+2,ey+1,1,2,SK.D);sp(X+11,ey+1,1,2,SK.D);
+      // Cheekbone planes taper toward the mouth; avoid a hard rectangular blush.
+      sp(X+1,ey+4,2,1,SK.L);sp(X+2,ey+5,2,1,SK.L);
+      sp(X+10,ey+4,2,1,SK.B);sp(X+10,ey+5,2,1,SK.D);
+      sp(X+3,my-2,2,1,SK.D);sp(X+9,my-2,2,1,SK.D);
+      // Nose bridge and tip are one connected plane.
+      sp(X+6,ey+1,1,2,SK.L);sp(X+7,ey+2,1,2,SK.D);
+      sp(X+6,ey+4,2,1,SK.B);
+      // Philtrum, lower lip and chin catch light separately.
+      sp(X+6,my-1,2,1,SK.D);sp(X+6,my+2,2,1,SK.L);
+      sp(X+5,Y+14,4,1,SK.D);sp(X+6,Y+15,2,1,SK.L);
+    }else if(side){
+      // Forehead flows into the brow, bridge, tip and upper lip.
+      sp(X+2,Y+2,4,1,SK.L);sp(X+1,Y+4,3,1,SK.B);
+      sp(X,ey-1,3,1,SK.D);sp(X,ey,2,1,SK.DD);
+      // Eye sits under the brow ridge rather than floating on the surface.
+      sp(X+1,ey-2,3,1,SK.D);sp(X+1,ey+2,2,1,SK.B);
+      // Cheekbone highlight and hollow beneath it create a single cheek plane.
+      sp(X+2,ey+4,3,1,SK.L);sp(X+4,ey+5,2,1,SK.B);
+      sp(X+3,ey+6,3,1,SK.D);sp(X+2,ey+7,3,1,SK.B);
+      // Nose tip is restrained; the underside turns into the philtrum.
+      sp(X-1,ey+3,1,1,SK.D);sp(X,ey+4,1,1,SK.DD);
+      sp(X,ey+5,1,1,SK.B);
+      // Mouth projects slightly; chin turns back into a readable jaw.
+      sp(X,my-1,2,1,SK.D);sp(X,my+1,2,1,LIP);
+      sp(X+1,my+2,2,1,SK.L);sp(X+3,my+3,3,1,SK.D);
+      sp(X+5,my+4,3,1,SK.DD);sp(X+7,my+5,3,1,SK.B);
+      // Ear is a small inset form, not an appendage.
+      sp(X+8,ey-1,2,1,SK.D);sp(X+8,ey,1,3,SK.B);
+      sp(X+9,ey+1,1,2,SK.DD);sp(X+8,ey+3,2,1,SK.D);
+    }
+  }
   // ---------------- hair
   if(!hood&&H!=='bald'){const C=HC,sheen=hex2(AGE==='old'?mixHex(L.hairC,'#a8a8a0',.42):L.hairC,34),buzzC=mixHex(sb,L.hairC,.6);
     const cap=(extra)=>{fillRows([[Y-2,X+3,8],[Y-1,X+1,12],[Y,X,14],[Y+1,X,14],[Y+2,X,14],...(extra||[])],C,.15);sp(X+3,Y-1,3,1,C.L);sp(X+2,Y,3,1,C.L);sp(X+4,Y-1,1,1,sheen);sp(X+3,Y,1,1,sheen);for(const x of [3,6,9,12])sp(X+x,Y+1,1,2,C.D);sp(X+11,Y,2,2,C.D)};
