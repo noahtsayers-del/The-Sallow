@@ -1886,7 +1886,7 @@ function headRows(shape,fem,gaunt,side){
     [0,5,8],[1,3,12],[2,1,16],[3,0,18],[4,0,18],[5,0,18],
     [6,0,18],[7,0,18],[8,0,18],[9,0,18],[10,1,16],
     [11,1,16],[12,2,14],[13,3,12],[14,4,10],[15,5,8],
-    [16,6,6],[17,7,4],[18,8,2]
+    [16,6,6],[17,6,6],[18,7,4]
   ];
   // Profile faces left. The nose, upper lip, lower lip and chin form the
   // forward contour; the rear cranium remains full behind the ear.
@@ -2086,9 +2086,9 @@ function paintChar(L,d,f,ZX,st){
       sp(X+7,Y+16,5,1,skinLight);sp(X+7,Y+17,4,1,skinShade);
       // Ears sit level with the eyes and tuck into the skull.
       if(!hood&&H!=='long'){
-        sp(X-1,Y+7,2,5,skinBase);sp(X-1,Y+8,1,3,skinShade);
-        sp(X+17,Y+7,2,5,skinShade);sp(X+18,Y+8,1,3,skinDeep);
-        sp(X,Y+8,1,2,skinLight);sp(X+17,Y+8,1,2,skinMid);
+        sp(X-1,Y+8,1,4,skinBase);sp(X-1,Y+9,1,2,skinShade);
+        sp(X+17,Y+8,1,4,skinShade);sp(X+17,Y+9,1,2,skinDeep);
+        sp(X,Y+9,1,2,skinLight);sp(X+16,Y+9,1,2,skinMid);
       }
       if(!NF&&zm){
         for(const ex of [X+4,X+11]){sp(ex,Y+7,3,2,'#160b09');sp(ex+1,Y+7,1,1,'#b8b0a0')}
@@ -2236,7 +2236,7 @@ function make(L,d,f,ZX,st){
     const IRc=hx2(L.eyes||'#3e5a7a'),SCL=mixc([214,204,186],SKc,.25),LID=mixc(SK[0],[14,10,8],.6),PUP=[14,10,10],SHINE=[240,232,214];
     const brimShade=hat==='widebrim'||hat==='bowler'||hat==='fedora'?.8:1,shade=c=>sc(c,brimShade);
     const marks=new Set(L.marks||[]),wrap=hat==='facewrap',beard=!fem&&(L.facial==='beard'),must=!fem&&L.facial==='mustache';
-    if(A.front){const lx=X+3-F.sp,rx=X+8+F.sp,ey2=ey*2+1;
+    if(A.front){const lx=X+4-F.sp,rx=X+10+F.sp,ey2=ey*2+1;
       const EYE={normal:[[-1,1,4],[0,0,5],[1,1,4]],narrow:[[0,0,5],[1,1,4]],wide:[[-1,1,4],[0,0,5],[1,0,5],[2,1,4]],droopy:[[-1,1,4],[0,0,5],[1,2,5]],hooded:[[0,0,5],[1,1,4]]}[F.eyes]||[[-1,1,4],[0,0,5],[1,1,4]];
       const patch=L.eyewear==='patch',eyeSc=marks.has('eyescar');
       const eye=(ex,left)=>{const x0=ex*2,rows=EYE.map(([r,a,b])=>[r,left?a:5-b,left?b:5-a]);
@@ -2273,7 +2273,7 @@ function make(L,d,f,ZX,st){
       if(F.cleft&&!beard)put(mx2,Y*2+28,SK[1],.6);
       if(F.mole){const x=X*2+F.mole[0]*2,y=Y*2+F.mole[1]*2;put(x,y,[60,36,26]);put(x+1,y,[80,50,36],.6)}
       // stubble, marks, eyewear
-      if(!fem&&L.facial==='stubble'&&!wrap)for(const [r,x0,w] of A.hr){if(r<10)continue;for(let x=(X+x0)*2;x<(X+x0+w)*2;x++)for(let k=0;k<2;k++){const y=(Y+r)*2+k;if(Math.abs(y-my2)<2&&Math.abs(x-mx2)<mw+1)continue;if(hs(x,y)<.32)put(x,y,mixc(sc(hairC,.7),SK[2],.45),.6)}}
+      if(!fem&&L.facial==='stubble'&&!wrap)for(const [r,x0,w] of A.hr){if(r<13)continue;for(let x=(X+x0)*2;x<(X+x0+w)*2;x++)for(let k=0;k<2;k++){const y=(Y+r)*2+k;if(Math.abs(y-my2)<2&&Math.abs(x-mx2)<mw+1)continue;if(hs(x,y)<.19)put(x,y,mixc(sc(hairC,.7),SK[2],.45),.48)}}
       if(marks.has('scar')){for(let i=0;i<12;i++)put(X*2+16+i*.55,ey2+2+i,mixc(SK[5],[220,170,160],.35),.85)}
       if(eyeSc){for(let y=ey2-9;y<ey2+9;y++)put(lx*2+2+(y>ey2?1:0),y,mixc(SK[5],[220,170,160],.35),.8)}
       if(marks.has('freckles'))for(let i=0;i<18;i++){const x=X*2+5+Math.floor(hs(i,7)*18),y=ey2+3+Math.floor(hs(i,9)*5);put(x,y,mixc(SK[2],[120,70,40],.35),.75)}
