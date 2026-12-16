@@ -1,0 +1,43 @@
+name: Build The Sallow Test Branch Package
+
+on:
+  push:
+    branches:
+      - redesign/human-heads
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out test branch
+        uses: actions/checkout@v4
+
+      - name: Prepare standalone test package
+        run: |
+          test -f "Fifty_Winters_Complete_Package/Source/Current/Fifty_Winters.html"
+          cat > "Fifty_Winters_Complete_Package/TEST-BRANCH-README.txt" <<'EOF'
+          THE SALLOW - TEST BRANCH BUILD
+
+          This package contains the redesign/human-heads test branch.
+          It is separate from the main branch and is provided for testing.
+
+          TO RUN:
+          1. Extract the entire ZIP to a folder.
+          2. Open Source/Current/Fifty_Winters.html in a modern desktop browser.
+          3. Keep the extracted folder structure intact.
+
+          This is a browser-playable test build, not a Windows installer.
+          EOF
+          zip -r "The-Sallow-Test-Branch.zip" "Fifty_Winters_Complete_Package"
+
+      - name: Upload downloadable game package
+        uses: actions/upload-artifact@v4
+        with:
+          name: The-Sallow-Test-Branch
+          path: The-Sallow-Test-Branch.zip
+          if-no-files-found: error
+          retention-days: 30
